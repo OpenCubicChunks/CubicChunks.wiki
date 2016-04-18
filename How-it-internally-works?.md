@@ -1,14 +1,14 @@
 This section contains information mainly intended for developers who want to help writing this mod.
 It contains technical details about how this mod internally works.
 
-#Cubic Chunks world type
+##Cubic Chunks world type
 
 This was not part of the original Tall Worlds Mod, but I wanted to add it for a few reasons:
  * To avoid possibly corrupting vanilla worlds when player acciedentaly loads them
  * To allow joining non Cubic Chunks servers
  * Because most of the code changes needed to do that are also needed to use Cubic Chunk only in some dimensions
 
-#`Column` and `Cube`
+##`Column` and `Cube`
 
 Normally Minecraft uses `Chunk` class, which represents a 16x256x16 blocks pieces of terrain, and it has only X and Z coordinates. The idea of Cubic Chunks is to change chunk size to 16x16x16 and add Y coordinate to it. But that would require modifying huge sections of the code and would be incompatible with every mod that does anything in any way related to Chunks. And there would be no place to store data that only makes sense in terms of a single block column - like heightmap and biome array.
 
@@ -54,15 +54,15 @@ There are also some methods that have ambiguous meaning with Cubic Chunks, their
 
 ####Something about naming
 
-#Terrain generation
+##Terrain generation
 
-#Chunk loading
-###Addresses
-###Client-Server communication - sending block updates and chunk data
-###CubePlayerManager
+##Chunk loading
+####Addresses
+####Client-Server communication - sending block updates and chunk data
+####CubePlayerManager
 
-#Lighting - LightingManager, LightProcessors and OpacityIndex
+##Lighting - LightingManager, LightProcessors and OpacityIndex
 
-#CubicChunkSystem class
+##CubicChunkSystem class
 
-#ASM 
+##ASM 
