@@ -14,9 +14,9 @@ Normally Minecraft uses `Chunk` class, which represents a 16x256x16 blocks piece
 
 Instead, this mod makes `Chunk` height ~~infinite~~ unbounded. Chunks are now simply containers for Cubic Chunks. In the code a Cubic Chunk is a `Cube`, and to avoid confusion the infinite `Chunk` is called `Column`. 
 
-Most of the `Chunk` class public interface remains (mostly) the same as in vanilla, with a few exceptions:
+Most of the `Chunk` class public interface remains (mostly) the same as in vanilla. Here is general overview of changes and their interactions with vanilla/forge:
 
- * `public ExtendedBlockStorage[] getBlockStorageArray()` - unsupported
+ * `public ExtendedBlockStorage[] getBlockStorageArray()` - this method is implemented because Minecraft block ticking code uses it. Minecraft already ticks blocks per cube, and for the code that does it - the order of entries in that array doesn't matter. These entries can also be null. So entries retirned by Cubic Chunks version of this method aren't in any specific order.
 
  * `public void generateSkylightMap()` - does nothing, heightmap is handled differently. May be changed in the future.
 
@@ -26,7 +26,7 @@ Most of the `Chunk` class public interface remains (mostly) the same as in vanil
 
  * `public void fillChunk(PacketBuffer, int, boolean)` - unsupported, used by vanilla to fill chunk from packet data
 
- * `public int[] getHeightMap()` - currently unsupported
+ * `public int[] getHeightMap()` - Currently returns internal heightmap from Opacity Index. Modifying values in that array is a bad idea.
 
  * `public void setHeightMap(int[])` - currently unsupported
 
