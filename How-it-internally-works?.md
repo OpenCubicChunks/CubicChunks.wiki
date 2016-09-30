@@ -44,7 +44,8 @@ When referring to different types coordinates it's very easy to get confused if 
  * Block coordinate in the world: `blockX`, `blockY`, `blockZ` (in older parts of code also `xAbs`, `yAbs`, `zAbs`) 
  * Cube/Column coordinates in the world: `cubeX`, `cubeY`, `cubeZ` (in older parts of code also `chunkX`/`chunkZ` and `columnX`/`columnZ`)
  * Block position within column/cube: `localX`, `localY`, `localZ` (in older parts of code also `xRel`, `yRel`, `zRel`)
- * Block/Chunk position relative to something else should also be named to avoid confusion
+ * Block position relative to something that isn't a cube: `xRel`, `yRel`, `zRel` 
+ * Block/Chunk position relative to something where it isn't obvious should also be named properly to avoid confusion
 
 #####Some class names:
 
@@ -54,43 +55,49 @@ There is no class that extends `ChunkProviderOverworld`, terrain generation is h
 
 ##Terrain generation
 
-Note: Terrain generation is currently changing very quickly, this information is very likely to become outdated very soon
-
-Terrain generation is a bit more complicated with Cubic Chunks, and it quickly became impossible to handle it the same way as vanilla.
-
-CubicChunks mod adds something called Generation Pipeline. It tries to generate as many cubes as possible within 40ms/tick. There are currently 5 generation stages (technically 6):
- * TERRAIN - generates basic terrain shape (stone and ocean water blocks)
- * SURFACE - replaces surface stone blocks with biome specific blocks (dirt/grass/sand)
- * FEATURES - currently generates only caves and ravines
- * LIGHTING - calculates lightinng
- * POPULATION - generates trees, ores and other features. Currently inactive in CutsomCubic world type
- * LIVE - cube doesn't need further processing
-
-There are currently 3 different Cubic world types, each of them generates terrain differently:
- * CustomCubic - this is mostly unfinished terrain generator, populator is currently not used due to performance issues (population hasn't been tested with 1.9).
- * FlatCubic - currently not configurable superflat world with infinite depth. Uses only TERRAIN and LIGHTING stages, all other stages have NullProcessor.
- * VanillaCubic - a hack to allow generating vanilla terrain, uses only TERRAIN, LIGHTING and POPULATION stages.
-
-There is also a small thing called ColumnGenerator that generates biome data.
+_TODO: Write this part after refactor PR is merged_
 
 ##Chunk loading
+
+_Note: This is going to be outdated very soon_
+
 ####Addresses and MapDB
 CubicChunks uses MapDB library for cube/column data storage. At the time Cuchaz started writing CubicChunks MapDB only supported primitives as keys in the database (it may support objects now). So to keep it fast and simple Cuchaz decided to use `long` as key - the long value called cube address stores cube location. You can read more about it in in [AddressTools class](https://github.com/Barteks2x/CubicChunks/blob/90daa1ccc1cb56ac1c6cdc18f35f7d71b777c1e1/src/main/java/cubicchunks/util/AddressTools.java#L27).
 
 ####Client-Server communication - sending block updates and chunk data
 Minecraft block update packets use a single byte to store height. It means that CubicChunks mod needs to use custom packets to send block updates. It generally works the same way as in vanilla, except that custom packets are used.
 
-Sending Chunk/Cube data also needs custom packets - there is PacketCube, PacketColunn, PacketUnloadCube and PacketUnloadColumn.
+Sending Chunk/Cube data also needs custom packets - there is `PacketCube`, `PacketColumn`, `PacketUnloadCube` and `PacketUnloadColumn`.
 
-####CubePlayerManager
+####PlayerCubeMap
 
-Vanilla PlayerManager manages loading and unloading chunks as players move in the world. This class is replaced with implementation that loads and unloads Cubes and Columns instead of Chunks.
+Vanilla PlayerChunkMap manages loading and unloading chunks as players move in the world. This class is replaced with implementation that loads and unloads Cubes and Columns instead of Chunks. This class also no longer unloads chunks (this may change ion the future)
+
+####CubeGC
+
+CubeGC is used for unloading cubes and columns. It periodically checks each loaded cube if PlayerCubeMap knows about it. If it doesn't know a cube - that cube is queued for unloading. Same for columns.
 
 ##Lighting - LightingManager, LightProcessors and OpacityIndex
 
-//TODO: Lighting
+_Lighting is going to change soon_
+
+State from 30.09.2016:
+
+LightingManager is used to handle basic light updates and schedule them. For world generation lighting updates FirstLightProcessor is used.
+
+_TODO: Explain how FirstLightProcessor works? Or link to code?_
 
 ##ASM/Mixin
 
 Some things in CubicChunks mod require modifying vanilla code. CubicChunks uses [Mixin](https://github.com/SpongePowered/Mixin/wiki) library to do that. 
-//TODO: More about mixin
+
+Mixins used by CubicChunks and how they work:
+
+ * `common/MixinWorld` - implements the `ICubicWorld` interface. `ICubicWorld` is used by all Cubic Chunks code instead of the World type. Note that a world doesn't need to be CubicChunks world, even if it implements ICubicWorld. If a world is CubicChunks world - then `isCubicWorld` returns true. A world can be turned into a cubic chunks world before world load by calling `initCubicWorld` method. It replaces all objects needed by CubicChunks with their modified versions. it also changes world min/max height.
+ * `common/MixinWorldServer` - implements ICubicWorldServer for WorldServer. Handles spawnpoint generation. 
+ * `common/MixinWorld_HeightLimits` - modifies world methods to change the height limits.
+ * `common/MixinWorld_Tick` - changes entity ticking logic to stop ticking them when in unloaded cubes. Vanilla checks if block at (entityX, someConstant, entityX) is loaded to check if entity can be ticked. Vanilla uses a constant here because blocks below y=0 are never loaded so entities would be stuck once they get here.
+CubicChunks handles it by allowing entities to tick if they are outside of the world even if nothing is loaded there.
+ * `common/MixinEntity_DeathFix` - makes entities not die when they go below y=-64. Instead, entities will die when they go 64 blocks below min. world height.
+ * `common/MixinChunkCache_HeightLimits` - fixes height limits in ChunkCache class for the common side (doesn't change `@ClientOnly` methods)
+ * `client/MixinChunkCache_HeightLimits` - fixes height limits on client methods of ChunkCache. Note: Chunk cache is used for to access block data for rendering. The vanilla implementation is NOT safe with cubic chunks and it will sporadically crash due to concurrent access. To fix this, CubicChunks use MixinRenderChunk to create a CubicChunks implementation of it instead.
