@@ -4,7 +4,7 @@ It contains technical details about how this mod internally works.
 ##Cubic Chunks world type
 
 This was not part of the original Tall Worlds Mod, but I wanted to add it for a few reasons:
- * To avoid possibly corrupting vanilla worlds when player acciedentaly loads them
+ * To avoid possibly corrupting vanilla worlds when player accidentally loads them
  * To allow joining non Cubic Chunks servers
  * Because most of the code changes needed to do that are also needed to use Cubic Chunk only in some dimensions
 
@@ -16,7 +16,7 @@ Instead, this mod makes `Chunk` height ~~infinite~~ unbounded. Chunks are now si
 
 Most of the `Chunk` class public interface remains (mostly) the same as in vanilla. Here is general overview of changes and their interactions with vanilla/forge:
 
- * `public ExtendedBlockStorage[] getBlockStorageArray()` - this method is implemented because Minecraft block ticking code uses it. Minecraft already ticks blocks per cube, and for the code that does it - the order of entries in that array doesn't matter. These entries can also be null. So entries retirned by Cubic Chunks version of this method aren't in any specific order.
+ * `public ExtendedBlockStorage[] getBlockStorageArray()` - this method is implemented because Minecraft block ticking code uses it. Minecraft already ticks blocks per cube, and for the code that does it - the order of entries in that array doesn't matter. These entries can also be null. So entries returned by Cubic Chunks version of this method aren't in any specific order.
 
  * `public void generateSkylightMap()` - does nothing, heightmap is handled differently. May be changed in the future.
 
@@ -86,6 +86,92 @@ State from 30.09.2016:
 LightingManager is used to handle basic light updates and schedule them. For world generation lighting updates FirstLightProcessor is used.
 
 _TODO: Explain how FirstLightProcessor works? Or link to code?_
+
+###OpacityIndex
+
+####The data structure
+Each entry called `SEGMENT` is an int with binary structure: `TTTTTTTT YYYYYYYY YYYYYYYY YYYYYYYY`
+T is for opacity (or was supposed to be, now it's only 0/1) and Y is height of the entry.
+
+A segment represents a continuous run of blocks with the same isOpaque value. A segment only "knows" where it begins, not where it ends so to fully represent one continuous section 2 segments are needed.
+
+Entries go from lowest Y to highest Y.
+
+For example if there is entry with Y=24 and isOpaque=0 - then all blocks starting with Y=24 up to Y of the next entry are transparent (all light goes through).
+
+For data to be consistent, opacities must alternate between 0 and 1, no 2 subsequent entries can have the same isOpaque value.
+
+For easier tracking of min/max height there is minY and maxY. It's also impossible that there is only 1 segment: instead minY and maxY are used and segment is null. The top and bottom one also must be opaque - if either of them is transparent - they are not needed. This means that there can be only odd amount of segments.
+
+
+####Updating OpacityIndex
+
+OpacityIndex starts in trivial state: Segments are null and minY/maxY are None. The whole algorithm is just handling many different states if the data structure with many different possible changes.
+
+So following updating it from there:
+
+#####At the beginning:
+At the beginning the following things can be done:
+ * Set a block to transparent - no changes because everything is transparent by default
+ * Set block to opaque. Before the change minY and maxY are none. All that needs to be done is setting their value to Y location of the new block
+
+For the next block change things may get more complicated. The following things can be done:
+ * Set the previously opaque block to transparent - set minY and maxY back to None
+ * Set some other block to transparent - no changes
+ * Set a block just below or above the previous one to opaque - in that case minY or maxY need updating, no segments yet
+ * Set block somewhere else. In this case some segments need to be updated (aside of changing minY/maxY). There are 2 possible cases:
+   * The new block is above everything else
+   * The new block is below everything else.
+   These 2 cases are very similar so only the first one will be explained
+
+   The first added segment is the beginning of the old part - minY. The second one is the end of that part - it starts right above old maxY (block at maxY is still opaque). The next segment is for the new block at the exact Y it's placed. There is no need to add segment to mark the end of that segment - everything above maxY/below minY is assumed to be transparent.
+
+There is one more possible case with no segments - `minY`/`maxY` define some long continuous run of opaque blocks. This is a generalization of the above case and actually describes what the code does in case there are no segments:
+ * Set a block to opaque:
+   * If there was no `minY`/`maxY` there - set them to that block Y position
+   * if the placed block is right above or right below maxY/minY - only min/maxY need to be updated
+   * If it's neither of these 2 cases - the new block may be more than one block below/above min/maxY, or it may be in the already existing run of opaque blocks.
+     The case of setting block >1 block below/above min/maxY has already been explained in the case of second setBlock. 
+     In case it's already part of existing opaque block runs - nothing needs to be done
+ * Set some block to transparent:
+   * If minY and maxY are None - nothing needs to be done because there are no opaque blocks yet
+   * If minY and maxY are the same - there is only one opaque block. 
+     * If setting that one block to transparent - setting minY and maxY to None is enough. 
+     * Otherwise nothing needs to be changed - the new transparent block is already transparent
+   * Otherwise minY and maxY must not the same - there is a longer run of blocks:
+     * If the set block is out of minY/maxY range - nothing needs to be done
+     * The newly transparent block is at the end of minY-maxY range - in this case one of them needs to be changed
+     * The newly transparent block is in the middle of minY-maxY range. The range needs to be split in 2 by making segments
+       Segment 0: the beginning - opaque segment starting at minY and going up
+       Segment 1: the end of the first one, begins the newly transparent block at it's position
+       Segment 2: ends the newly transparent block and continues the previously continuous opaque block run. Starts one block above Y of the newly changed block
+       There is no segment 3 - maxY ends segment 2
+ 
+
+Then there are cases with segments...
+
+#####Assuming arbitrary valid segments...
+
+First the code needs to find out which segment we hit.This is done using binary search (that I copied from old TWM version without fully understanding why it works, it just works). The binary search gives the index of segment above the segment that needs changes
+
+And there are even more cases now:
+ * Set opacity below all segments:
+   * If changing to transparent - nothing needs to eb changed. It's below all existing segments
+   * If it's not transparent and is just one block below the bottom segment - it extends the bottom segment, in that case Y of the bottom segment needs to be moved 1 block down
+   * If it's deeper below - new segments need to be added. To do that all segments need to be moved by 2 array indices up. The first added segment (index 0) begins the new block, the second one ends the new block.
+ * Set opacity above all segments. This case is very similar to placing block below, except that instead of moving a segment up - maxY is moved up
+ * Set opacity in the middle of some segment:
+   * If isOpaque value of that segment is the same as the new value - just return;
+   * Change exactly one block segment (and invert it) - in that case it needs to be merged with the segment below and segment above - effectively removing the segment we hit and the segment above. Remember that segments only know where they start. So removing some segment means extending height of the segment below
+   * Change the top of a segment:
+     * Either it's the top one and there is no segment above that can move the beginning of 1 block below - so maxY needs to be changed
+     * Or it isn't the top one - the segment above needs to be moved 1 block down
+   * Change the bottom of a segment - in this case the segment simply needs to be moved one block up
+   * Change the middle of that segment - the segment needs to be split in 2 parts. To do that, 2 segments need to be added:
+     Segment that will mark the end of the segment that is now below the new block and marks the beginning of that one block at the same time
+     Segment that will mark the end of that new block, and at the same time the beginning of the segment above.
+
+And that's all the cases that need to be handled. To get more details - read the code.
 
 ##ASM/Mixin
 
