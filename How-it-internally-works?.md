@@ -164,7 +164,7 @@ And there are even more cases now:
    * If isOpaque value of that segment is the same as the new value - just return;
    * Change exactly one block segment (and invert it) - in that case it needs to be merged with the segment below and segment above - effectively removing the segment we hit and the segment above. Remember that segments only know where they start. So removing some segment means extending height of the segment below
    * Change the top of a segment:
-     * Either it's the top one and there is no segment above that can move the beginning of 1 block below - so maxY needs to be changed
+     * it's the top one and there is no segment above that can move the beginning of 1 block below - so maxY needs to be changed
      * Or it isn't the top one - the segment above needs to be moved 1 block down
    * Change the bottom of a segment - in this case the segment simply needs to be moved one block up
    * Change the middle of that segment - the segment needs to be split in 2 parts. To do that, 2 segments need to be added:
