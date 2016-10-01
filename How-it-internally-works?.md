@@ -1,7 +1,20 @@
 This section contains information mainly intended for developers who want to help writing this mod.
 It contains technical details about how this mod internally works.
 
-##Cubic Chunks world type
+1. [The Cubic Chunks world types](#the-cubic-chunks-world-types)
+2. [Columns and Cubes](#column-and-cube)
+3. [About naming...](#something-about-naming)
+4. [~~Terrain generation~~](#terrain-generation)
+5. [Chunk loading](#chunk-loading)
+   * [Addresses and MapDB](#addresses-and-mapdb)
+   * [Communication between client and server](#client-server-communication---sending-block-updates-and-chunk-data)
+   * [PlayerCubeMap](#playercubemap)
+   * [CubeGC](#cubegc)
+6. [Lighting - LightingManager, LightProcessors and OpacityIndex](#lighting---lightingmanager-lightprocessors-and-opacityindex)
+   * [OpacityIndex](#opacityindex)
+7. [ASM/Mixin](#asmmixin)
+
+##The Cubic Chunks world types
 
 This was not part of the original Tall Worlds Mod, but I wanted to add it for a few reasons:
  * To avoid possibly corrupting vanilla worlds when player accidentally loads them
@@ -36,7 +49,7 @@ There are also some methods that have ambiguous meaning with Cubic Chunks, their
 
 *TODO: list problematic methods*
 
-####Something about naming
+##Something about naming
 
 #####Coordinates:
 
@@ -52,6 +65,8 @@ When referring to different types coordinates it's very easy to get confused if 
 Some class names are different than MCP names:
  * `ChunkProviderClient` and `ChunkProviderServer` - these are names `ClientCubeCache` and `ServerCubeCache`
 There is no class that extends `ChunkProviderOverworld`, terrain generation is handled differently.
+
+_TODO: this is going to change soon_
 
 ##Terrain generation
 
