@@ -1,3 +1,5 @@
+## Note: this wiki is currently unmaintained and outdated. While some of it may still be true, some of the outdated information there may be wrong or misleading.
+
 Welcome to CubicChunks mod wiki. [work in progress]
 
 #General information:
