@@ -1,4 +1,8 @@
-## Note: this wiki is currently unmaintained and outdated. While some of it may still be true, some of the outdated information there may be wrong or misleading.
+#### Current (1.11.2) mod compatibility list:
+ * [[Compatilility list|Compatibility list]]
+
+------------------------------------
+## Note: The sections below are left only because there is nocurrently maintained replacement. While some of it may still be true, some of the outdated information there may be wrong or misleading.
 
 Welcome to CubicChunks mod wiki. [work in progress]
 
