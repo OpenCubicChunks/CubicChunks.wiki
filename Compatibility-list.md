@@ -14,7 +14,7 @@ Mod list:
 
 | Mod name    | Mod version | CC version  | Status             | Description |
 | ----------- | ----------- | ----------- | ------------------ | ----------- |
-| BetterFonts | (TODO)      | 0.0.614.0   | Stable             | |
+| BetterFonts | (TODO)      | Any version | Stable             | There is no conflict possible |
 | Buildcraft  | (TODO)      | (TODO)      | (Mostly) Stable    | (TODO retest with latest) Needs more testing.<br>Quarry and mining well dig only down to y=0. No other issues known. |
 | FoamFix     | (TODO)      | (TODO)      | Stable             | (TODO: retest/confirm again) Some features may need to be disabled) |
 | Optifine    | Any version | Any version | Early crash        | This is not going to work |
