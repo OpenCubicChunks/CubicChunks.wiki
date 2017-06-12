@@ -17,7 +17,7 @@ Mod list:
 | 1.12 Concrete | 1.0       | Any        | Stable             | Most mods that just add blocks are safe |
 | AbyssalCraft | 1.9.4-pre4 | 615         | Ingame (stable)    | Crashes when return from mod dimension to Y>255 |
 | Aether Legacy | 1.4       | (TODO)      | Mostly stable      | Problems returning from aether in earlier CC versions |
-| BetterFonts | (TODO)      | Any         | Stable             | There is no conflict possible |
+| BetterFonts | 1.7.4       | Any         | Stable             | There is no conflict possible |
 | BetterFPS   | 1.4.5       | ?           | Stable             | No obvious problems |
 | Biomes O'Plenty | 6.2.0-2254 | 615      | Mostly Stable      | No change in Custom Cubic gen, BoP gen not tested |
 | Buildcraft  | 7.99.3      | (TODO)      | (Mostly) Stable    | (TODO retest with latest) Needs more testing.<br>Quarry and mining well dig only down to y=0. No other issues known. |
