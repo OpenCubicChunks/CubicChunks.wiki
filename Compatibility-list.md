@@ -50,7 +50,7 @@ Mod list:
 | Skyland (Kegare's) | 1.4.0 | 615        | World Load Crash   | Not working |
 | Tinker's Construct | 2.7.0.26 | 615     | (TODO)             | Needs lots of testing |
 | Twilight Forest | 2.4.0   | 615         | Early Crash        | Too early a version of TF, probably wait for its alpha release |
-| Utility Worlds | 1.1.0    | Any         | Stable             | Earlier versions of UW had problems returning from dimensions |
+| Utility Worlds | 1.1.0    | Any         | Stable             | Earlier versions of UW had problems returning from dimensions. <br>The mining world provides a way for other mods to generate ore |
 | Void Craft  | 0.19.6      | 615         | Ingame (Stable)    | Crash on return from void to Y>255 |
 | WAILA/HWYLA | 1.8.15      | Any         | Stable             | |
 | Xaero's Minimap | 1.13    | Any         | Stable             | Waypoints are flawless, minimap less so |
