@@ -14,6 +14,7 @@ Mod list:
 
 | Mod name            | Status             | Description |
 | ------------------- | ------------------ | ----------- |
+| BetterFonts         | Stable             | |
 | Buildcraft          | (Mostly) Stable    | Needs more testing.<br>Quarry and mining well dig only down to y=0. No other issues known. |
 | FoamFix             | Stable             | Some features may need to be disabled) |
 | Optifine            | Early crash        | |
