@@ -1,4 +1,4 @@
-#What is Cubic Chunks?
+# What is Cubic Chunks?
 
 Everyone knows that Minecraft world is (almost) infinite. You can travel hundreds of thousands of blocks without encountering any limit. But things are not the same when you want to go higher or deeper. This limitation exists since very early Minecraft versions and is the consequence of splitting the world into 16x16x<world height> sections called "Chunks". 
 
@@ -6,7 +6,7 @@ This mod attempts to remove this limitation by changing chunk size to 16x16x16 a
 
 Considering how Minecraft world internally, the unbreakable limit would be about 2147483647 blocks up and 2147483648 blocks down. Beyond that, 32-bit block coordinates would wrap around and result in breaking almost every aspect of the game. In this mod the limit is around 8 million blocks up and down (8388607 blocks up and 8388608 blocks down) due to save format limitations. It's till way more space than anyone would ever need - even reaching the depth limit by digging straight down would take a lot of time.
 
-#The issues with Cubic Chunks and how this mod attempts to solve them
+# The issues with Cubic Chunks and how this mod attempts to solve them
 
 There are a few hard to solve issues when implementing the idea. Especially when implementing it as a mod. Here are a few of them:
  * Skylight calculation:
@@ -33,7 +33,7 @@ There are a few hard to solve issues when implementing the idea. Especially when
 
     In current development stage mod compatibility is very low priority so it's very unlikely to be compatible with anything.
 
-#~~Short~~ history of Cubic Chunks mod
+# ~~Short~~ history of Cubic Chunks mod
 
 Note: this section is mostly based on old MineCrak's thread [How to get higher and deeper worlds?](http://www.minecraftforum.net/forums/mapping-and-modding/mapping-and-modding-tutorials/1571474-worlds-how-to-have-higher-deeper-worlds#fishtaco) and my own experiences.
 
