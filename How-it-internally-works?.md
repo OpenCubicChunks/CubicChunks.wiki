@@ -14,14 +14,14 @@ It contains technical details about how this mod internally works.
    * [OpacityIndex](#opacityindex)
 7. [ASM/Mixin](#asmmixin)
 
-##The Cubic Chunks world types
+## The Cubic Chunks world types
 
 This was not part of the original Tall Worlds Mod, but I wanted to add it for a few reasons:
  * To avoid possibly corrupting vanilla worlds when player accidentally loads them
  * To allow joining non Cubic Chunks servers
  * Because most of the code changes needed to do that are also needed to use Cubic Chunk only in some dimensions
 
-##`Column` and `Cube`
+## `Column` and `Cube`
 
 Normally Minecraft uses `Chunk` class, which represents a 16x256x16 blocks pieces of terrain, and it has only X and Z coordinates. The idea of Cubic Chunks is to change chunk size to 16x16x16 and add Y coordinate to it. But that would require modifying huge sections of the code and would be incompatible with every mod that does anything in any way related to Chunks. And there would be no place to store data that only makes sense in terms of a single block column - like heightmap and biome array.
 
@@ -49,9 +49,9 @@ There are also some methods that have ambiguous meaning with Cubic Chunks, their
 
 *TODO: list problematic methods*
 
-##Something about naming
+## Something about naming
 
-#####Coordinates:
+##### Coordinates:
 
 When referring to different types coordinates it's very easy to get confused if all of them are named `z`, `y` and `z`. To avoid that each type of coordinate has different name in code:
  * Block coordinate in the world: `blockX`, `blockY`, `blockZ` (in older parts of code also `xAbs`, `yAbs`, `zAbs`) 
@@ -60,7 +60,7 @@ When referring to different types coordinates it's very easy to get confused if 
  * Block position relative to something that isn't a cube: `xRel`, `yRel`, `zRel` 
  * Block/Chunk position relative to something where it isn't obvious should also be named properly to avoid confusion
 
-#####Some class names:
+##### Some class names:
 
 Some class names are different than MCP names:
  * `ChunkProviderClient` and `ChunkProviderServer` - these are names `ClientCubeCache` and `ServerCubeCache`
@@ -68,31 +68,31 @@ There is no class that extends `ChunkProviderOverworld`, terrain generation is h
 
 _TODO: this is going to change soon_
 
-##Terrain generation
+## Terrain generation
 
 _TODO: Write this part after refactor PR is merged_
 
-##Chunk loading
+## Chunk loading
 
 _Note: This is going to be outdated very soon_
 
-####Addresses and MapDB
+#### Addresses and MapDB
 CubicChunks uses MapDB library for cube/column data storage. At the time Cuchaz started writing CubicChunks MapDB only supported primitives as keys in the database (it may support objects now). So to keep it fast and simple Cuchaz decided to use `long` as key - the long value called cube address stores cube location. You can read more about it in in [AddressTools class](https://github.com/Barteks2x/CubicChunks/blob/90daa1ccc1cb56ac1c6cdc18f35f7d71b777c1e1/src/main/java/cubicchunks/util/AddressTools.java#L27).
 
-####Client-Server communication - sending block updates and chunk data
+#### Client-Server communication - sending block updates and chunk data
 Minecraft block update packets use a single byte to store height. It means that CubicChunks mod needs to use custom packets to send block updates. It generally works the same way as in vanilla, except that custom packets are used.
 
 Sending Chunk/Cube data also needs custom packets - there is `PacketCube`, `PacketColumn`, `PacketUnloadCube` and `PacketUnloadColumn`.
 
-####PlayerCubeMap
+#### PlayerCubeMap
 
 Vanilla PlayerChunkMap manages loading and unloading chunks as players move in the world. This class is replaced with implementation that loads and unloads Cubes and Columns instead of Chunks. This class also no longer unloads chunks (this may change ion the future)
 
-####CubeGC
+#### CubeGC
 
 CubeGC is used for unloading cubes and columns. It periodically checks each loaded cube if PlayerCubeMap knows about it. If it doesn't know a cube - that cube is queued for unloading. Same for columns.
 
-##Lighting - LightingManager, LightProcessors and OpacityIndex
+## Lighting - LightingManager, LightProcessors and OpacityIndex
 
 _Lighting is going to change soon_
 
@@ -102,9 +102,9 @@ LightingManager is used to handle basic light updates and schedule them. For wor
 
 _TODO: Explain how FirstLightProcessor works? Or link to code?_
 
-###OpacityIndex
+### OpacityIndex
 
-####The data structure
+#### The data structure
 Each entry called `SEGMENT` is an int with binary structure: `TTTTTTTT YYYYYYYY YYYYYYYY YYYYYYYY`
 T is for opacity (or was supposed to be, now it's only 0/1) and Y is height of the entry.
 
@@ -119,13 +119,13 @@ For data to be consistent, opacities must alternate between 0 and 1, no 2 subseq
 For easier tracking of min/max height there is minY and maxY. It's also impossible that there is only 1 segment: instead minY and maxY are used and segment is null. The top and bottom one also must be opaque - if either of them is transparent - they are not needed. This means that there can be only odd amount of segments.
 
 
-####Updating OpacityIndex
+#### Updating OpacityIndex
 
 OpacityIndex starts in trivial state: Segments are null and minY/maxY are None. The whole algorithm is just handling many different states if the data structure with many different possible changes.
 
 So following updating it from there:
 
-#####At the beginning:
+##### At the beginning:
 At the beginning the following things can be done:
  * Set a block to transparent - no changes because everything is transparent by default
  * Set block to opaque. Before the change minY and maxY are none. All that needs to be done is setting their value to Y location of the new block
@@ -165,7 +165,7 @@ There is one more possible case with no segments - `minY`/`maxY` define some lon
 
 Then there are cases with segments...
 
-#####Assuming arbitrary valid segments...
+##### Assuming arbitrary valid segments...
 
 First the code needs to find out which segment we hit.This is done using binary search (that I copied from old TWM version without fully understanding why it works, it just works). The binary search gives the index of segment above the segment that needs changes
 
@@ -188,7 +188,7 @@ And there are even more cases now:
 
 And that's all the cases that need to be handled. To get more details - read the code.
 
-##ASM/Mixin
+## ASM/Mixin
 
 Some things in CubicChunks mod require modifying vanilla code. CubicChunks uses [Mixin](https://github.com/SpongePowered/Mixin/wiki) library to do that. 
 
