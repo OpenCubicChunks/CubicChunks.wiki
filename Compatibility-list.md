@@ -40,7 +40,7 @@ Mod list:
 | More Overlays | 1.12      | ?           | Stable             | Some earlier combinations of this and JEI crash |
 | Mr. Crayfish's Furniture | 4.1.2 | ?    | Stable             | |
 | Mr. Crayfish's Painting | 1.0.2 | ?     | Stable             | |
-| Optifine    | Any         | Any         | Early crash        | This is not going to work |
+| Optifine    | Any         | 640+        | Stable             | |
 | Ore Excavation | 1.3.95   | ?           | Mostly Stable      | Might occasionally not mine multiple blocks at once, but haven't been able to reproduce the bug |
 | Personal Cars | 1.2       | ?           | Stable             | |
 | Platforms   | 1.3.4       | 530         | Stable             | |
