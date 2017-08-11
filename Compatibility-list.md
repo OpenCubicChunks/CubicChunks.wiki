@@ -36,6 +36,7 @@ Mod list:
 | Just Enough Resources | 0.6.1 | ?       | Stable             | |
 | Malisis Doors | 5.2.0     | ?           | Mostly Stable      | Animations don't work above Y=2047, otherwise OK |
 | Master Builders Mod | 1.7 | ?           | Stable             | No obvious problems |
+| Modern Lights | 1.0.3     | 689         | Stable             | |
 | More Overlays | 1.12      | ?           | Stable             | Some earlier combinations of this and JEI crash |
 | Mr. Crayfish's Furniture | 4.1.2 | ?    | Stable             | |
 | Mr. Crayfish's Painting | 1.0.2 | ?     | Stable             | |
