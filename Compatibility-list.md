@@ -16,13 +16,15 @@ Mod list:
 | AbyssalCraft | 1.9.4-pre4 | 615         | Ingame (stable)    | Crashes when return from mod dimension to Y>255 |
 | Aether Legacy | 1.4       | (TODO)      | Mostly stable      | Problems returning from aether in earlier CC versions |
 | BetterFonts | 1.7.4       | Any         | Stable             | There is no conflict possible |
-| BetterFPS   | 1.4.5       | 625           | Stable             | No obvious problems |
+| BetterFPS   | 1.4.5       | 625         | Stable             | No obvious problems |
 | Biomes O'Plenty | 6.2.0-2254 | 625      | Mostly Stable      | No change in Custom Cubic gen, BoP gen not tested |
+| Bloodmoon  | 1.5.1        | 689         | Stable             | More testing needed. Does not crash, but haven't seen a blood moon yet. |
 | Buildcraft  | 7.99.3      | (TODO)      | (Mostly) Stable    | (TODO retest with latest) Needs more testing.<br>Quarry and mining well dig only down to y=0. No other issues known. |
 | Cavern      | 1.7.9       | 615         | Ingame (unstable)  | Doesn't generate terrain in overworld above various Y levels. <br>Will freeze player on attempting to reach those heights |
-| Chisel      | 0.0.9.13    | 625           | Stable             | |
+| Chisel      | 0.0.9.13    | 625         | Stable             | |
 | Corail Pillars | 2.0.0    | ?           | Stable             | This and its extension mods work |
-| Dynamic Lights | (TODO)   | 625           | Stable             | Occasionally doesn't show lights, but that happens with torches anyway |
+| Diamond Glass | 1.1.0     | 689         | Stable             | |
+| Dynamic Lights | (TODO)   | 625         | Stable             | Occasionally doesn't show lights, but that can happen with torches anyway. Not needed if use Optifine. |
 | Earthworks  | 1.3.2       | ?           | Stable             | |
 | Ebon Arts   | 2.5.0a      | ?           | Stable             | |
 | Elevator Mod | 1.3.2      | Any         | Stable             | Earlier versions don't work outside vanilla bounds |
@@ -33,18 +35,21 @@ Mod list:
 | Iron Chest  | 7.0.19.803  | 615         | Stable             | |
 | Journeymap  | Recent      | ?           | Stable             | Map overwrites itself a lot, but waypoints are decent |
 | Just Enough Items | 4.5.0.287 | Any     | Stable             | |
+| Just Enough Pattern Banners | 1.2 | 689 | Stable             | |
 | Just Enough Resources | 0.6.1 | ?       | Stable             | |
-| Malisis Doors | 5.2.0     | ?           | Mostly Stable      | Animations don't work above Y=2047, otherwise OK |
+| Lever & Button Lights | 1.3 | 689       | Stable             | |
+| Malisis Doors | 6.1.3     | 689         | Mostly Stable      | Animations don't work above Y=2047; some doors can't be doubled; otherwise OK |
 | Master Builders Mod | 1.7 | ?           | Stable             | No obvious problems |
 | Modern Lights | 1.0.3     | 689         | Stable             | |
-| More Overlays | 1.12      | ?           | Stable             | Some earlier combinations of this and JEI crash |
+| More Overlays | 1.12      | 689         | Mostly Stable      | Doesn't work below Y=0 |
 | Mr. Crayfish's Furniture | 4.1.2 | ?    | Stable             | |
 | Mr. Crayfish's Painting | 1.0.2 | ?     | Stable             | |
-| Optifine    | Any         | 640+        | Stable             | |
-| Ore Excavation | 1.3.95   | ?           | Mostly Stable      | Might occasionally not mine multiple blocks at once, but haven't been able to reproduce the bug |
+| Mystcraft | 0.13.2.00     | 685         | Ingame (unstable)  | Going to and coming back from the worlds, and loading more chunks once traveled there, is problematic |
+| Optifine    | Any         | 640+        | Stable             | Some shaders also work; Sildur's recommended |
+| Ore Excavation | 1.3.95   | ?           | Mostly Stable      | Might occasionally not mine multiple blocks at once, possibly in connected chunks, but haven't been able to reproduce the bug |
 | Personal Cars | 1.2       | ?           | Stable             | |
 | Platforms   | 1.3.4       | 530         | Stable             | |
-| Quark       | 1.2-92      | ?           | Mostly Stable      | Possible entity problems? <br>Might be caused by spawning lots of guardians |
+| Quark       | 1.2-93      | 689         | Stable      | |
 | Skye's Donuts | 1.2.0     | Any         | Yummy              | |
 | Skyland (Kegare's) | 1.4.0 | 615        | World Load Crash   | Not working |
 | Tinker's Construct | 2.7.0.26 | 615     | (TODO)             | Needs lots of testing |
@@ -52,6 +57,6 @@ Mod list:
 | Utility Worlds | 1.1.0    | ?           | Stable             | Earlier versions of UW had problems returning from dimensions. <br>The mining world provides a way for other mods to generate ore |
 | Void Craft  | 0.19.6      | 615         | Ingame (Stable)    | Crash on return from void to Y>255 |
 | WAILA/HWYLA | 1.8.15      | Any         | Stable             | |
-| Xaero's Minimap | 1.13    | ?           | Stable             | Waypoints are flawless, minimap less so |
+| Xaero's Minimap | 1.13.5  | 689         | Stable             | Waypoints and radar are flawless, minimap less so |
 | XTones      | 1.0.1-3     | ?           | Stable             | |
 
