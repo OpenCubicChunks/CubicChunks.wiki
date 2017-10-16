@@ -6,7 +6,8 @@ In order to make the world's height vary more, one can simply move the `Factor` 
 
 Offset has a similar, more powerful effect, it adds constant height variation to all biomes. Negative values can be used to keep some low height variation biomes at low height variation after increasing `Factor`.
 
-### `Special` slider under `Height Variation` has a very unique effect: high value increases height variation in parts of the terrain that are below biome's natural height, low value makes the height variation lower in these places. This can be used to make terrain with flat mountains and adventurous valleys (low noise factors/height variation factor, high `Special` factor), or with flat valleys and extreme mountains - very low `Special` value. Default value of 0.25 tends towards the latter.
+### `Special` slider
+The `Special` slider under `Height Variation` has a very unique effect: high value increases height variation in parts of the terrain that are below biome's natural height, low value makes the height variation lower in these places. This can be used to make terrain with flat mountains and adventurous valleys (low noise factors/height variation factor, high `Special` factor), or with flat valleys and extreme mountains - very low `Special` value. Default value of 0.25 tends towards the latter.
 
 **Note:** Somehow the effect may be perceived as increased height difference between biomes.
 
