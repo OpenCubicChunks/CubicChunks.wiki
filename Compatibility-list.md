@@ -16,49 +16,50 @@ Mod list:
 | AbyssalCraft | 1.9.4-pre4 | 698         | (TODO)             | Needs testing to see it works now |
 | Aether Legacy | 1.4       | 698         | Stable             | |
 | BetterFonts | 1.7.4       | Any         | Stable             | There is no conflict possible |
-| BetterFPS   | 1.4.5       | 625         | Stable             | No obvious problems |
+| BetterFPS   | 1.4.5       | 773         | Stable             | No obvious problems |
 | Biomes O'Plenty | 6.2.0-2254 | 625      | Mostly Stable      | No change in Custom Cubic gen, BoP gen not tested |
-| Bloodmoon  | 1.5.1        | 689         | Stable             | More testing needed. Does not crash, but haven't seen a blood moon yet. |
-| Buildcraft  | 7.99.3      | (TODO)      | (Mostly) Stable    | (TODO retest with latest) Needs more testing.<br>Quarry and mining well dig only down to y=0. No other issues known. |
-| Cavern      | 1.8.3       | 698         | Early Crash        | |
-| Chisel      | 0.0.9.13    | 625         | Stable             | |
+| Bloodmoon  | 1.5.1        | 723         | Stable             | Moon turns red but no changes to mob spawning in CustomCubic |
+| Buildcraft  | 7.99.3      | 711         | (Mostly) Stable    | Needs more testing.<br>Quarry and mining well dig only down to y=0. No other issues known. |
+| Cavern      | 1.8.3       | 773         | Early Crash        | |
+| Chisel      | 0.0.9.13    | 773         | Stable             | |
 | Compressed Blocks | 1.3   | 698         | Stable             | |
 | Corail Pillars | 2.0.0    | ?           | Stable             | This and its extension mods work |
-| Diamond Glass | 1.1.0     | 689         | Stable             | |
+| Diamond Glass | 1.1.0     | 773         | Stable             | |
 | Dynamic Lights | (TODO)   | 625         | Stable             | Occasionally doesn't show lights, but that can happen with torches anyway. Not needed if use Optifine. |
-| Earthworks  | 1.3.2       | ?           | Stable             | |
-| Ebon Arts   | 2.5.0a      | ?           | Stable             | |
-| Elevator Mod | 1.3.2      | Any         | Stable             | Earlier versions don't work outside vanilla bounds |
+| Earthworks  | 1.3.2       | 773         | Stable             | |
+| Ebon Arts   | 2.5.0a      | 723         | Stable             | |
+| Elevator Mod | 1.3.2      | 711         | Stable             | 1.11.x version works, others not tested outside vanilla bounds |
 | FoamFix     | (TODO)      | (TODO)      | Stable             | (TODO: retest/confirm again) Some features may need to be disabled) |
 | Glazed Terracotta | 0.1.1 | 625         | Stable             | |
-| Hardcore ORE | 0.0.23     | Any         | Stable             | |
-| Infinity Chest (JPN) | 1.2.11 | 625       | Stable             | Great barrel mod, no obvious problems |
-| Iron Chest  | 7.0.19.803  | 615         | Stable             | |
+| Hardcore ORE | 0.0.8c     | 773         | Stable             | |
+| Infinity Chest (JPN) | 1.2.11 | 711     | Stable             | Great barrel mod, no obvious problems |
+| Iron Chest  | 7.0.34.820  | 773         | Stable             | |
 | Journeymap  | Recent      | ?           | Stable             | Map overwrites itself a lot, but waypoints are decent |
-| Just Enough Items | 4.5.0.287 | Any     | Stable             | |
-| Just Enough Pattern Banners | 1.2 | 689 | Stable             | |
-| Just Enough Resources | 0.6.1 | ?       | Stable             | |
+| Just Enough Items | 4.8.0.105 | 773     | Stable             | |
+| Just Enough Pattern Banners | 1.2.1 | 773 | Stable           | |
+| Just Enough Resources | 0.8.4 | 773     | Stable             | |
 | Lever & Button Lights | 1.3 | 689       | Stable             | |
-| Malisis Doors | 6.1.3     | 689         | Mostly Stable      | Animations don't work above Y=2047; some doors can't be doubled; otherwise OK |
+| Malisis Doors | 7.1.0     | 773         | Mostly Stable      | Animations don't work above Y=2047; some doors can't be doubled; otherwise OK |
 | Master Builders Mod | 1.7 | ?           | Stable             | No obvious problems |
-| Modern Lights | 1.0.3     | 689         | Stable             | |
-| More Overlays | 1.12      | 689         | Mostly Stable      | Doesn't work below Y=0 |
-| Mr. Crayfish's Furniture | 4.1.2 | ?    | Stable             | |
-| Mr. Crayfish's Painting | 1.0.2 | ?     | Stable             | |
+| Modern Lights | 1.0.3     | 773         | Stable             | |
+| More Overlays | 1.12      | 773         | Mostly Stable      | Doesn't work below Y=0 |
+| Mr. Crayfish's Furniture | 4.1.5 | 773  | Stable             | |
+| Mr. Crayfish's Painting | 1.0.2 | 711   | Stable             | |
 | Mystcraft | 0.13.2.00     | 698         | Ingame (unstable)  | Chunks don't load beyond a certain range from entrance; can't leave dimension |
 | Open Glider | 1.0.0       | 698         | Stable             | |
 | Optifine    | Any         | 640+        | Stable             | Some shaders also work; Sildur's recommended |
-| Ore Excavation | 1.3.95   | ?           | Mostly Stable      | Might occasionally not mine multiple blocks at once, possibly in connected chunks, but haven't been able to reproduce the bug |
-| Personal Cars | 1.2       | ?           | Stable             | |
-| Platforms   | 1.3.4       | 530         | Stable             | |
-| Quark       | 1.2-93      | 689         | Stable      | |
+| Ore Excavation | 1.4.109  | 773         | Mostly Stable      | Occasionally doesn't mine multiple blocks at once, possibly in connected chunks |
+| Personal Cars | 1.4       | 773         | Stable             | |
+| Platforms   | 1.3.4       | 773         | Stable             | |
+| Quark       | 1.3-112     | 773         | Stable      | |
 | Skye's Donuts | 1.2.0     | Any         | Yummy              | |
 | Skyland (Kegare's) | (TODO) | (TODO)    | (TODO)             | Wasn't working in 615; needs testing in later build |
 | Sugi Forest | (TODO)      | (TODO)      | (TODO)             | Needs testing |
 | Tinker's Construct | 2.7.0.26 | 615     | (TODO)             | Needs lots of testing |
-| Twilight Forest | 2.4.0   | 698         | Stable             | |
-| Utility Worlds | 1.1.0    | ?           | Stable             | The mining world provides a way for other mods to generate ore |
+| Twilight Forest | 3.3.202 | 773         | Stable             | |
+| Utility Worlds | 1.1.0    | 773         | Stable             | The mining world provides a way for other mods to generate ore |
 | Void Craft  | 0.19.6      | 698         | Stable             | |
-| WAILA/HWYLA | 1.8.15      | Any         | Stable             | |
-| Xaero's Minimap | 1.13.5  | 689         | Stable             | Waypoints and radar are flawless, minimap less so |
-| XTones      | 1.0.1-3     | ?           | Stable             | |
+| WAILA/HWYLA | 1.8.20      | Any         | Stable             | |
+| WallpaperCraft | 1.06     | 723         | Stable             | |
+| Xaero's Minimap | 1.14    | 773         | Stable             | Waypoints and radar are flawless, minimap less so |
+| XTones      | 1.0.6-9     | 773         | Stable             | |
