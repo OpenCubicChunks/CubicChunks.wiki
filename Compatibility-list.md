@@ -51,7 +51,8 @@ Mod list:
 | Ore Excavation | 1.4.109  | 773         | Mostly Stable      | Occasionally doesn't mine multiple blocks at once, possibly in connected chunks |
 | Personal Cars | 1.4       | 773         | Stable             | |
 | Platforms   | 1.3.4       | 773         | Stable             | |
-| Quark       | 1.3-112     | 773         | Stable      | |
+| Quantum Storage | 4.4.3   | 773         | Stable             | |
+| Quark       | 1.3-112     | 773         | Stable             | |
 | Skye's Donuts | 1.2.0     | Any         | Yummy              | |
 | Skyland (Kegare's) | (TODO) | (TODO)    | (TODO)             | Wasn't working in 615; needs testing in later build |
 | Sugi Forest | (TODO)      | (TODO)      | (TODO)             | Needs testing |
