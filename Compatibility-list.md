@@ -18,10 +18,11 @@ Mod list:
 | BetterFonts | 1.7.4       | Any         | Stable             | There is no conflict possible |
 | BetterFPS   | 1.4.5       | 773         | Stable             | No obvious problems |
 | Biomes O'Plenty | 6.2.0-2254 | 625      | Mostly Stable      | No change in Custom Cubic gen, BoP gen not tested |
-| Bloodmoon  | 1.5.1        | 723         | Stable             | Moon turns red but no changes to mob spawning in CustomCubic |
+| Bloodmoon  | 1.5.1        | 723         | Stable             | Moon turns red but no changes to mob spawning in CustomCubic | 1.12.2        | Any (?)     | Stable             | Individual cubes animate correctly, up / down animation modes may not work well
 | Buildcraft  | 7.99.3      | 711         | (Mostly) Stable    | Needs more testing.<br>Quarry and mining well dig only down to y=0. No other issues known. |
 | Cavern      | 1.8.3       | 773         | Early Crash        | |
 | Chisel      | 0.0.9.13    | 773         | Stable             | |
+| Chunk Animator | 
 | Compressed Blocks | 1.3   | 698         | Stable             | |
 | Corail Pillars | 2.0.0    | ?           | Stable             | This and its extension mods work |
 | Diamond Glass | 1.1.0     | 773         | Stable             | |
