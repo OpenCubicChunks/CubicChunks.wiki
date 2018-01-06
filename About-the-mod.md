@@ -1,10 +1,10 @@
 # What is Cubic Chunks?
 
-Everyone knows that Minecraft world is (almost) infinite. You can travel hundreds of thousands of blocks without encountering any limit. But things are not the same when you want to go higher or deeper. This limitation exists since very early Minecraft versions and is the consequence of splitting the world into 16x16x<world height> sections called "Chunks". 
+Hopefully everyone reading this knows that Minecraft world is (almost) infinite. You can travel hundreds of thousands of blocks without encountering any limit. But things are not the same when you want to go higher or deeper. This limitation exists since very early Minecraft versions and is the consequence of splitting the world into 16x16x<world height> sections called "Chunks". 
 
 This mod attempts to remove this limitation by changing chunk size to 16x16x16 and stacking them on top of each other. By dynamically loading and unloading these smaller Chunks it's possible to almost completely remove height and depth limits. 
 
-Considering how Minecraft world internally, the unbreakable limit would be about 2147483647 blocks up and 2147483648 blocks down. Beyond that, 32-bit block coordinates would wrap around and result in breaking almost every aspect of the game. In this mod the limit is around 8 million blocks up and down (8388607 blocks up and 8388608 blocks down) due to save format limitations. It's till way more space than anyone would ever need - even reaching the depth limit by digging straight down would take a lot of time.
+Considering how Minecraft works internally, the unbreakable limit would be about 2147483647 blocks up and 2147483648 blocks down. Beyond that, 32-bit block coordinates would wrap around and result in breaking almost every aspect of the game. Making the code work with that would mean designing many algorithms with that wrap-around in mind. In this mod the limit is around 1 billion blocks up and down (1073741823 blocks up and 1073741824 blocks down) and planned change to `2147479551=2^31-4096-1` up and `2147479552=2^31-4096` down (with the subtracted 4096 so that Minecraft will never try to load anything beyond the hard limit)
 
 # The issues with Cubic Chunks and how this mod attempts to solve them
 
