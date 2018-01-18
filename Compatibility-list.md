@@ -21,7 +21,9 @@ Mod list:
 | Bloodmoon  | 1.5.1        | 723         | Stable             | Moon turns red but no changes to mob spawning in CustomCubic | 
 | Buildcraft  | 7.99.3      | 711         | (Mostly) Stable    | Needs more testing.<br>Quarry and mining well dig only down to y=0. No other issues known. |
 | Cavern      | 1.8.3       | 773         | Early Crash        | |
+| ChickenChunks | 1.12.2-2.4.1.71    | 809| Not Working | No crash, but no loaded chunks either.|
 | Chisel      | 0.0.9.13    | 773         | Stable             | |
+| chiselsandbits | 14.11    | 809         | Stable             | |
 | Chunk Animator | 1.12.2        | Any (?)     | Stable             | Individual cubes animate correctly, up / down animation modes may not work well
 | Compressed Blocks | 1.3   | 698         | Stable             | |
 | Corail Pillars | 2.0.0    | ?           | Stable             | This and its extension mods work |
@@ -33,6 +35,8 @@ Mod list:
 | FoamFix     | (TODO)      | (TODO)      | Stable             | (TODO: retest/confirm again) Some features may need to be disabled) |
 | Glazed Terracotta | 0.1.1 | 625         | Stable             | |
 | Hardcore ORE | 0.0.8c     | 773         | Stable             | |
+| Immersive Engineering | 0.12-76     | 809 | Stable           | tools not tested yet |
+| Immersive Petroleum| 1.12.2-1.1.6     | 809 | Mostly Stable           | breaking the distillation tower causes a crash; otherwise fine |
 | Infinity Chest (JPN) | 1.2.11 | 711     | Stable             | Great barrel mod, no obvious problems |
 | Iron Chest  | 7.0.34.820  | 773         | Stable             | |
 | Journeymap  | Recent      | ?           | Stable             | Map overwrites itself a lot, but waypoints are decent |
@@ -54,6 +58,7 @@ Mod list:
 | Platforms   | 1.3.4       | 773         | Stable             | |
 | Quantum Storage | 4.4.3   | 773         | Stable             | |
 | Quark       | 1.3-112     | 773         | Stable             | |
+| Signals | 1.12.2-1.2.0-3     | 809         | Stable             | Signals/Itemhopper/Stations/Routing tested|
 | Skye's Donuts | 1.2.0     | Any         | Yummy              | |
 | Skyland (Kegare's) | (TODO) | (TODO)    | (TODO)             | Wasn't working in 615; needs testing in later build |
 | Sugi Forest | (TODO)      | (TODO)      | (TODO)             | Needs testing |
