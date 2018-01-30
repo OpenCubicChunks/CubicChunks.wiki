@@ -15,7 +15,8 @@ Mod list:
 | Optifine | C7-pre | 640 | Stable | Works 100% |
 | Davincis Vessels | 1.12-6.340 | 778 | Stable | Works at all y levels |
 | UnRide Keybind | 1.0 | 786 | Stable | Works with Davincis (By Barteks2x) |
-| Elevator Mod | 1.12.2-1.3.5 | 778 | Stable | Works at all y levels - 128 apart |
+| OpenBlocks's Elevator Mod | 1.12.2-1.3.5 | 778 | Stable | Works at all y levels - 128 apart |
+| Thut's Elevator Mod (ThutTech) | 6.0.9 | 781 | Stable | * Needs to be tested above 2048 |
 | Chisel | 1.12-0.0.14.18 | 778 | Stable | Works at all y levels |
 | Chisels & Bits | 14.12 | 821 | Stable | Works at all y levels |
 | LittleTiles | 1.5.0-pre57 | 781 | Stable | Works at all y levels |
