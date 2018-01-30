@@ -12,7 +12,7 @@ Mod list:
 
 | Mod name    | Mod version | CC version  | Status             | Description |
 | ----------- | ----------- | ----------- | ------------------ | ----------- |
-|             |             |             |                    |             |
+| Davincis Vessels | 1.12-6.340 | 778 | Stable | Works at all y levels |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
