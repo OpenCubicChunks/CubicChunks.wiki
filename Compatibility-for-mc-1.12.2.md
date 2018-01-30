@@ -10,8 +10,8 @@ Possible status list:
 
 Mod list:
 
-| Mod name    | Mod version | CC version  | Status             | Description |
-| ----------- | ----------- | ----------- | ------------------ | ----------- |
+| Mod name    | Mod version | CC version  | Status             | Description              |
+| ----------- | ----------- | ----------- | ------------------ | ------------------------ |
 | Optifine | C7-pre | 640 | Stable | Works 100% |
 | CTM (Connected Textures Mod) | 1.12-0.2.3.9 | 778 | Stable |             |
 | Davincis Vessels | 1.12-6.340 | 778 | Stable | Works at all y levels |
