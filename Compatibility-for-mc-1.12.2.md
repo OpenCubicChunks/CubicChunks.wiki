@@ -14,12 +14,14 @@ Mod list:
 | ----------- | ----------- | ----------- | ------------------ | ----------- |
 | Optifine | C7-pre | 640 | Stable | Works 100% |
 | Davincis Vessels | 1.12-6.340 | 778 | Stable | Works at all y levels |
+| UnRide Keybind | 1.0 | 786 | Stable | Works with Davincis (By Barteks2x) |
 | Elevator Mod | 1.12.2-1.3.5 | 778 | Stable | Works at all y levels - 128 apart |
 | Chisel | 1.12-0.0.14.18 | 778 | Stable | Works at all y levels |
 | Chisels & Bits | 14.12 | 821 | Stable | Works at all y levels |
 | Quantum Storage | 1.12-4.4.6 | 778 | Stable | Works same as in Vanilla |
 | CTM (Connected Textures Mod) | 1.12-0.2.3.9 | 778 | Stable |             |
 | Architecture Craft | ElytraDev Alpha 1.12-2.68 | 821 | Stable | I.D.'s fixed, AC blocks don't work right on Davinci Vessels? |
+| Faster Ladder Climbing | 1.12-0.1-127 | 799 | Stable | Works at all y levels |
 | Hwyla | 1.8.23-B38_1.12 | 782 | Stable |             |
 | Wawla | 1.12.2-2.5.246 | 782 | Stable |             |
 | JEI | 1.12.2-4.8.5.132 | 782 | Stable |             |
@@ -27,8 +29,7 @@ Mod list:
 | JustEnoughResources | 1.12.2-0.8.5.27 | 782 | Stable |             |
 | BetterFPS | 1.4.8 | 782 | Stable |             |
 | FoamFix | 1.12.2-0.8.2-Anarchy | 786 | Stable |             |
-| UnRide Keybind | 1.0 | 786 | Stable | Works with Davincis (By Barteks2x) |
-|             |             |             |                    |             |
+| TTFR (True Type Font) | 1.12.1-1.9.1 | 786 | Stable |             |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
