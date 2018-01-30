@@ -60,5 +60,5 @@ Working on Edit...
    The offset option here will raise or lower the overall land, including offset height and height variation.
    This magnifies the height difference between biomes.
 
-##Notes
+## Notes
 -To create large islands and caves above sea level, you can set a large value for X-Period in the high noise area, and then set a medium value to Y-Period. To add the water caves below sea level, just increase special factor in height variation.
