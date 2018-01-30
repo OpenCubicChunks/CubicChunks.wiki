@@ -61,4 +61,6 @@ Working on Edit...
    This magnifies the height difference between biomes.
 
 ## Notes
--To create large islands and caves above sea level, you can set a large value for X-Period in the high noise area, and then set a medium value to Y-Period. To add the water caves below sea level, just increase special factor in height variation.
+-To create large islands and caves above sea level, you can set a large value for X-Period in the high noise area, and then set a medium value to Y-Period. Keep the low noise and selector noise values to a minimum.
+-To add the water caves below sea level, just increase special factor in height variation.
+-To create Larger biomes, you can click on the preset button on page 1 and find biome size and manually enter larger values.
