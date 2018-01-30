@@ -1,5 +1,5 @@
 #### Current (1.11.2) mod compatibility list:
- * [[Compatilility list|Compatibility list]]
+ * [[Compatibility list|Compatibility list]]
 
 ------------------------------------
 ## Note: The sections below are left only because there is no currently maintained replacement. While some of it may still be true, some of the outdated information there may be wrong or misleading.
