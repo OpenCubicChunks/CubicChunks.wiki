@@ -13,7 +13,7 @@ Mod list:
 | Mod name    | Mod version | CC version  | Status             | Description |
 | ----------- | ----------- | ----------- | ------------------ | ----------- |
 | Davincis Vessels | 1.12-6.340 | 778 | Stable | Works at all y levels |
-|             |             |             |                    |             |
+| Elevator Mod | 1.12.2-1.3.5 | 778 | Stable | Works at all y levels - 128 apart |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
