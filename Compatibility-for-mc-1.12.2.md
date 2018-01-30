@@ -12,12 +12,12 @@ Mod list:
 
 | Mod name    | Mod version | CC version  | Status             | Description |
 | ----------- | ----------- | ----------- | ------------------ | ----------- |
-| Optifine | C7pre | 640            | Stable | works 100% |
+| Optifine | C7-pre | 640 | Stable | Works 100% |
 | Davincis Vessels | 1.12-6.340 | 778 | Stable | Works at all y levels |
 | Elevator Mod | 1.12.2-1.3.5 | 778 | Stable | Works at all y levels - 128 apart |
 | Chisel | 1.12-0.0.14.18 | 778 | Stable | Works at all y levels |
-| Quantum Storage | 1.12-4.4.6 | 778 | Stable | Works same as in Vanilla |
 | Chisels & Bits | 14.12 | 821 | Stable | Works at all y levels |
+| Quantum Storage | 1.12-4.4.6 | 778 | Stable | Works same as in Vanilla |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
