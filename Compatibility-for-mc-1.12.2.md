@@ -12,6 +12,7 @@ Mod list:
 
 | Mod name    | Mod version | CC version  | Status             | Description |
 | ----------- | ----------- | ----------- | ------------------ | ----------- |
+| Optifine | C7pre | 640            | Stable | works 100% |
 | Davincis Vessels | 1.12-6.340 | 778 | Stable | Works at all y levels |
 | Elevator Mod | 1.12.2-1.3.5 | 778 | Stable | Works at all y levels - 128 apart |
 | Chisel | 1.12-0.0.14.18 | 778 | Stable | Works at all y levels |
