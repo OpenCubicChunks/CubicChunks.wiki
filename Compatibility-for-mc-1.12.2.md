@@ -20,10 +20,10 @@ Mod list:
 | Quantum Storage | 1.12-4.4.6 | 778 | Stable | Works same as in Vanilla |
 | CTM (Connected Textures Mod) | 1.12-0.2.3.9 | 778 | Stable |             |
 | Architecture Craft | ElytraDev Alpha 1.12-2.68 | 821 | Stable | I.D.'s fixed, AC blocks don't work right on Davinci Vessels? |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
+| Hwyla | 1.8.23-B38_1.12 | 782 | Stable |             |
+| JEI | 1.12.2-4.8.5.132 | 782 | Stable |             |
+| JEPB | 1.12-1.2.1 | 782 | Stable |             |
+| JustEnoughResources | 1.12.2-0.8.5.27 | 782 | Stable |             |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
