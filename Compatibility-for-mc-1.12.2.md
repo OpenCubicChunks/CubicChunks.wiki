@@ -16,7 +16,7 @@ Mod list:
 | Elevator Mod | 1.12.2-1.3.5 | 778 | Stable | Works at all y levels - 128 apart |
 | Chisel | 1.12-0.0.14.18 | 778 | Stable | Works at all y levels |
 | Quantum Storage | 1.12-4.4.6 | 778 | Stable | Works same as in Vanilla |
-|             |             |             |                    |             |
+| Chisels & Bits | 14.12 | 821 | Stable | Works at all y levels |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
