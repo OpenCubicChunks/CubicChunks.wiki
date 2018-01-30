@@ -22,7 +22,7 @@ Use the `Offset` slider under Height (Page 3) to control the world height. This 
 
 
 Working on Edit...
-#### What does each individual option do?
+# What does each individual option do?
 
 ## Height
    Factor - This option sets the variable heights of the biomes.  
