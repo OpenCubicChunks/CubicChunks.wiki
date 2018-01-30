@@ -21,12 +21,13 @@ Mod list:
 | CTM (Connected Textures Mod) | 1.12-0.2.3.9 | 778 | Stable |             |
 | Architecture Craft | ElytraDev Alpha 1.12-2.68 | 821 | Stable | I.D.'s fixed, AC blocks don't work right on Davinci Vessels? |
 | Hwyla | 1.8.23-B38_1.12 | 782 | Stable |             |
+| Wawla | 1.12.2-2.5.246 | 782 | Stable |             |
 | JEI | 1.12.2-4.8.5.132 | 782 | Stable |             |
 | JEPB | 1.12-1.2.1 | 782 | Stable |             |
 | JustEnoughResources | 1.12.2-0.8.5.27 | 782 | Stable |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
+| BetterFPS | 1.4.8 | 782 | Stable |             |
+| FoamFix | 1.12.2-0.8.2-Anarchy | 786 | Stable |             |
+| UnRide Keybind | 1.0 | 786 | Stable | Works with Davincis (By Barteks2x) |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
