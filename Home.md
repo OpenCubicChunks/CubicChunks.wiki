@@ -1,5 +1,5 @@
-#### Current (1.11.2) mod compatibility list:
- * [[Compatibility list|Compatibility list]]
+#### Cubic Chunks mod Compatibility lists:
+ * [[Compatibility list for MC 1.11.2|Compatibility list]]
 
 ------------------------------------
 ## Note: The sections below are left only because there is no currently maintained replacement. While some of it may still be true, some of the outdated information there may be wrong or misleading.
