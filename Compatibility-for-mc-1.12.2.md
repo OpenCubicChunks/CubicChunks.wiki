@@ -18,8 +18,8 @@ Mod list:
 | Chisel | 1.12-0.0.14.18 | 778 | Stable | Works at all y levels |
 | Chisels & Bits | 14.12 | 821 | Stable | Works at all y levels |
 | Quantum Storage | 1.12-4.4.6 | 778 | Stable | Works same as in Vanilla |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
+| CTM (Connected Textures Mod) | 1.12-0.2.3.9 | 778 | Stable |             |
+| Architecture Craft | ElytraDev Alpha 1.12-2.68 | 821 | Stable | I.D.'s fixed, AC blocks don't work right on Davinci Vessels? |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
