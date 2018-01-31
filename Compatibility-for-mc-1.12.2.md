@@ -24,6 +24,19 @@ Mod list:
 | Quantum Storage | 1.12-4.4.6 | 778 | Stable | Works same as in Vanilla |
 | Architecture Craft | ElytraDev Alpha 1.12-2.68 | 821 | Stable | I.D.'s fixed, AC blocks don't work right on Davinci Vessels? |
 | Faster Ladder Climbing | 1.12-0.1-127 | 799 | Stable | Works at all y levels |
+| CoFH Core | 4.3.10.5 | 821 | Stable | CoFH World not tested |
+| Redstone Flux | 2.0.1.2 | 821 | Stable | (Needed for CoFH Core) |
+| OpenModsLib | 0.11.5 | 821 | Stable |             |
+| Thermal Cultivation | 0.1.5.3 | 821 | Stable |             |
+| Thermal Dynamics | 2.3.10.4 | 821 | Stable |             |
+| Thermal Expansion | 5.3.10.15 | 821 | Stable |             |
+| Thermal Foundation | 2.3.10.6 | 821 | Stable |             |
+| Tinker I/O | 1.12.2-release 2.6.0a | 821 | Stable |             |
+| Tinkers' Tool Leveling | 1.12-1.0.3.DEV.56fac4f | 821 | Stable |             |
+| Tinkers' Construct | 1.12.2-2.9.0.55 | 821 | Stable |             |
+| Tinkers' Defense | 1.4.2.4a | 821 | Stable |             |
+| OpenBlocks | 1.12.2-1.7.5 | 821 | Mostly Stable | HMP and Cartographer not working (Vanilla too?) |
+| Immersive Engineering | 0.12-76 | 821 | Mostly Stable | Can't install Drill Head |
 | Fast Leaf Decay | 14 | 821 | Stable |             |
 | Morpheus | 1.12-3.3.2 | 821 | Stable |             |
 | Hwyla | 1.8.23-B38_1.12 | 782 | Stable |             |
