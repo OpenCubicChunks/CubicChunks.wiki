@@ -16,7 +16,7 @@ Mod list:
 | BetterFPS | 1.4.8 | 782 | Stable |             |
 | Chisel | 1.12-0.0.14.18 | 778 | Stable | Works at all y levels |
 | Chisels & Bits | 14.12 | 821 | Stable | Works at all y levels |
-| CoFH Core | 4.3.10.5 | 821 | Stable | CoFH World not tested |
+| CoFH Core | 4.3.10.5 | 821 | Mostly Stable | Block cmds only work in Vanilla range |
 | CTM (Connected Textures Mod) | 1.12-0.2.3.9 | 778 | Stable |             |
 | Davincis Vessels | 1.12-6.340 | 778 | Stable | Works at all y levels |
 | Fast Leaf Decay | 14 | 821 | Stable |             |
