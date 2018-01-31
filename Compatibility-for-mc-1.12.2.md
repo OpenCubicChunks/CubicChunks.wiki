@@ -25,7 +25,7 @@ Mod list:
 | Architecture Craft | ElytraDev Alpha 1.12-2.68 | 821 | Stable | I.D.'s fixed, AC blocks don't work right on Davinci Vessels? |
 | Faster Ladder Climbing | 1.12-0.1-127 | 799 | Stable | Works at all y levels |
 | CoFH Core | 4.3.10.5 | 821 | Stable | CoFH World not tested |
-| Redstone Flux | 2.0.1.2 | 821 | Stable | (Needed for CoFH Core + TC I/O) |
+| Redstone Flux | 2.0.1.2 | 821 | Stable | (Needed for CoFH Core + Tinker I/O) |
 | OpenModsLib | 0.11.5 | 821 | Stable |             |
 | Thermal Cultivation | 0.1.5.3 | 821 | Stable |             |
 | Thermal Dynamics | 2.3.10.4 | 821 | Stable |             |
