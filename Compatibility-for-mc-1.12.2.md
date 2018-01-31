@@ -53,31 +53,23 @@ Mod list:
 |             |             |             |                    |             |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
+
+
+-Temporary Area:-
+
+*Outside Bounds: Needs to be tested on Y<0, Y>256 and Y>2048
+
+Mods not yet tested:
+
+| Mod name    |   Mod Link  | What to test |
+| ----------- | ----------- | ----------- |
+| AE2 | https://minecraft.curseforge.com/projects/applied-energistics-2/files | Meteor Gen and Outside Bounds |
+| Astral Sorcery | https://minecraft.curseforge.com/projects/astral-sorcery/files | Structure Gen and Interactions Outside Bounds |
+| Computer Craft | https://minecraft.curseforge.com/projects/computercraft/files | Computer and Turtle behaviour Outside Bounds and programs that interact Outside Bounds |
+| DimDoors | https://github.com/DimensionalDevelopment/DimDoors/releases | Basically, everything |
+| Draconic Evolution | https://minecraft.curseforge.com/projects/draconic-evolution/files | Mod's Boss Chaos Island on the End gen (every 10000 blocks in X and/or Z) and blocks/mechanics behaviour Outside Bounds |
+| Environmental Tech | https://minecraft.curseforge.com/projects/environmental-tech/files | Void Miners and Outside Bounds |
+| Flux Networks | https://minecraft.curseforge.com/projects/flux-networks/files | Normal Coords for the Items and Outside Bounds |
+| Large Veins | https://minecraft.curseforge.com/projects/large-veins/files | Check if they World Gen |
+| PSI | https://minecraft.curseforge.com/projects/psi/files | Spell Programs that affect Outside Bounds and normal spells Outside Bounds |
+| RFTools Dimensions | https://minecraft.curseforge.com/projects/rftools-dimensions/files | Check if can generate new/custom dimensions and if its possiple to build above Y=256 and bello Y=0 |
