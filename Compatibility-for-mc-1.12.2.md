@@ -30,7 +30,7 @@ Mod list:
 | LittleTiles | 1.5.0-pre57 | 781 | Stable | Works at all y levels |
 | Morpheus | 1.12-3.3.2 | 821 | Stable |             |
 | OpenBlocks | 1.12.2-1.7.5 | 821 | Mostly Stable | HMP, Cartographer and Elevator not working |
-| OpenBlocks's Elevator Mod | 1.12.2-1.3.5 | 778 | Stable | Works at all y levels - Up to 128 apart |
+| OpenBlocks's Elevator Mod | 1.12.2-1.3.5 | 778 | Stable | Works at all y levels - Up to 256 apart, depending on render distance |
 | OpenModsLib | 0.11.5 | 821 | Stable |             |
 | Optifine | C7-pre | 640 | Stable | Works 100% |
 | Quantum Storage | 1.12-4.4.6 | 778 | Stable | Works same as in Vanilla |
