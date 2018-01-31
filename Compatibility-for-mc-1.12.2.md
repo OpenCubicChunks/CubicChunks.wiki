@@ -46,7 +46,7 @@ Mod list:
 | Thut's Elevator Mod (ThutTech) | 6.0.9 | 781 | Stable | Works at all y levels |
 | TTFR (True Type Font) | 1.12.1-1.9.1 | 786 | Stable |             |
 | UnRide Keybind | 1.0 | 786 | Stable | Works with Davincis (By Barteks2x) |
-| Utility Worlds |             |             | Stable | Dimensions have vanilla heights |
+| Utility Worlds | 1.12_1.1.0 | Any | Stable | Dimensions have vanilla heights |
 | Wawla | 1.12.2-2.5.246 | 782 | Stable |             |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
