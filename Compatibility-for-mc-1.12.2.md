@@ -35,6 +35,7 @@ Mod list:
 | Optifine | C7-pre | 640 | Stable | Works 100% |
 | Quantum Storage | 1.12-4.4.6 | 778 | Stable | Works same as in Vanilla |
 | Redstone Flux | 2.0.1.2 | 821 | Stable | (Needed for CoFH Core + Tinker I/O) |
+| SGCraft | 1.14.2-mc1.12.2 | 822 | Extremely Bugged | Gates can only connect to loaded chunks, rendering is very broken |
 | Stairdoors | 1.12 release | 822 | Stable | Fully functional |
 | Thermal Cultivation | 0.1.5.3 | 821 | Stable |             |
 | Thermal Dynamics | 2.3.10.4 | 821 | Stable |             |
@@ -49,7 +50,14 @@ Mod list:
 | UnRide Keybind | 1.0 | 786 | Stable | Works with Davincis (By Barteks2x) |
 | Utility Worlds | 1.12_1.1.0 | Any | Stable | Dimensions have vanilla heights |
 | Wawla | 1.12.2-2.5.246 | 782 | Stable |             |
-| SGCraft | 1.14.2-mc1.12.2 | 822 | Extremely Bugged | Gates can only connect to loaded chunks, rendering is very broken |
+|             |             |             |                    |             |
+|             |             |             |                    |             |
+|             |             |             |                    |             |
+|             |             |             |                    |             |
+|             |             |             |                    |             |
+|             |             |             |                    |             |
+|             |             |             |                    |             |
+|             |             |             |                    |             |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
