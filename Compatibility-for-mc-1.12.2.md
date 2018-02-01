@@ -24,7 +24,7 @@ Mod list:
 | Faster Ladder Climbing | 1.12-0.1-127 | 799 | Stable | Works at all y levels |
 | FoamFix | 1.12.2-0.8.2-Anarchy | 786 | Stable |             |
 | Hwyla | 1.8.23-B38_1.12 | 782 | Stable |             |
-| Immersive Engineering | 0.12-76 | 821 | Mostly Stable | Can't install Drill Head |
+| Immersive Engineering | 0.12-76 | 821 | Stable | Can't install Drill Head(unrelated to CC) |
 | JEI | 1.12.2-4.8.5.138 | 822 | Stable |             |
 | JEPB | 1.12-1.2.1 | 782 | Stable |             |
 | JourneyMap | 1.12.2-5.5.2 | 822 | Stable | Map doesn't build up. However waypoints work, except for the beams. |
