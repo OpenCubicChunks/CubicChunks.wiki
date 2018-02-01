@@ -14,6 +14,7 @@ Mod list:
 | ----------- | ----------- | ----------- | ------------------ | --------------- |
 | Architecture Craft | ElytraDev Alpha 1.12-2.68 | 821 | Stable | I.D.'s fixed, AC blocks don't work right on Davinci Vessels? |
 | BetterFPS | 1.4.8 | 782 | Stable |             |
+| Chameleon | 1.12-4.1.3 | 822 | Stable |             |
 | Chisel | 1.12-0.1.1.26 | 822 | Stable | Works at all y levels |
 | Chisels & Bits | 14.12 | 821 | Stable | Works at all y levels |
 | CoFH Core | 4.3.10.5 | 821 | Mostly Stable | Block cmds only work in Vanilla range |
@@ -39,6 +40,7 @@ Mod list:
 | Redstone Flux | 2.0.1.2 | 821 | Stable | (Needed for CoFH Core + Tinker I/O) |
 | SGCraft | 1.14.2-mc1.12.2 | 822 | Extremely Bugged | Gates can only connect to loaded chunks, rendering is very broken |
 | Stairdoors | 1.12 release | 822 | Stable | Fully functional |
+| Storage Drawers | 1.12.2-5.3.4 | 822 | Stable |             |
 | Thermal Cultivation | 0.1.5.3 | 821 | Stable |             |
 | Thermal Dynamics | 2.3.10.4 | 821 | Stable |             |
 | Thermal Expansion | 5.3.10.15 | 821 | Stable |             |
