@@ -14,17 +14,17 @@ Mod list:
 | ----------- | ----------- | ----------- | ------------------ | --------------- |
 | Architecture Craft | ElytraDev Alpha 1.12-2.68 | 821 | Stable | I.D.'s fixed, AC blocks don't work right on Davinci Vessels? |
 | BetterFPS | 1.4.8 | 782 | Stable |             |
-| Chisel | 1.12-0.0.14.18 | 778 | Stable | Works at all y levels |
+| Chisel | 1.12-0.1.1.26 | 822 | Stable | Works at all y levels |
 | Chisels & Bits | 14.12 | 821 | Stable | Works at all y levels |
 | CoFH Core | 4.3.10.5 | 821 | Mostly Stable | Block cmds only work in Vanilla range |
-| CTM (Connected Textures Mod) | 1.12-0.2.3.9 | 778 | Stable |             |
+| CTM (Connected Textures Mod) | 1.12-0.2.3.12 | 822 | Stable |             |
 | Davincis Vessels | 1.12-6.340 | 778 | Stable | Works at all y levels |
 | Fast Leaf Decay | 14 | 821 | Stable |             |
 | Faster Ladder Climbing | 1.12-0.1-127 | 799 | Stable | Works at all y levels |
 | FoamFix | 1.12.2-0.8.2-Anarchy | 786 | Stable |             |
 | Hwyla | 1.8.23-B38_1.12 | 782 | Stable |             |
 | Immersive Engineering | 0.12-76 | 821 | Mostly Stable | Can't install Drill Head |
-| JEI | 1.12.2-4.8.5.132 | 782 | Stable |             |
+| JEI | 1.12.2-4.8.5.138 | 822 | Stable |             |
 | JEPB | 1.12-1.2.1 | 782 | Stable |             |
 | JourneyMap | 1.12.2-5.5.2 | 822 | Stable | Map doesn't build up. However waypoints work, except for the beams. |
 | JustEnoughResources | 1.12.2-0.8.5.27 | 782 | Stable |             |
