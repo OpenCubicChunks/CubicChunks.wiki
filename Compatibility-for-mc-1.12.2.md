@@ -29,6 +29,7 @@ Mod list:
 | JourneyMap | 1.12.2-5.5.2 | 822 | Stable | Map doesn't build up. However waypoints work, except for the beams. |
 | JustEnoughResources | 1.12.2-0.8.5.27 | 782 | Stable |             |
 | LittleTiles | 1.5.0-pre57 | 781 | Stable | Works at all y levels |
+| Mantle | 1.12-1.3.1.21 | 822 | Stable |             |
 | Morpheus | 1.12-3.3.2 | 821 | Stable |             |
 | OpenBlocks | 1.12.2-1.7.5 | 821 | Mostly Stable | HMP, Cartographer and Elevator not working |
 | OpenBlocks's Elevator Mod | 1.12.2-1.3.5 | 778 | Stable | Works at all y levels - Up to 256 apart, depending on render distance |
