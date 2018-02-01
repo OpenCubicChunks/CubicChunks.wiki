@@ -26,6 +26,7 @@ Mod list:
 | Immersive Engineering | 0.12-76 | 821 | Mostly Stable | Can't install Drill Head |
 | JEI | 1.12.2-4.8.5.132 | 782 | Stable |             |
 | JEPB | 1.12-1.2.1 | 782 | Stable |             |
+| JourneyMap | 1.12.2-5.5.2 | 822 | Stable | Map doesn't build up. However waypoints work, except for the beams. |
 | JustEnoughResources | 1.12.2-0.8.5.27 | 782 | Stable |             |
 | LittleTiles | 1.5.0-pre57 | 781 | Stable | Works at all y levels |
 | Morpheus | 1.12-3.3.2 | 821 | Stable |             |
