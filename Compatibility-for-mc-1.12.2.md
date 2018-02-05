@@ -78,6 +78,7 @@ Mods not yet tested:
 | ----------- | ----------- | ----------- |
 | AE2 | https://minecraft.curseforge.com/projects/applied-energistics-2/files | Meteor Gen and Outside Bounds |
 | Astral Sorcery | https://minecraft.curseforge.com/projects/astral-sorcery/files | Structure Gen and Interactions Outside Bounds |
+| Blood Magic | https://minecraft.curseforge.com/projects/blood-magic | The mod |
 | Build Craft | https://minecraft.curseforge.com/projects/buildcraft/files | Everything |
 | Computer Craft | https://minecraft.curseforge.com/projects/computercraft/files | Computer and Turtle behaviour Outside Bounds and programs that interact Outside Bounds |
 | DimDoors | https://github.com/DimensionalDevelopment/DimDoors/releases | Basically, everything |
@@ -89,3 +90,4 @@ Mods not yet tested:
 | Ore Shrubs | https://minecraft.curseforge.com/projects/ore-shrubs/files | World Gen and if Shrubs grow Outside Bounds
 | PSI | https://minecraft.curseforge.com/projects/psi/files | Spell Programs that affect Outside Bounds and normal spells Outside Bounds |
 | RFTools Dimensions | https://minecraft.curseforge.com/projects/rftools-dimensions/files | Check if can generate new/custom dimensions and if its possiple to build above Y=256 and bello Y=0 |
+| Twilight Forest | https://minecraft.curseforge.com/projects/the-twilight-forest | See if it loads chunks properly |
