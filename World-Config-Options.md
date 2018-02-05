@@ -25,20 +25,22 @@ Working on Edit...
 # What does each individual option do?
 
 ## Height
-   Factor - This option sets the variable heights of the biomes.  
-            Setting a larger number here can create cliffs between biomes and at rivers.
-   Offset - This will set the height for your world. 
-            This can be set independent of sea level to have all biome heights offset to higher Y coordinates.
+Factor - This option sets the variable heights of the biomes.  Setting a larger number here can create cliffs between biomes and at rivers.
+   
+Offset - This will set the height for your world. This can be set independent of sea level to have all biome heights offset to higher Y coordinates.
 
 ## Height Variation
-   Factor - This breaks up the terrain and creates mountains and islands above the biome height.
-   Special - This option erodes the land and creates voids below the biome height.
-   Offset - Adds islands above and voids below biome height at up to equal offset values.
+   
+Factor - This breaks up the terrain and creates mountains and islands above the biome height.
+
+Special - This option erodes the land and creates voids below the biome height.
+
+Offset - Adds islands above and voids below biome height at up to equal offset values.
 
 ## Noise
    Period X,Y,Z - This will mostly determine how large your landmasses area and how smoothly they are built.
                   Low numbers will yield lots of smaller islands while large numbers create huge islands.
-   Octaves - When placing or deleting land, this determines how big your 'paintbrush' is.
+    Octaves - When placing or deleting land, this determines how big your 'paintbrush' is.
              A small number indicates large edits while smaller numbers can make finer adjustments.
              You will notice many circular shapes on smaller island with the smallest setting.
    Factor - Magnifies the effects of the Period on X,Y,Z and can extend the effects on Y like height variation.
