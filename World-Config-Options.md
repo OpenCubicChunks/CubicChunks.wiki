@@ -38,12 +38,14 @@ Special - This option erodes the land and creates voids below the biome height.
 Offset - Adds islands above and voids below biome height at up to equal offset values.
 
 ## Noise
-   Period X,Y,Z - This will mostly determine how large your landmasses area and how smoothly they are built.
+Period X,Y,Z - This will mostly determine how large your landmasses area and how smoothly they are built.
                   Low numbers will yield lots of smaller islands while large numbers create huge islands.
-    Octaves - When placing or deleting land, this determines how big your 'paintbrush' is.
+    
+Octaves - When placing or deleting land, this determines how big your 'paintbrush' is.
              A small number indicates large edits while smaller numbers can make finer adjustments.
              You will notice many circular shapes on smaller island with the smallest setting.
-   Factor - Magnifies the effects of the Period on X,Y,Z and can extend the effects on Y like height variation.
+   
+Factor - Magnifies the effects of the Period on X,Y,Z and can extend the effects on Y like height variation.
 ### Depth Noise
    Each biome has a natural height range and this determines how it behaves in those ranges.
    Effects only visible when High/Low/Selector noise settings are off/low.
