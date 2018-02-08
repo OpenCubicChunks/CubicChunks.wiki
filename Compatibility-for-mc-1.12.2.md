@@ -12,6 +12,7 @@ Mod list:
 
 | Mod name    | Mod version | CC version  | Status             | Description     |
 | ----------- | ----------- | ----------- | ------------------ | --------------- |
+| Aroma1997's Dimensonial World | 2.0.0.2 b65 | 821 | Stable | Great for adding ores after generating Custom Cubic worlds |
 | Architecture Craft | ElytraDev Alpha 1.12-2.68 | 821 | Stable | I.D.'s fixed, AC blocks don't work right on Davinci Vessels? |
 | BetterFPS | 1.4.8 | 782 | Stable |             |
 | Chameleon | 1.12-4.1.3 | 822 | Stable |             |
