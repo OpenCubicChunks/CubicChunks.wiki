@@ -26,6 +26,7 @@ Mod list:
 | FoamFix | 1.12.2-0.8.2-Anarchy | 786 | Stable |             |
 | Hwyla | 1.8.23-B38_1.12 | 782 | Stable |             |
 | Immersive Engineering | 0.12-76 | 821 | Stable | Can't install Drill Head(unrelated to CC) |
+| Immersive Petroleum| 1.12.2-1.1.6     | 809 | Mostly Stable           | breaking the distillation tower causes a crash; otherwise fine |
 | JEI | 1.12.2-4.8.5.138 | 822 | Stable |             |
 | JEPB | 1.12-1.2.1 | 782 | Stable |             |
 | JourneyMap | 1.12.2-5.5.2 | 822 | Stable | Map doesn't build up. However waypoints work, except for the beams. |
@@ -39,6 +40,7 @@ Mod list:
 | Optifine | C7-pre | 640 | Stable | Works 100% |
 | Quantum Storage | 1.12-4.4.6 | 778 | Stable | Works same as in Vanilla |
 | Redstone Flux | 2.0.1.2 | 821 | Stable | (Needed for CoFH Core + Tinker I/O) |
+| Signals | 1.12.2-1.2.0-3     | 809         | Stable             | Signals/Itemhopper/Stations/Routing tested|
 | SGCraft | 1.14.2-mc1.12.2 | 822 | Extremely Bugged | Gates can only connect to loaded chunks, rendering is very broken |
 | Stairdoors | 1.12 release | 822 | Stable | Fully functional |
 | Storage Drawers | 1.12.2-5.3.4 | 822 | Stable |             |
