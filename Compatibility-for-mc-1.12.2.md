@@ -27,6 +27,7 @@ Mod list:
 | Hwyla | 1.8.23-B38_1.12 | 782 | Stable |             |
 | Immersive Engineering | 0.12-76 | 821 | Stable | Can't install Drill Head(unrelated to CC) |
 | Immersive Petroleum| 1.12.2-1.1.6     | 809 | Mostly Stable           | breaking the distillation tower causes a crash; otherwise fine |
+| Industrialcraft 2 | 2.8.16-ex112 | 822 | Mostly Stable | Rubber Trees don't like spawning in regular worlds, Industrial TNT crashes the game, there are likely other problems |
 | JEI | 1.12.2-4.8.5.138 | 822 | Stable |             |
 | JEPB | 1.12-1.2.1 | 782 | Stable |             |
 | JourneyMap | 1.12.2-5.5.2 | 822 | Stable | Map doesn't build up. However waypoints work, except for the beams. |
