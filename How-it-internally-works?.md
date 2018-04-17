@@ -96,7 +96,7 @@ Sending Chunk/Cube data also needs custom packets - there is `PacketCube`, `Pack
 
 #### PlayerCubeMap
 
-Vanilla PlayerChunkMap manages loading and unloading chunks as players move in the world. This class is replaced with implementation that loads and unloads Cubes and Columns instead of Chunks. This class also no longer unloads chunks (this may change ion the future)
+Vanilla PlayerChunkMap manages loading and unloading chunks as players move in the world. This class is replaced with implementation that loads and unloads Cubes and Columns instead of Chunks. This class also no longer unloads chunks (this may change in the future)
 
 #### CubeGC
 
