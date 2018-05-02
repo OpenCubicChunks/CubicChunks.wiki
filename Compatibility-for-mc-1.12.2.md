@@ -21,7 +21,7 @@ Mod list:
 | CoFH Core | 4.3.10.5 | 821 | Mostly Stable | Block cmds only work in Vanilla range |
 | CTM (Connected Textures Mod) | 1.12-0.2.3.12 | 822 | Stable |             |
 | Davincis Vessels | 1.12-6.340 | 778 | Stable | Works at all y levels |
-| DimDoors |3.0.8-271 | 833 | Crash on World Load | Not Compatible |
+| Dimensional Doors |3.0.8-271 | 833 | Crash on World Load | Not Compatible |
 | Fast Leaf Decay | 14 | 821 | Stable |             |
 | Faster Ladder Climbing | 1.12-0.1-127 | 799 | Stable | Works at all y levels |
 | FoamFix | 1.12.2-0.8.2-Anarchy | 786 | Stable |             |
