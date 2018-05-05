@@ -21,9 +21,12 @@ Mod list:
 | CoFH Core | 4.3.10.5 | 821 | Mostly Stable | Block cmds only work in Vanilla range |
 | CTM (Connected Textures Mod) | 1.12-0.2.3.12 | 822 | Stable |             |
 | Davincis Vessels | 1.12-6.340 | 778 | Stable | Works at all y levels |
+| Dynamic Surroundings | 1.12.2-3.9.4.12 | 835 | Ingame (Unstable) | Crashes generate from exploring world
+| Extra Utilities | 1.12.2-1.7.6 | 835 | World Load Crash | Only when entering the Deep Dark it crashes
 | Fast Leaf Decay | 14 | 821 | Stable |             |
 | Faster Ladder Climbing | 1.12-0.1-127 | 799 | Stable | Works at all y levels |
 | FoamFix | 1.12.2-0.8.2-Anarchy | 786 | Stable |             |
+| ForgeMultipart | 2.4.0.45 | 835 | World Load Crash |             |
 | GregTech CE | alpha (all) | 833 | Stable | Works at all heights |
 | Hwyla | 1.8.23-B38_1.12 | 782 | Stable |             |
 | Immersive Engineering | 0.12-76 | 821 | Stable | Can't install Drill Head(unrelated to CC) |
