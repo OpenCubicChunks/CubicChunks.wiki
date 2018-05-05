@@ -1,11 +1,11 @@
 This is meant to be the community maintained mod compatibility list. If people start abusing it, I will only allow certain people to access it. Don't remove this part. Always mention the exact cubic chunks build or commit hash used when testing, and the tested mod version. The mod list should be organized alphabetically by mod name. Don't specify version "Any" unless you really are absolutely sure there is nothing in cubic chunks that could break this mod.
 
 Possible status list:
- * Early crash - it crashes before main menu
- * World load crash - crash when loading/creating the world
- * Ingame (unstable) - you get get into the game, but you can get crashes even when not using a specific mod feature
- * Ingame (stable) - the game doesn't crash as long as you don't use any mod blocks/items/features
- * Mostly stable - except a few specific features, the mod mostly works fine
+ * Early Crash - it crashes before main menu
+ * World Load Crash - crash when loading/creating the world
+ * Ingame (Unstable) - you get get into the game, but you can get crashes even when not using a specific mod feature
+ * Ingame (Stable) - the game doesn't crash as long as you don't use any mod blocks/items/features
+ * Mostly Stable - except a few specific features, the mod mostly works fine
  * Stable - Everything (except world generation in CustomCubic) works correctly
 
 Mod list:
@@ -21,6 +21,7 @@ Mod list:
 | CoFH Core | 4.3.10.5 | 821 | Mostly Stable | Block cmds only work in Vanilla range |
 | CTM (Connected Textures Mod) | 1.12-0.2.3.12 | 822 | Stable |             |
 | Davincis Vessels | 1.12-6.340 | 778 | Stable | Works at all y levels |
+| Dimensional Doors | 3.0.9-287 | 835 | Ingame (Unstable) | Crashes when falling into void in a DimDoor Dimension |
 | Dynamic Surroundings | 1.12.2-3.9.4.12 | 835 | Ingame (Unstable) | Crashes generate from exploring world
 | Extra Utilities | 1.12.2-1.7.6 | 835 | World Load Crash | Only when entering the Deep Dark it crashes
 | Fast Leaf Decay | 14 | 821 | Stable |             |
@@ -90,7 +91,6 @@ Mods not yet tested:
 | Blood Magic | https://minecraft.curseforge.com/projects/blood-magic | The mod |
 | Build Craft | https://minecraft.curseforge.com/projects/buildcraft/files | Everything |
 | Computer Craft | https://minecraft.curseforge.com/projects/computercraft/files | Computer and Turtle behaviour Outside Bounds and programs that interact Outside Bounds |
-| DimDoors | https://github.com/DimensionalDevelopment/DimDoors/releases | Basically, everything |
 | Draconic Evolution | https://minecraft.curseforge.com/projects/draconic-evolution/files | Mod's Boss Chaos Island on the End gen (every 10000 blocks in X and/or Z) and blocks/mechanics behaviour Outside Bounds |
 | Environmental Tech | https://minecraft.curseforge.com/projects/environmental-tech/files | Void Miners and Outside Bounds |
 | Flux Networks | https://minecraft.curseforge.com/projects/flux-networks/files | Normal Coords for the Items and Outside Bounds |
