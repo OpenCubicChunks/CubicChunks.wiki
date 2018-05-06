@@ -4,7 +4,7 @@ Possible status list:
  * Early Crash - Crash before Main Menu
  * World Load Crash - Crash when loading or creating a world
  * In-game (Unstable) - You are in-game, but the respective mod feature does not work at all or makes you crash
- * In-game (Stable) - The game does not crash, but glitches occur with the respective mod
+ * In-game (Stable) - The game does not crash occasionally, but glitches occur with the respective mod
  * Mostly Stable - The respective mod works, but has a few features that does not work as intended
  * Stable - Everything (except world generation in CustomCubic) works correctly
 
@@ -36,8 +36,8 @@ Mod list:
 | GregTech CE | pre-Alpha | 833 | Stable | Works at all heights |
 | Hwyla | 1.8.23-B38 | 782 | Stable |             |
 | Immersive Engineering | 0.12-76 | 821 | Stable | Can't install Drill Head(unrelated to CC) |
-| Immersive Petroleum | 1.1.6 | 809 | Mostly Stable | Breaking the distillation tower causes a crash; otherwise fine |
-| Industrialcraft 2 | 2.8.16-ex112 | 835 | Mostly Stable | Rubber Trees don't like spawning in regular worlds, Industrial TNT crashes the game, there are likely other problems |
+| Immersive Petroleum | 1.1.6 | 809 | In-game (Stable) | Breaking the distillation tower causes a crash; otherwise fine |
+| Industrialcraft 2 | 2.8.16-ex112 | 835 | In-game (Stable) | Rubber Trees don't like spawning in regular worlds, Industrial TNT crashes the game, there are likely other problems |
 | JEI | 1.12.2-4.8.5.138 | 835 | Stable |             |
 | JEPB | 1.12-1.2.1 | 835 | Stable |             |
 | JourneyMap | 1.12.2-5.5.2 | 835 | Stable | Map doesn't build up. However waypoints work, except for the beams. |
@@ -52,7 +52,7 @@ Mod list:
 | Quantum Storage | 4.4.6 | 778 | Stable | Works same as in Vanilla |
 | Serene Seasons | 1.1.1 | 835 | Early Crash | 
 | Signals | 1.2.0-3 | 809 | Stable | Signals/Itemhopper/Stations/Routing tested |
-| SGCraft | 1.14.2 | 822 | Extremely Bugged | Gates can only connect to loaded chunks, rendering is very broken |
+| SGCraft | 1.14.2 | 822 | In-game (Unstable) | Gates can only connect to loaded chunks, rendering is very broken |
 | Stairdoors | 1.0 | 822 | Stable | Fully functional |
 | Storage Drawers (w/ Chameleon) | 5.3.4 | 835 | Stable |             |
 | Thaumcraft | 6.1BETA13 | 835 | Stable | Generation works |
