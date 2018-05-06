@@ -17,7 +17,7 @@ Mod list:
 | Aroma1997's Dimensonial World | 2.0.0.2 b65 | 821 | Stable | Great for adding ores after generating Custom Cubic worlds |
 | Architecture Craft | ElytraDev Alpha 2.68 | 821 | Stable | I.D.'s fixed, AC blocks don't work right on Davinci Vessels? |
 | BetterFPS | 1.4.8 | 835 | Stable |             |
-| Biomes O' Plenty | 7.0.1.2387 | Mostly Stable | Only working in Biomes O' Plenty worldtype, Biomes do not(?) spawn in Cubic Chunks custom world types |
+| Biomes O' Plenty | 7.0.1.2387 | 835 | Mostly Stable | Only working in Biomes O' Plenty worldtype, Biomes do not(?) spawn in Cubic Chunks custom world types |
 | Chisel | 0.1.1.26 | 835 | Stable | Works at all y levels |
 | Chisels & Bits | 14.12 | 821 | Stable | Works at all y levels |
 | CoFH Core (w/ RedstoneFlux) | 4.3.10.5 | 821 | Mostly Stable | Block cmds only work in Vanilla range |
