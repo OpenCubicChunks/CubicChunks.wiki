@@ -1,11 +1,11 @@
 This is meant to be the community maintained mod compatibility list. If people start abusing it, I will only allow certain people to access it. Don't remove this part. Always mention the exact cubic chunks build or commit hash used when testing, and the tested mod version. The mod list should be organized alphabetically by mod name. Don't specify version "Any" unless you really are absolutely sure there is nothing in cubic chunks that could break this mod.
 
 Possible status list:
- * Early Crash - it crashes before main menu
- * World Load Crash - crash when loading/creating the world
- * Ingame (Unstable) - you get get into the game, but you can get crashes even when not using a specific mod feature
- * Ingame (Stable) - the game doesn't crash as long as you don't use any mod blocks/items/features
- * Mostly Stable - except a few specific features, the mod mostly works fine
+ * Early Crash - Crash before Main Menu
+ * World Load Crash - Crash when loading or creating a world
+ * In-game (Unstable) - You are in-game, but the respective mod feature does not work at all or makes you crash
+ * In-game (Stable) - The game does not crash, but glitches occur with the respective mod
+ * Mostly Stable - The respective mod works, but has a few features that does not work as intended
  * Stable - Everything (except world generation in CustomCubic) works correctly
 
 CubicChunks now working stable on 2675 (still recommend 2655)
@@ -14,8 +14,11 @@ Mod list:
 
 | Mod name    | Mod version | CC version  | Status             | Description     |
 | ----------- | ----------- | ----------- | ------------------ | --------------- |
+| Applied Energistics 2 | rv5-stable-11 | 835 | World Load Crash | (Ore+Meteor) Generation works, but crashes on loading the spatial dimension |
 | Aroma1997's Dimensonial World | 2.0.0.2 b65 | 821 | Stable | Great for adding ores after generating Custom Cubic worlds |
 | Architecture Craft | ElytraDev Alpha 2.68 | 821 | Stable | I.D.'s fixed, AC blocks don't work right on Davinci Vessels? |
+| Astral Sorcery | 1.8.9 | 835 | In-game (Unstable) | Unknown crash that sometimes occur when exploring the world (crash-log coming) |
+| Baubles | 1.5.2 | 835 | Stable |             |
 | BetterFPS | 1.4.8 | 835 | Stable |             |
 | Biomes O' Plenty | 7.0.1.2387 | 835 | Mostly Stable | Only working in Biomes O' Plenty worldtype, Biomes do not(?) spawn in Cubic Chunks custom world types |
 | Chisel | 0.1.1.26 | 835 | Stable | Works at all y levels |
@@ -52,6 +55,7 @@ Mod list:
 | SGCraft | 1.14.2 | 822 | Extremely Bugged | Gates can only connect to loaded chunks, rendering is very broken |
 | Stairdoors | 1.0 | 822 | Stable | Fully functional |
 | Storage Drawers (w/ Chameleon) | 5.3.4 | 835 | Stable |             |
+| Thaumcraft | 6.1BETA13 | 835 | Stable | Generation works |
 | Thermal Cultivation | 0.1.5.3 | 835 | Stable |             |
 | Thermal Dynamics | 2.3.10.4 | 835 | Stable |             |
 | Thermal Expansion | 5.3.10.15 | 835 | Stable |             |
@@ -68,15 +72,6 @@ Mod list:
 |             |             |             |                    |             |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
-|             |             |             |                    |             |
 
 
 
@@ -87,8 +82,6 @@ Mods not yet tested:
 
 | Mod name    |   Mod Link  | What to test |
 | ----------- | ----------- | ----------- |
-| AE2 | https://minecraft.curseforge.com/projects/applied-energistics-2/files | Meteor Gen and Outside Bounds |
-| Astral Sorcery | https://minecraft.curseforge.com/projects/astral-sorcery/files | Structure Gen and Interactions Outside Bounds |
 | Blood Magic | https://minecraft.curseforge.com/projects/blood-magic | The mod |
 | Build Craft | https://minecraft.curseforge.com/projects/buildcraft/files | Everything |
 | Computer Craft | https://minecraft.curseforge.com/projects/computercraft/files | Computer and Turtle behaviour Outside Bounds and programs that interact Outside Bounds |
@@ -99,5 +92,5 @@ Mods not yet tested:
 | Natura | https://minecraft.curseforge.com/projects/Natura/files | World Gen |
 | Ore Shrubs | https://minecraft.curseforge.com/projects/ore-shrubs/files | World Gen and if Shrubs grow Outside Bounds
 | PSI | https://minecraft.curseforge.com/projects/psi/files | Spell Programs that affect Outside Bounds and normal spells Outside Bounds |
-| RFTools Dimensions | https://minecraft.curseforge.com/projects/rftools-dimensions/files | Check if can generate new/custom dimensions and if its possiple to build above Y=256 and bello Y=0 |
+| RFTools Dimensions | https://minecraft.curseforge.com/projects/rftools-dimensions/files | Check if can generate new/custom dimensions and if its possible to build above Y=256 and below Y=0 |
 | Twilight Forest | https://minecraft.curseforge.com/projects/the-twilight-forest | See if it loads chunks properly |
