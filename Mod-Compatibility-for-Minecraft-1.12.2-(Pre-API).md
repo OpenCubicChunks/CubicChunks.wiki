@@ -64,6 +64,7 @@ Mod list:
 | Tinkers' Defense | 1.4.2.4a | 821 | Stable |             |
 | Tinker I/O | 2.6.0a | 835 | Stable |             |
 | Tinkers' Tool Leveling | 1.0.3.DEV.56fac4f | 821 | Stable |             |
+| The Betweenlands | 3.3.8 | 835 | World Load Crash |             |
 | Thut's Elevator Mod (ThutTech) | 6.0.9 | 781 | Stable | Works at all y levels |
 | TTFR (True Type Font) |1.9.1 | 786 | Stable |             |
 | UnRide Keybind | 1.0 | 786 | Stable | Works with Davincis (By Barteks2x) |
