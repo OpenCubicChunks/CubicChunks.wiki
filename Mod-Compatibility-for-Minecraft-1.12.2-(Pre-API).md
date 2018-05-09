@@ -28,6 +28,7 @@ Mod list:
 | Davincis Vessels | 6.340 | 778 | Stable | Works at all y levels |
 | Dimensional Doors | 3.0.9-287 | 835 | Ingame (Unstable) | Crashes when falling into void in a DimDoor Dimension |
 | Dynamic Surroundings | 3.9.4.12 | 835 | Ingame (Unstable) | Crashes generate from exploring world
+| Dynamic Trees | 0.7.6 | 835 | Stable |  |
 | Extra Utilities | 1.7.6 | 835 | World Load Crash | Only when entering the Deep Dark it crashes
 | Fast Leaf Decay | 14 | 821 | Stable |             |
 | Faster Ladder Climbing | 0.1-127 | 835 | Stable | Works at all y levels |
@@ -70,7 +71,7 @@ Mod list:
 | UnRide Keybind | 1.0 | 786 | Stable | Works with Davincis (By Barteks2x) |
 | Utility Worlds | 1.1.0 | Any | Stable | Dimensions have vanilla heights |
 | Wawla | 2.5.246 | 835 | Stable |             |
-| World Stripper | 1.5.1 | 835 | Mostly Stable | Will not strip below y=0 |
+| World Stripper | 1.5.1 | 835 | Stable | Will not strip below y=0 |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
