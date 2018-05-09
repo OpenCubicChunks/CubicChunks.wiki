@@ -76,6 +76,7 @@ Mod list:
 | Utility Worlds | 1.1.0 | Any | Stable | Dimensions have vanilla heights |
 | Wawla | 2.5.246 | 835 | Stable |             |
 | World Stripper | 1.5.1 | 835 | Stable | Will not strip below y=0 |
+| XRay | 1.4.2 | 835 | Mostly Stable | Does not detect block below y=0 |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
