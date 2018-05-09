@@ -45,6 +45,7 @@ Mod list:
 | JEI | 1.12.2-4.8.5.138 | 835 | Stable |             |
 | JEPB | 1.12-1.2.1 | 835 | Stable |             |
 | JourneyMap | 1.12.2-5.5.2 | 835 | Stable | Map doesn't build up. However waypoints work, except for the beams. |
+| Just a Few Fish | 1.7 | 835 | Stable |  |
 | JustEnoughResources | 1.12.2-0.8.5.27 | 835 | Stable | Yet to test if it registers ore generation pattern properly if Y<0 or Y>256/2048 |
 | LittleTiles | 1.5.0-pre57 | 835 | Stable | Works at all y levels |
 | Mekanism | 9.4.3.344 | 835 | Stable |             |
