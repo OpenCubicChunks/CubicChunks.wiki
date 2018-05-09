@@ -70,6 +70,7 @@ Mod list:
 | UnRide Keybind | 1.0 | 786 | Stable | Works with Davincis (By Barteks2x) |
 | Utility Worlds | 1.1.0 | Any | Stable | Dimensions have vanilla heights |
 | Wawla | 2.5.246 | 835 | Stable |             |
+| World Stripper | 1.5.1 | 835 | Mostly Stable | Will not strip below y=0 |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
