@@ -19,6 +19,7 @@ Mod list:
 | Architecture Craft | ElytraDev Alpha 2.68 | 821 | Stable | I.D.'s fixed, AC blocks don't work right on Davinci Vessels? |
 | Astral Sorcery | 1.8.9 | 835 | In-game (Unstable) | Unknown crash that sometimes occur when exploring the world (crash-log coming) |
 | Baubles | 1.5.2 | 835 | Stable |             |
+| Bedrock Ores | 1.2.6.41 | 835 | In-game (Stable) | No ores since there's no bedrock for them to generate in. |
 | BetterFPS | 1.4.8 | 835 | Stable |             |
 | Biomes O' Plenty | 7.0.1.2387 | 835 | Mostly Stable | Only working in Biomes O' Plenty worldtype, Biomes do not(?) spawn in Cubic Chunks custom world types |
 | Chisel | 0.1.1.26 | 835 | Stable | Works at all y levels |
