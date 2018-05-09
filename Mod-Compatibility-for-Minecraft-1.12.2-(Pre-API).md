@@ -22,6 +22,7 @@ Mod list:
 | Bedrock Ores | 1.2.6.41 | 835 | In-game (Stable) | No ores since there's no bedrock for them to generate in. |
 | BetterFPS | 1.4.8 | 835 | Stable |             |
 | Biomes O' Plenty | 7.0.1.2387 | 835 | Mostly Stable | Only working in Biomes O' Plenty worldtype, Biomes do not(?) spawn in Cubic Chunks custom world types |
+| BitHop | 1.2.54 | 835 | Stable | No issues transferring items out of bounds. |
 | Chisel | 0.1.1.26 | 835 | Stable | Works at all y levels |
 | Chisels & Bits | 14.12 | 821 | Stable | Works at all y levels |
 | CoFH Core (w/ RedstoneFlux) | 4.3.10.5 | 821 | Mostly Stable | Block cmds only work in Vanilla range |
