@@ -34,6 +34,7 @@ Mod list:
 | Faster Ladder Climbing | 0.1-127 | 835 | Stable | Works at all y levels |
 | FoamFix | 0.9.9-Anarchy | 835 | Stable |             |
 | ForgeMultipart | 2.4.0.45 | 835 | World Load Crash |             |
+| Geolosys | 1.8.10c | 835 | Mostly Stable | Ores do not generate below y=0 |
 | GregTech CE | pre-Alpha | 833 | Stable | Works at all heights |
 | Hwyla | 1.8.23-B38 | 782 | Stable |             |
 | Immersive Engineering | 0.12-76 | 821 | Stable | Can't install Drill Head(unrelated to CC) |
