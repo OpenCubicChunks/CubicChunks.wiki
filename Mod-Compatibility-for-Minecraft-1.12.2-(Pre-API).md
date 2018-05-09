@@ -25,6 +25,7 @@ Mod list:
 | Chisel | 0.1.1.26 | 835 | Stable | Works at all y levels |
 | Chisels & Bits | 14.12 | 821 | Stable | Works at all y levels |
 | CoFH Core (w/ RedstoneFlux) | 4.3.10.5 | 821 | Mostly Stable | Block cmds only work in Vanilla range |
+| CoralReef | 2.4 | 835 | Stable |  |
 | CTM (Connected Textures Mod) | 0.2.3.12 | 835 | Stable |             |
 | Davincis Vessels | 6.340 | 778 | Stable | Works at all y levels |
 | Dimensional Doors | 3.0.9-287 | 835 | Ingame (Unstable) | Crashes when falling into void in a DimDoor Dimension |
