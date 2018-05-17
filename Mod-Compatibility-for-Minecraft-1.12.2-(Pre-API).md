@@ -55,8 +55,7 @@ Mod list:
 | OpenBlocks | 1.7.5 | 835 | Mostly Stable | HMP, Cartographer and Elevator not working |
 | OpenBlocks's Elevator Mod | 1.3.5 | 778 | Stable | Works at all y levels - Up to 256 apart, depending on render distance |
 | OpenModsLib | 0.11.5 | 835 | Stable |             |
-| Optifine | C9 | 835 | Mostly Stable | Lighting issues but no more hard crashes
-D1-D2 won't render nonvanilla heights |
+| Optifine | C9 | 835 | Mostly Stable | Lighting issues but no more hard crashes; D1-D2 won't render nonvanilla heights |
 | Quantum Storage | 4.4.6 | 778 | Stable | Works same as in Vanilla |
 | Serene Seasons | 1.1.1 | 835 | Early Crash | 
 | Signals | 1.2.0-3 | 809 | Stable | Signals/Itemhopper/Stations/Routing tested |
