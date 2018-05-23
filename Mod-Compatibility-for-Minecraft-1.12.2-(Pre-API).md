@@ -76,6 +76,7 @@ Mod list:
 | TTFR (True Type Font) |1.9.1 | 786 | Stable |             |
 | UnRide Keybind | 1.0 | 786 | Stable | Works with Davincis (By Barteks2x) |
 | Utility Worlds | 1.1.0 | Any | Stable | Dimensions have vanilla heights |
+| ViesCraft | 1.12.2-5.9.13 | 835 | Mostly Stable | Max Y= 200, Flys below -2048 ok, Ships disappear after getting out at any y |
 | Wawla | 2.5.246 | 835 | Stable |             |
 | World Stripper | 1.5.1 | 835 | Stable | Will not strip below y=0 |
 | XRay | 1.4.2 | 835 | Mostly Stable | Does not detect block below y=0 |
