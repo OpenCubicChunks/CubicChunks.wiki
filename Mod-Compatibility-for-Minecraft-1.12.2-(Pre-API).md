@@ -38,6 +38,7 @@ Mod list:
 | FoamFix | 0.9.9-Anarchy | 835 | Stable |             |
 | ForgeMultipart | 2.4.0.45 | 835 | World Load Crash | ClassCastException with SaveHandler |
 | Geolosys | 1.8.10c | 835 | Mostly Stable | Ores do not generate below y=0 |
+| Grappling Hook Mod | v10-1.12.2 | 835 | Stable | Works at all y levels, may have to close and reopen new world first though |
 | GregTech CE | pre-Alpha | 835 | Stable | Will work at all heights seemlessly when new API is out |
 | Hwyla | 1.8.23-B38 | 782 | Stable |             |
 | Immersive Engineering | 0.12-76 | 821 | Stable | Can't install Drill Head(unrelated to CC) |
