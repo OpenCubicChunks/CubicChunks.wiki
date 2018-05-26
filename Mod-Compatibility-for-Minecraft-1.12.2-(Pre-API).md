@@ -78,7 +78,7 @@ Mod list:
 | UnRide Keybind | 1.0 | 786 | Stable | Works with Davincis (By Barteks2x) |
 | Utility Worlds | 1.1.0 | Any | Stable | Dimensions have vanilla heights |
 | ViesCraft | 1.12.2-5.9.13 | 835 | Mostly Stable | Max Y= 200, Flys below -2048 ok, Ships disappear after getting out at any y |
-| VoxelMap | for 1.12.2 | 836 | Stable | Minimap and Full screen map work (but become very dark) outside vanilla bounds (over 2048 works too), Waypoints work but have no beacons |
+| VoxelMap | for 1.12.2 | 836 | Stable | Minimap and Full screen map work (but become very dark) outside vanilla bounds (over 2048 works too), height of the ground shown is a bit inaccurate, Waypoints work but have no beacons |
 | Wawla | 2.5.246 | 835 | Stable |             |
 | World Stripper | 1.5.1 | 835 | Stable | Will not strip below y=0 |
 | Xaero's Minimap | 1.15.1.2 | 836 | Stable | Minimap works > 0, below 0 only black, no lighting issues. Waypoints and entities work |
