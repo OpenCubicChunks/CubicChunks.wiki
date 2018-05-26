@@ -81,6 +81,7 @@ Mod list:
 | VoxelMap | for 1.12.2 | 836 | Stable | Minimap and Full screen map work (but become very dark) outside vanilla bounds (over 2048 works too), Waypoints work but have no beacons |
 | Wawla | 2.5.246 | 835 | Stable |             |
 | World Stripper | 1.5.1 | 835 | Stable | Will not strip below y=0 |
+| Xaero's Minimap | 1.15.1.2 | 836 | Stable | Minimap works > 0, below 0 only black, no lighting issues. Waypoints and entities work |
 | XRay | 1.4.2 | 835 | Mostly Stable | Does not detect block below y=0 |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
