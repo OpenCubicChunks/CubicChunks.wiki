@@ -23,6 +23,7 @@ Mod list:
 | BetterFPS | 1.4.8 | 835 | Stable |             |
 | Biomes O' Plenty | 7.0.1.2387 | 835 | Mostly Stable | Only working in Biomes O' Plenty worldtype, Biomes do not(?) spawn in Cubic Chunks custom world types |
 | BitHop | 1.2.54 | 835 | Stable | No issues transferring items out of bounds. |
+| Build Craft | 7.99.16 | 833 | Stable | Quarry has irregularities. |
 | Chisel | 0.1.1.26 | 835 | Stable | Works at all y levels |
 | Chisels & Bits | 14.12 | 821 | Stable | Works at all y levels |
 | CoFH Core (w/ RedstoneFlux) | 4.3.10.5 | 821 | Mostly Stable | Block cmds only work in Vanilla range |
@@ -98,7 +99,6 @@ Mods not yet tested:
 | Mod name    |   Mod Link  | What to test |
 | ----------- | ----------- | ----------- |
 | Blood Magic | https://minecraft.curseforge.com/projects/blood-magic | The mod |
-| Build Craft | https://minecraft.curseforge.com/projects/buildcraft/files | Everything |
 | Computer Craft | https://minecraft.curseforge.com/projects/computercraft/files | Computer and Turtle behaviour Outside Bounds and programs that interact Outside Bounds |
 | Draconic Evolution | https://minecraft.curseforge.com/projects/draconic-evolution/files | Mod's Boss Chaos Island on the End gen (every 10000 blocks in X and/or Z) and blocks/mechanics behaviour Outside Bounds |
 | Environmental Tech | https://minecraft.curseforge.com/projects/environmental-tech/files | Void Miners and Outside Bounds |
