@@ -8,7 +8,7 @@ Possible status list:
  * Mostly Stable - The respective mod works, but has a few features that does not work as intended
  * Stable - Everything (except world generation in CustomCubic) works correctly
 
-CubicChunks now working stable on 2675 (still recommend 2655)
+CubicChunks now working stable on 2705
 
 Mod list:
 
