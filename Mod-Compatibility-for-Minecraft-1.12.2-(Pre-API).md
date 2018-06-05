@@ -38,35 +38,33 @@ Mod list:
 | Fast Leaf Decay | 14 | 821 | Stable |             |
 | Faster Ladder Climbing | 0.1-127 | 835 | Stable | Works at all y levels |
 | FoamFix | 0.9.9-Anarchy | 835 | Stable |             |
-| ForgeMultipart | 2.4.0.45 | 835 | World Load Crash | ClassCastException with SaveHandler |
+| ForgeMultipart | 2.4.0.45 | 835 | In-game (Unstable) | All sorts of bugs upon placing or showing ghost block of a  forge multipart |
 | Geolosys | 1.8.10c | 835 | Mostly Stable | Ores do not generate below y=0 |
 | Grappling Hook Mod | v10-1.12.2 | 835 | Stable | Works at all y levels, may have to close and reopen new world first though |
-| GregTech CE | pre-Alpha | 835 | Stable | Will work at all heights seemlessly when new API is out |
+| GregTech CE | pre-Alpha | 835 | Stable | Will work at all heights seemlessly when new API is out (Rubber Trees generate too! |
 | Hwyla | 1.8.23-B38 | 782 | Stable |             |
 | Immersive Engineering | 0.12-76 | 821 | Stable | Can't install Drill Head(unrelated to CC) |
 | Immersive Petroleum | 1.1.6 | 809 | In-game (Stable) | Breaking the distillation tower causes a crash; otherwise fine |
 | Industrialcraft 2 | 2.8.16-ex112 | 835 | In-game (Stable) | Rubber Trees don't like spawning in regular worlds, Industrial TNT crashes the game, there are likely other problems |
 | JEI | 1.12.2-4.8.5.138 | 835 | Stable |             |
 | JEPB | 1.12-1.2.1 | 835 | Stable |             |
-| JourneyMap | 1.12.2-5.5.2 | 835 | Stable | Map doesn't build up. However waypoints work, except for the beams. |
+| JourneyMap | 1.12.2-5.5.2 | 835 | Stable | Map doesn't build up. However waypoints work, except for the beams. Also, to avoid cave lighting crashes, turn it off in the configs |
 | Just a Few Fish | 1.7 | 835 | Stable |  |
 | JustEnoughResources | 1.12.2-0.8.5.27 | 835 | Stable | Yet to test if it registers ore generation pattern properly if Y<0 or Y>256/2048 |
 | LittleTiles | 1.5.0-pre57 | 835 | Stable | Works at all y levels |
 | Mekanism | 9.4.3.344 | 835 | Stable |             |
 | Morpheus | 3.3.2 | 821 | Stable |             |
-| Nature's Compass | 1.5.1 | 835 | Stable |  |
+| Nature's Compass | 1.5.1 | 835 | Stable |             |
 | OpenBlocks | 1.7.5 | 835 | Mostly Stable | HMP, Cartographer and Elevator not working |
 | OpenBlocks's Elevator Mod | 1.3.5 | 778 | Stable | Works at all y levels - Up to 256 apart, depending on render distance |
 | OpenModsLib | 0.11.5 | 835 | Stable |             |
 | Optifine | C9 | 835 | Mostly Stable | Lighting issues but no more hard crashes; D1-D2 won't render nonvanilla heights |
 | Quantum Storage | 4.4.6 | 778 | Stable | Works same as in Vanilla |
-| Serene Seasons | 1.1.1 | 835 | Early Crash | 
 | Signals | 1.2.0-3 | 809 | Stable | Signals/Itemhopper/Stations/Routing tested |
 | SGCraft | 1.14.2 | 822 | In-game (Unstable) | Gates can only connect to loaded chunks, rendering is very broken |
 | Stairdoors | 1.0 | 822 | Stable | Fully functional |
 | Storage Drawers (w/ Chameleon) | 5.3.4 | 835 | Stable |             |
-| Thaumcraft 6 | 6.1BETA15 | 835 | Unstable | Broken on its own, even worse with CC. Waiting for Azanor to fix beta15 to test more. |
-| Thaumcraft 6 | 6.1BETA13 | 843 | Stable | Custom Cubic doesn't have vis. [Fix by CursedFlames](https://cdn.discordapp.com/attachments/316679487955927050/452745299492995073/CustomCubicTCFix-1.12.2-0.0.1.jar)|
+| Thaumcraft 6 | 6.1BETA16 | 843 | Stable | Custom Cubic doesn't have vis. [Fix by CursedFlames](https://cdn.discordapp.com/attachments/316679487955927050/452745299492995073/CustomCubicTCFix-1.12.2-0.0.1.jar)|
 | Thermal Cultivation | 0.1.5.3 | 835 | Stable |             |
 | Thermal Dynamics | 2.3.10.4 | 835 | Stable |             |
 | Thermal Expansion | 5.3.10.15 | 835 | Stable |             |
