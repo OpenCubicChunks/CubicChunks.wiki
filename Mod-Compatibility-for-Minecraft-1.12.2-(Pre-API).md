@@ -64,7 +64,7 @@ Mod list:
 | SGCraft | 1.14.2 | 822 | In-game (Unstable) | Gates can only connect to loaded chunks, rendering is very broken |
 | Stairdoors | 1.0 | 822 | Stable | Fully functional |
 | Storage Drawers (w/ Chameleon) | 5.3.4 | 835 | Stable |             |
-| Thaumcraft 6 | 6.1BETA16 | 843 | Stable | Custom Cubic doesn't have vis. [Fix by CursedFlames](https://cdn.discordapp.com/attachments/316679487955927050/452745299492995073/CustomCubicTCFix-1.12.2-0.0.1.jar)|
+| Thaumcraft 6 | 6.1BETA16 | 849 | Stable | Custom Cubic doesn't have vis. [Fix by CursedFlames](https://cdn.discordapp.com/attachments/316679487955927050/452745299492995073/CustomCubicTCFix-1.12.2-0.0.1.jar)|
 | Thermal Cultivation | 0.1.5.3 | 835 | Stable |             |
 | Thermal Dynamics | 2.3.10.4 | 835 | Stable |             |
 | Thermal Expansion | 5.3.10.15 | 835 | Stable |             |
