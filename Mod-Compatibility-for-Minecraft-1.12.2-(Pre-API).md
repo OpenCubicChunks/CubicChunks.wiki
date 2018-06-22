@@ -61,6 +61,7 @@ Mod list:
 | OpenComputers | 1.7.2.67 | 852 | In-game (Stable) | It does work in all height, BUT you cant interact with it(ALL, Computers, Robots, Drones, normal Blocks) ever again if it is outside vanilla bounds (but still can operate there) |
 | Optifine | C9 | 835 | Mostly Stable | Lighting issues but no more hard crashes; D1-D2 won't render nonvanilla heights |
 | Portal Gun | 7.0.2 | 852 | In-game (Stable) | You can go through protals above 256 & under 0, but you cant remove them or go from somewhere else (one way, example: portal in vanilla heights and one somewhere under 0, you can go throught the under 0 but not from the other side) otherwise stable |
+| ProjectE | PE-1.3.0 | 852 | Stable |  |
 | Quantum Storage | 4.4.6 | 778 | Stable | Works same as in Vanilla |
 | Signals | 1.2.0-3 | 809 | Stable | Signals/Itemhopper/Stations/Routing tested |
 | SGCraft | 1.14.2 | 822 | In-game (Unstable) | Gates can only connect to loaded chunks, rendering is very broken |
