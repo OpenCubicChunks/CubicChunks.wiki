@@ -58,6 +58,7 @@ Mod list:
 | OpenBlocks | 1.7.5 | 835 | Mostly Stable | HMP, Cartographer and Elevator not working |
 | OpenBlocks's Elevator Mod | 1.3.5 | 778 | Stable | Works at all y levels - Up to 256 apart, depending on render distance |
 | OpenModsLib | 0.11.5 | 835 | Stable |             |
+| OpenComputers | 1.7.2.67 | 852 | In-game (Stable) | It does work in all height, BUT you cant interact with it(ALL, Computers, Robots, Drones, normal Blocks) ever again if it is outside vanilla bounds (but still can operate there) |
 | Optifine | C9 | 835 | Mostly Stable | Lighting issues but no more hard crashes; D1-D2 won't render nonvanilla heights |
 | Portal Gun | 7.0.2 | 852 | In-game (Stable) | You can go through protals above 256 & under 0, but you cant remove them or go from somewhere else (one way, example: portal in vanilla heights and one somewhere under 0, you can go throught the under 0 but not from the other side) otherwise stable |
 | Quantum Storage | 4.4.6 | 778 | Stable | Works same as in Vanilla |
@@ -99,7 +100,6 @@ Mods not yet tested:
 | Mod name    |   Mod Link  | What to test |
 | ----------- | ----------- | ----------- |
 | Computer Craft | https://minecraft.curseforge.com/projects/computercraft/files | Computer and Turtle behaviour Outside Bounds and programs that interact Outside Bounds |
-| OpenComputers| https://minecraft.curseforge.com/projects/opencomputers/files | Computers, Drones, Robots behaviour Outside Bounds and programs that interact Outside Bounds |
 | Draconic Evolution | https://minecraft.curseforge.com/projects/draconic-evolution/files | Mod's Boss Chaos Island on the End gen (every 10000 blocks in X and/or Z) and blocks/mechanics behaviour Outside Bounds |
 | Environmental Tech | https://minecraft.curseforge.com/projects/environmental-tech/files | Void Miners and Outside Bounds |
 | Flux Networks | https://minecraft.curseforge.com/projects/flux-networks/files | Normal Coords for the Items and Outside Bounds |
