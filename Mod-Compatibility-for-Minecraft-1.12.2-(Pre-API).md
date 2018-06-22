@@ -14,6 +14,7 @@ Mod list:
 
 | Mod name    | Mod version | CC version  | Status             | Description     |
 | ----------- | ----------- | ----------- | ------------------ | --------------- |
+| Actually Additions | r135 | 852 | Stable |  |
 | Applied Energistics 2 | rv5-stable-11 | 835 | World Load Crash | (Ore+Meteor) Generation works, but crashes on loading the spatial dimension |
 | Aroma1997's Dimensonial World | 2.0.0.2 b65 | 821 | Stable | Great for adding ores after generating Custom Cubic worlds |
 | Architecture Craft | ElytraDev Alpha 2.68 | 821 | Stable | I.D.'s fixed, AC blocks don't work right on Davinci Vessels? |
