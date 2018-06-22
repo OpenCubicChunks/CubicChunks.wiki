@@ -56,7 +56,7 @@ Mod list:
 | Mekanism | 9.4.3.344 | 835 | Stable |             |
 | Morpheus | 3.3.2 | 821 | Stable |             |
 | Nature's Compass | 1.5.1 | 835 | Stable |             |
-| OpenBlocks | 1.7.5 | 835 | Mostly Stable | HMP, Cartographer and Elevator not working |
+| OpenBlocks | 1.7.6 | 852 | Mostly Stable | HMP and Cartographer not working |
 | OpenBlocks's Elevator Mod | 1.3.5 | 778 | Stable | Works at all y levels - Up to 256 apart, depending on render distance |
 | OpenModsLib | 0.11.5 | 835 | Stable |             |
 | OpenComputers | 1.7.2.67 | 852 | In-game (Stable) | It does work in all height, BUT you cant interact with it(ALL, Computers, Robots, Drones, normal Blocks) ever again if it is outside vanilla bounds (but still can operate there) |
