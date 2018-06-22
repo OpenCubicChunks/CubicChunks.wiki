@@ -98,6 +98,7 @@ Mods not yet tested:
 | Mod name    |   Mod Link  | What to test |
 | ----------- | ----------- | ----------- |
 | Computer Craft | https://minecraft.curseforge.com/projects/computercraft/files | Computer and Turtle behaviour Outside Bounds and programs that interact Outside Bounds |
+| OpenComputers| https://minecraft.curseforge.com/projects/opencomputers/files | Computers, Drones, Robots behaviour Outside Bounds and programs that interact Outside Bounds |
 | Draconic Evolution | https://minecraft.curseforge.com/projects/draconic-evolution/files | Mod's Boss Chaos Island on the End gen (every 10000 blocks in X and/or Z) and blocks/mechanics behaviour Outside Bounds |
 | Environmental Tech | https://minecraft.curseforge.com/projects/environmental-tech/files | Void Miners and Outside Bounds |
 | Flux Networks | https://minecraft.curseforge.com/projects/flux-networks/files | Normal Coords for the Items and Outside Bounds |
