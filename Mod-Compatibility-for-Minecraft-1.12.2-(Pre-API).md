@@ -59,6 +59,7 @@ Mod list:
 | OpenBlocks's Elevator Mod | 1.3.5 | 778 | Stable | Works at all y levels - Up to 256 apart, depending on render distance |
 | OpenModsLib | 0.11.5 | 835 | Stable |             |
 | Optifine | C9 | 835 | Mostly Stable | Lighting issues but no more hard crashes; D1-D2 won't render nonvanilla heights |
+| Portal Gun | 7.0.2 | 852 | In-game (Stable) | You can go through protals above 256 & under 0, but you cant remove them or go from somewhere else (one way, example: portal in vanilla heights and one somewhere under 0, you can go throught the under 0 but not from the other side) otherwise stable |
 | Quantum Storage | 4.4.6 | 778 | Stable | Works same as in Vanilla |
 | Signals | 1.2.0-3 | 809 | Stable | Signals/Itemhopper/Stations/Routing tested |
 | SGCraft | 1.14.2 | 822 | In-game (Unstable) | Gates can only connect to loaded chunks, rendering is very broken |
