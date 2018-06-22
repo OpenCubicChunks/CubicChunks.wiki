@@ -34,7 +34,8 @@ Mod list:
 | Dimensional Doors | 3.0.9-287 | 835 | Ingame (Unstable) | Crashes when falling into void in a DimDoor Dimension |
 | Dynamic Surroundings | 3.9.4.12 | 835 | Ingame (Unstable) | Crashes generate from exploring world
 | Dynamic Trees | 0.7.6 | 835 | Stable |  |
-| Extra Utilities | 1.7.6 | 835 | World Load Crash | Only when entering the Deep Dark it crashes
+| Extra Utilities | 1.7.6 | 835 | World Load Crash | Only when entering the Deep Dark it crashes |
+| EnderIO | 5.0.26 | 852 | Mostly Stable | When using Travel Anchors, you can teleport to vanilla heights, but not under/above it (Error: invalidTarget (no Crash)) |
 | Fast Leaf Decay | 14 | 821 | Stable |             |
 | Faster Ladder Climbing | 0.1-127 | 835 | Stable | Works at all y levels |
 | FoamFix | 0.9.9-Anarchy | 835 | Stable |             |
