@@ -57,6 +57,7 @@ Mod list:
 | Mekanism | 9.4.3.344 | 835 | Stable |             |
 | Morpheus | 3.3.2 | 821 | Stable |             |
 | Nature's Compass | 1.5.1 | 835 | Stable |             |
+| New TARDIS Mod | 0.0.4a | 852 | Stable | Can now generate the TARDIS properly |
 | OpenBlocks | 1.7.6 | 852 | Mostly Stable | HMP and Cartographer not working |
 | OpenBlocks's Elevator Mod | 1.3.5 | 778 | Stable | Works at all y levels - Up to 256 apart, depending on render distance |
 | OpenModsLib | 0.11.5 | 835 | Stable |             |
