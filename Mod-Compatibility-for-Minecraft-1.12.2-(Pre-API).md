@@ -44,6 +44,7 @@ Mod list:
 | Geolosys | 1.8.10c | 835 | Mostly Stable | Ores do not generate below y=0 |
 | Grappling Hook Mod | v10-1.12.2 | 835 | Stable | Works at all y levels, may have to close and reopen new world first though |
 | GregTech CE | pre-Alpha | 835 | Stable | Will work at all heights seemlessly when new API is out (Rubber Trees generate too! |
+| Hooked | 1.0.0 | 849 | Stable |             |
 | Hwyla | 1.8.23-B38 | 782 | Stable |             |
 | Immersive Engineering | 0.12-76 | 821 | Stable | Can't install Drill Head(unrelated to CC) |
 | Immersive Petroleum | 1.1.6 | 809 | In-game (Stable) | Breaking the distillation tower causes a crash; otherwise fine |
