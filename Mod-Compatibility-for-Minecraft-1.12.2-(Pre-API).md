@@ -82,6 +82,7 @@ Mod list:
 | Tinkers' Tool Leveling | 1.0.3.DEV.56fac4f | 821 | Stable |             |
 | The Betweenlands | 3.3.8 | 835 | World Load Crash |             |
 | Thut's Elevator Mod (ThutTech) | 6.0.9 | 781 | Stable | Works at all y levels |
+| Torchmaster | 1.6.4.62 | 852 | Ingame (Stable) | Doesn't crash, but doesn't do anything |
 | TTFR (True Type Font) |1.9.1 | 786 | Stable |             |
 | UnRide Keybind | 1.0 | 786 | Stable | Works with Davincis (By Barteks2x) |
 | Utility Worlds | 1.1.0 | Any | Stable | Dimensions have vanilla heights |
@@ -94,8 +95,6 @@ Mod list:
 |             |             |             |                    |             |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
-
-
 
 * Outside Bounds: Needs to be tested on Y<0, Y>256 and Y>2048
 * Everything: Test all the mod's functions, including Outside Bounds. Usally for big mods
