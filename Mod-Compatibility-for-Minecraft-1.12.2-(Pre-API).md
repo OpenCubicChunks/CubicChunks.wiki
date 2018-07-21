@@ -32,14 +32,14 @@ Mod list:
 | CoralReef | 2.4 | 835 | Stable |  |
 | CTM (Connected Textures Mod) | 0.2.3.12 | 835 | Stable |             |
 | Davincis Vessels | 6.340 | 778 | Stable | Works at all y levels |
-| Dimensional Doors | 3.0.9-287 | 835 | Ingame (Unstable) | Crashes when falling into void in a DimDoor Dimension |
+| Dimensional Doors | 3.0.9-287 | 852 | Stable | No structures in CustomCubic |
 | Dynamic Surroundings | 3.9.4.12 | 835 | Ingame (Unstable) | Crashes generate from exploring world
 | Dynamic Trees | 0.7.6 | 835 | Stable |  |
 | Extra Utilities | 1.7.6 | 835 | World Load Crash | Only when entering the Deep Dark it crashes |
 | EnderIO | 5.0.26 | 852 | Mostly Stable | When using Travel Anchors, you can teleport to vanilla heights, but not under/above it (Error: invalidTarget (no Crash)) |
-| Fast Leaf Decay | 14 | 821 | Stable |             |
+| Fast Leaf Decay | 14 | 821 | Stable |  |
 | Faster Ladder Climbing | 0.1-127 | 835 | Stable | Works at all y levels |
-| FoamFix | 0.9.9-Anarchy | 835 | Stable |             |
+| FoamFix | 0.9.9-Anarchy | 835 | Stable |  |
 | ForgeMultipart | 2.4.0.45 | 835 | In-game (Unstable) | All sorts of bugs upon placing or showing ghost block of a  forge multipart |
 | Geolosys | 1.8.10c | 835 | Mostly Stable | Ores do not generate below y=0 |
 | Grappling Hook Mod | v10-1.12.2 | 835 | Stable | Works at all y levels, may have to close and reopen new world first though |
