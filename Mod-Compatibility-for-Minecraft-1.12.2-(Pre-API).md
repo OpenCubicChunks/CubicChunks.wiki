@@ -19,7 +19,7 @@ Mod list:
 | Aroma1997's Dimensonial World | 2.0.0.2 b65 | 821 | Stable | Great for adding ores after generating Custom Cubic worlds |
 | Architecture Craft | ElytraDev Alpha 2.68 | 821 | Stable | I.D.'s fixed, AC blocks don't work right on Davinci Vessels? |
 | Astral Sorcery | 1.8.9 | 835 | In-game (Unstable) | Unknown crash that sometimes occur when exploring the world (crash-log coming) |
-| Baubles | 1.5.2 | 835 | Stable |             |
+| Baubles | 1.5.2 | 852 | Stable |             |
 | Bedrock Ores | 1.2.6.41 | 835 | In-game (Stable) | No ores since there's no bedrock for them to generate in. |
 | BetterFPS | 1.4.8 | 835 | Stable |             |
 | Biomes O' Plenty | 7.0.1.2387 | 835 | Mostly Stable | Only working in Biomes O' Plenty worldtype, Biomes do not(?) spawn in Cubic Chunks custom world types |
@@ -37,6 +37,7 @@ Mod list:
 | Dynamic Trees | 0.7.6 | 835 | Stable |  |
 | Extra Utilities | 1.7.6 | 835 | World Load Crash | Only when entering the Deep Dark it crashes |
 | EnderIO | 5.0.26 | 852 | Mostly Stable | When using Travel Anchors, you can teleport to vanilla heights, but not under/above it (Error: invalidTarget (no Crash)) |
+| Ender Storage 1.8+ | 852 | Stable |  |
 | Fast Leaf Decay | 14 | 821 | Stable |  |
 | Faster Ladder Climbing | 0.1-127 | 835 | Stable | Works at all y levels |
 | FoamFix | 0.9.9-Anarchy | 835 | Stable |  |
@@ -64,23 +65,23 @@ Mod list:
 | OpenModsLib | 0.11.5 | 835 | Stable |             |
 | OpenComputers | 1.7.2.67 | 852 | In-game (Stable) | It does work in all height, BUT you cant interact with it(ALL, Computers, Robots, Drones, normal Blocks) ever again if it is outside vanilla bounds (but still can operate there) |
 | Optifine | C9 | 835 | Mostly Stable | Lighting issues but no more hard crashes; D1-D2 won't render nonvanilla heights |
-| Portal Gun | 7.0.2 | 852 | In-game (Stable) | You can go through protals above 256 & under 0, but you cant remove them or go from somewhere else (one way, example: portal in vanilla heights and one somewhere under 0, you can go throught the under 0 but not from the other side) otherwise stable |
+| Portal Gun | 7.0.2 | 852 | In-game (Unstable) | You can go through protals above 256 & under 0, but you cant remove them or go from somewhere else (one way, example: portal in vanilla heights and one somewhere under 0, you can go throught the under 0 but not from the other side) prone to crashing |
 | ProjectE | PE-1.3.0 | 852 | Stable |  |
 | Quantum Storage | 4.4.6 | 778 | Stable | Works same as in Vanilla |
 | Signals | 1.2.0-3 | 809 | Stable | Signals/Itemhopper/Stations/Routing tested |
 | SGCraft | 1.14.2 | 822 | In-game (Unstable) | Gates can only connect to loaded chunks, rendering is very broken |
 | Stairdoors | 1.0 | 822 | Stable | Fully functional |
-| Storage Drawers (w/ Chameleon) | 5.3.4 | 835 | Stable |             |
-| Thaumcraft 6 | 6.1BETA16 | 849 | Stable | Custom Cubic doesn't have vis. [Fix by CursedFlames](https://cdn.discordapp.com/attachments/316679487955927050/452745299492995073/CustomCubicTCFix-1.12.2-0.0.1.jar)|
-| Thermal Cultivation | 0.1.5.3 | 835 | Stable |             |
-| Thermal Dynamics | 2.3.10.4 | 835 | Stable |             |
-| Thermal Expansion | 5.3.10.15 | 835 | Stable |             |
-| Thermal Foundation | 2.3.10.6 | 835 | Stable |             |
-| Tinkers' Construct (w/ Mantle) | 2.9.0.55 | 835 | Stable |             |
-| Tinkers' Defense | 1.4.2.4a | 821 | Stable |             |
-| Tinker I/O | 2.6.0a | 835 | Stable |             |
-| Tinkers' Tool Leveling | 1.0.3.DEV.56fac4f | 821 | Stable |             |
-| The Betweenlands | 3.3.8 | 835 | World Load Crash |             |
+| Storage Drawers (w/ Chameleon) | 5.3.4 | 835 | Stable |  |
+| Thaumcraft 6 | 6.1BETA19 | 852 | Stable | Custom Cubic doesn't have vis. [Fix by CursedFlames](https://cdn.discordapp.com/attachments/316679487955927050/452745299492995073/CustomCubicTCFix-1.12.2-0.0.1.jar)|
+| Thermal Cultivation | 0.1.5.3 | 835 | Stable |  |
+| Thermal Dynamics | 2.3.10.4 | 835 | Stable |  |
+| Thermal Expansion | 5.3.10.15 | 835 | Stable |  |
+| Thermal Foundation | 2.3.10.6 | 835 | Stable |  |
+| Tinkers' Construct (w/ Mantle) | 2.9.0.55 | 835 | Stable |  |
+| Tinkers' Defense | 1.4.2.4a | 821 | Stable |  |
+| Tinker I/O | 2.6.0a | 835 | Stable |  |
+| Tinkers' Tool Leveling | 1.0.3.DEV.56fac4f | 821 | Stable |  |
+| The Betweenlands | 3.3.8 | 835 | World Load Crash |  |
 | Thut's Elevator Mod (ThutTech) | 6.0.9 | 781 | Stable | Works at all y levels |
 | Torchmaster | 1.6.4.62 | 852 | Ingame (Stable) | Doesn't crash, but doesn't do anything |
 | TTFR (True Type Font) |1.9.1 | 786 | Stable |             |
@@ -92,7 +93,6 @@ Mod list:
 | World Stripper | 1.5.1 | 835 | Stable | Will not strip below y=0 |
 | Xaero's Minimap | 1.15.1.2 | 836 | Stable | Minimap works > 0, below 0 only black, no lighting issues. Waypoints and entities work |
 | XRay | 1.4.2 | 835 | Mostly Stable | Does not detect block below y=0 |
-|             |             |             |                    |             |
 |             |             |             |                    |             |
 |             |             |             |                    |             |
 
