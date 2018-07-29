@@ -37,7 +37,7 @@ Mod list:
 | Dynamic Trees | 0.7.6 | 835 | Stable |  |
 | Extra Utilities | 1.7.6 | 835 | World Load Crash | Only when entering the Deep Dark it crashes |
 | EnderIO | 5.0.26 | 852 | Mostly Stable | When using Travel Anchors, you can teleport to vanilla heights, but not under/above it (Error: invalidTarget (no Crash)) |
-| Ender Storage 1.8+ | 852 | Stable |  |
+| Ender Storage 1.8+ | 2.4.5.135 | 852 | Stable |  |
 | Fast Leaf Decay | 14 | 821 | Stable |  |
 | Faster Ladder Climbing | 0.1-127 | 835 | Stable | Works at all y levels |
 | FoamFix | 0.9.9-Anarchy | 835 | Stable |  |
