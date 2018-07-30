@@ -35,7 +35,7 @@ Mod list:
 | Dimensional Doors | 3.0.9-287 | 852 | Stable | No structures in CustomCubic |
 | Dynamic Surroundings | 3.9.4.12 | 835 | Ingame (Unstable) | Crashes generate from exploring world
 | Dynamic Trees | 0.7.6 | 835 | Stable |  |
-| Extra Utilities | 1.7.6 | 835 | World Load Crash | Only when entering the Deep Dark it crashes |
+| Extra Utilities | 1.8.1 | 852 | Stable | Deep Darkness generates like a vanilla world would outside normal range |
 | EnderIO | 5.0.26 | 852 | Mostly Stable | When using Travel Anchors, you can teleport to vanilla heights, but not under/above it (Error: invalidTarget (no Crash)) |
 | Ender Storage 1.8+ | 2.4.5.135 | 852 | Stable |  |
 | Fast Leaf Decay | 14 | 821 | Stable |  |
