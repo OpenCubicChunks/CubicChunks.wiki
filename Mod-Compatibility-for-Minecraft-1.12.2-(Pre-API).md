@@ -36,7 +36,7 @@ Mod list:
 | Dynamic Surroundings | 3.9.4.12 | 835 | Ingame (Unstable) | Crashes generate from exploring world
 | Dynamic Trees | 0.7.6 | 835 | Stable |  |
 | Extra Utilities | 1.8.1 | 852 | Stable | Deep Darkness generates like a vanilla world would outside normal range |
-| EnderIO | 5.0.26 | 852 | Mostly Stable | When using Travel Anchors, you can teleport to vanilla heights, but not under/above it (Error: invalidTarget (no Crash)) |
+| EnderIO | 5.0.31 | 852 | Mostly Stable | When using Travel Anchors, you can teleport to vanilla heights, but not under/above it (Error: invalidTarget (no Crash)). Can't interact with conduits outside the Y=-2048..2047 range |
 | Ender Storage 1.8+ | 2.4.5.135 | 852 | Stable |  |
 | Fast Leaf Decay | 14 | 821 | Stable |  |
 | Faster Ladder Climbing | 0.1-127 | 835 | Stable | Works at all y levels |
