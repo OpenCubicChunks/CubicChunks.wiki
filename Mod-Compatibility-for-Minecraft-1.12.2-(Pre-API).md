@@ -33,6 +33,7 @@ Mod list:
 | CTM (Connected Textures Mod) | 0.2.3.12 | 835 | Stable |             |
 | Davincis Vessels | 6.340 | 778 | Stable | Works at all y levels |
 | Dimensional Doors | 3.0.9-287 | 852 | Stable | No structures in CustomCubic |
+| Dynamic Lights | 1.4.9 | 852 | Stable | Fully functional at all Y levels, but block lighting can lag behind sometimes (F3+A to fix) |
 | Dynamic Surroundings | 3.9.4.12 | 835 | Ingame (Unstable) | Crashes generate from exploring world
 | Dynamic Trees | 0.7.6 | 835 | Stable |  |
 | Extra Utilities | 1.8.1 | 852 | Stable | Deep Darkness generates like a vanilla world would outside normal range |
