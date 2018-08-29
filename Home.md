@@ -1,4 +1,6 @@
 #### Cubic Chunks mod Compatibility lists:
+ * [[Compatibility list for MC 1.12.2 (API versions)|1.12.2 Mod Compatibility for CC (API versions)]]
+
  * [[Compatibility list for MC 1.12.2 (Pre-API)|1.12.2 Mod Compatibility for CC (Pre API)]]
  * [[Compatibility list for MC 1.11.2 (Pre-API)|1.11.2 Mod Compatibility for CC (Pre API)]]
 
