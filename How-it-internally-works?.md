@@ -53,7 +53,7 @@ There are also some methods that have ambiguous meaning with Cubic Chunks, their
 
 ##### Coordinates:
 
-When referring to different types coordinates it's very easy to get confused if all of them are named `z`, `y` and `z`. To avoid that each type of coordinate has different name in code:
+When referring to different types coordinates it's very easy to get confused if all of them are named `x`, `y` and `z`. To avoid that each type of coordinate has different name in code:
  * Block coordinate in the world: `blockX`, `blockY`, `blockZ` (in older parts of code also `xAbs`, `yAbs`, `zAbs`) 
  * Cube/Column coordinates in the world: `cubeX`, `cubeY`, `cubeZ` (in older parts of code also `chunkX`/`chunkZ` and `columnX`/`columnZ`)
  * Block position within column/cube: `localX`, `localY`, `localZ` (in older parts of code also `xRel`, `yRel`, `zRel`)
