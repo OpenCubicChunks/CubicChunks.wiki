@@ -1,13 +1,17 @@
-#### Basic Info
+##### Basic Info
 - [Home](https://github.com/OpenCubicChunks/CubicChunks/wiki)
 - [About the mod](https://github.com/OpenCubicChunks/CubicChunks/wiki/About-the-mod)
 - [World Config Options](https://github.com/OpenCubicChunks/CubicChunks/wiki/World-Config-Options)
 
-### Mod Compatibility Lists
-   - [1.xx.x]()
-   - [1.12.2 (API-versions)](https://github.com/OpenCubicChunks/CubicChunks/wiki/1.12.2-Mod-Compatibility-for-CC-(API-versions))
-   - [1.12.2 (Pre-API)](https://github.com/OpenCubicChunks/CubicChunks/wiki/1.12.2-Mod-Compatibility-for-CC-(Pre-API))
-   - [1.11.2 (Pre-API)](https://github.com/OpenCubicChunks/CubicChunks/wiki/1.11.2-Mod-Compatibility-for-CC-(Pre-API))
+##### Mod Compatibility Lists
+- [1.xx.x]()
+- [1.12.2 (API-versions)](https://github.com/OpenCubicChunks/CubicChunks/wiki/1.12.2-Mod-Compatibility-for-CC-(API-versions))
+- [1.12.2 (Pre-API)](https://github.com/OpenCubicChunks/CubicChunks/wiki/1.12.2-Mod-Compatibility-for-CC-(Pre-API))
+- [1.11.2 (Pre-API)](https://github.com/OpenCubicChunks/CubicChunks/wiki/1.11.2-Mod-Compatibility-for-CC-(Pre-API))
+##### CC Addons
+- [CC Tools]()
+- [CC Mods]()
+- [Mods made compatible with CC]
 ##### Supported Server Platforms
 - [CC on Forge Server 1.12.2]()
 ##### Unsupported Server Platforms
