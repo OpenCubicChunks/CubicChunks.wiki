@@ -18,19 +18,19 @@ To get things running, will need to tweak [some settings](#Important-Fixes) afte
 ##### Table of Content:
 <!--toc-start-->
 * **[Server Installation](#Server-Installation)**
-    * [Download](Download)
-    * [Setting Up](Setting-Up)
-    * [Adding in your World](Adding-in-your-World)
-* **[Tested Versions](Tested-Versions)**
-  * [Mohist Versions](Mohist-Versions)
-  * [CubicChunks Versions](CubicChunks-Versions)
-* **[Important Fixes](Important-Fixes)**
-  * [Mohist settings](Mohist-settings)
-  * [CubicChunks Settings](CubicChunks-Settings)
-* **[Mods & Plugins Compatibility](Mods-&-Plugins-Compatibility)**
-  * [Plugins Compatibility](Plugins-Compatibility)
-  * [Mods Compatibility](Mods-Compatibility)
-* **[Vanilla and Bedrock guide](Vanilla-and-Bedrock-guide)**
+    * [Download](#Download)
+    * [Setting Up](#Setting-Up)
+    * [Adding in your World](#Adding-in-your-World)
+* **[Tested Versions](#Tested-Versions)**
+  * [Mohist Versions](#Mohist-Versions)
+  * [CubicChunks Versions](#CubicChunks-Versions)
+* **[Important Fixes](#Important-Fixes)**
+  * [Mohist settings](#Mohist-settings)
+  * [CubicChunks Settings](#CubicChunks-Settings)
+* **[Mods & Plugins Compatibility](#Mods-&-Plugins-Compatibility)**
+  * [Plugins Compatibility](#Plugins-Compatibility)
+  * [Mods Compatibility](#Mods-Compatibility)
+* **[Vanilla and Bedrock guide](#Vanilla-and-Bedrock-guide)**
 * **[Miscelaneous Info](#Miscelaneous-Info)**
 <!--toc-end-->
 
