@@ -72,8 +72,6 @@ java -Xms128M -Xmx4G -jar server.jar
 ```
 > Additionally for mac and linux you might need to make the script executable. You can learn how to do that [here](https://askubuntu.com/questions/229589/how-to-make-a-file-e-g-a-sh-script-executable-so-it-can-be-run-from-a-termi)
 
-#### Adding your Own World
-
 ---
 ## Tested Versions
 This section states which versions of Mohist and Cubicchunks you should be using based on reports.<p>(at the time just reports from a couple of dudes running BTE servers lol.)
