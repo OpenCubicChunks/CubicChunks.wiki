@@ -31,7 +31,7 @@ To get things running, will need to tweak [some settings](#Important-Fixes) afte
   * [Plugins Compatibility](#Plugins-Compatibility)
   * [Mods Compatibility](#Mods-Compatibility)
 * **[Vanilla and Bedrock guide](#Vanilla-and-Bedrock-guide)**
-* **[Miscelaneous Info](#Miscelaneous-Info)**
+* **[Miscellaneous Info](#Miscellaneous-Info)**
 <!--toc-end-->
 
 ---
