@@ -37,7 +37,7 @@ There are two ways you can download Mohist server binaries:
 
 from their website: https://mohistmc.com/
 
-or their build server:
+from their build server:
 https://ci.codemc.io/job/MohistMC/job/Mohist-1.12.2/
 
 #### Installation
