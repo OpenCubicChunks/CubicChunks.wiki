@@ -17,20 +17,21 @@ To get things running, will need to tweak [some settings](#Important-Fixes) afte
 ---
 ##### Table of Content:
 <!--toc-start-->
-* [Server Installation](Server-Installation)
+* **[Server Installation](#Server-Installation)**
     * [Download](Download)
     * [Setting Up](Setting-Up)
     * [Adding in your World](Adding-in-your-World)
-* [Tested Versions](Tested-Versions)
+* **[Tested Versions](Tested-Versions)**
   * [Mohist Versions](Mohist-Versions)
   * [CubicChunks Versions](CubicChunks-Versions)
-* [Important Fixes](Important-Fixes)
+* **[Important Fixes](Important-Fixes)**
   * [Mohist settings](Mohist-settings)
   * [CubicChunks Settings](CubicChunks-Settings)
-* [Mods & Plugins Compatibility](Mods-&-Plugins-Compatibility)
+* **[Mods & Plugins Compatibility](Mods-&-Plugins-Compatibility)**
   * [Plugins Compatibility](Plugins-Compatibility)
   * [Mods Compatibility](Mods-Compatibility)
-* [Miscelaneous Info](#Miscelaneous-Info)
+* **[Vanilla and Bedrock guide](Vanilla-and-Bedrock-guide)**
+* **[Miscelaneous Info](#Miscelaneous-Info)**
 <!--toc-end-->
 
 ---
@@ -124,6 +125,10 @@ TODO
 ```
 
 </details>
+
+## Vanilla and Bedrock guide
+
+[Vanilla and Bedrock setup guide](https://gist.github.com/DaMatrix/ed9f4ae4b93f419da10ed81b6cbf9c52)
 
 
 ## Miscellaneous Info
