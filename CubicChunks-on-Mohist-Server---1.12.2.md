@@ -1,6 +1,6 @@
 # Important information
 
-this is a guide on how to get CubicChunks running on Mohist 1.12.2 Server [last updated: 01-Jun-2021]
+this is a guide on how to get CubicChunks running on Mohist 1.12.2 [last updated: 01-Jun-2021]
 
 :warning: notice! <ins>**Mohist, and its use with the Cubic Chunks mod, is _not_ officially supported by the CubicChunks Team as Cubic Chunks is a Forge only mod.**</ins>There are people who choose to use them together but you do so at your own risk. Problems should be reported to [Mohist issue tracker](https://github.com/MohistMC/Mohist/issues/new/choose) or [Mohist Discord](https://github.com/MohistMC). You can report them to the Cubic Chunks team as well if you wish but make it clear that you are using Mohist, and know that there is no expectation of support. 
 
