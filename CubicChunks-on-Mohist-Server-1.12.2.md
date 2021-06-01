@@ -78,7 +78,7 @@ This section states which versions of Mohist and Cubicchunks you should be using
 
 #### Mohist Versions
 Recommended tested working versions of Mohist 1.12.2 are `#220` and newer. (BTE servers are currently using `#223`) 
-
+>If your server is part of BungeeCord network, make sure you have Mohist version #193 or newer, otherwise, the vanilla clients won't be able to connect.
 #### Cubicchunks versions
 tested: #1184 and #1185 builds should work well. 
 If you feel adventurous you can try newer versions (#1186+). The #1186 and newer introduced the shadow paging feature that doesn't work well right now and could likely freeze the server. To disable this, just set:
@@ -130,5 +130,4 @@ TODO
 
 
 ## Miscellaneous Info
-<ins>If your server is part of BungeeCord network:</ins>
-Make sure you have Mohist version #193 or newer, otherwise, the vanilla clients won't be able to connect.
+* TODO 
