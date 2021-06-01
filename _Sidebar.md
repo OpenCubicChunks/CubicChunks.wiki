@@ -12,4 +12,4 @@
 #### Unsupported Server Platforms
 - [CC on Mohist Server 1.12.2](https://github.com/OpenCubicChunks/CubicChunks/wiki/CubicChunks-on-Mohist-Server-1.12.2)
 #### Developers
-   - [How it internally works?](https://github.com/OpenCubicChunks/CubicChunks/wiki/How-it-internally-works)
+   - [How it internally works?](https://github.com/OpenCubicChunks/CubicChunks/wiki/How-it-internally-works%3F)
