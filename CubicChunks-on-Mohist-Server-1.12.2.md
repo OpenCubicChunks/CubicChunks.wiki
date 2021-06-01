@@ -27,7 +27,7 @@ To get things running, will need to tweak [some settings](#Important-Fixes) afte
 * **[Important Fixes](#Important-Fixes)**
   * [Mohist settings](#Mohist-settings)
   * [CubicChunks Settings](#CubicChunks-Settings)
-* **[Mods & Plugins Compatibility](#Mods-&-Plugins-Compatibility)**
+* **[Mods & Plugins Compatibility](#Mods--Plugins-Compatibility)**
   * [Plugins Compatibility](#Plugins-Compatibility)
   * [Mods Compatibility](#Mods-Compatibility)
 * **[Vanilla and Bedrock guide](#Vanilla-and-Bedrock-guide)**
