@@ -19,7 +19,7 @@ To get things running, will need to tweak [some settings](#Important-Fixes) afte
 <!--toc-start-->
 * **[Server Installation](#Server-Installation)**
     * [Download](#Download)
-    * [Setting Up](#Setting-Up)
+    * [Installation](#Installation)
     * [Adding in your World](#Adding-in-your-World)
 * **[Tested Versions](#Tested-Versions)**
   * [Mohist Versions](#Mohist-Versions)
