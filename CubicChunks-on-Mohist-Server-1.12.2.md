@@ -42,7 +42,7 @@ https://ci.codemc.io/job/MohistMC/job/Mohist-1.12.2/
 
 #### Installation
 after you downloaded your binary file, rename it to `server.jar` for sake of convenience. and put it into folder for your server.
-then create launch script for your platform and put into same folder:
+then create launch script for your platform and put into same folder: (don't forget to change your minimum and maximum allocated ram for your needs)
 
 for Windows: `create launch.bat`:
 
