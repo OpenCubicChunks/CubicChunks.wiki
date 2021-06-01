@@ -1,7 +1,7 @@
 # Running CubicChunks on Mohist Server
 
 #### this is a guide on how to get CubicChunks running on Mohist 1.12.2 Server [last updated: 01-Jun-2021]
-:warning: notice! Mohist is not supported by the CubicChunks Team.
+:warning: notice! Mohist is not supported by the CubicChunks Team. This is a community guide. If you have an issue please report to Mohist.
 
 
 ---
