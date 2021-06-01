@@ -66,7 +66,7 @@ for Mac: `launch.command`:
 cd "$( dirname "$0" )"
 java -Xms128M -Xmx4G -jar server.jar
 ```
-> Additionally, for mac and linux you might need to make the script executable, you can learn how to do that [here](https://askubuntu.com/questions/229589/how-to-make-a-file-e-g-a-sh-script-executable-so-it-can-be-run-from-a-termi)
+> Additionally for mac and linux you might need to make the script executable. You can learn how to do that [here](https://askubuntu.com/questions/229589/how-to-make-a-file-e-g-a-sh-script-executable-so-it-can-be-run-from-a-termi)
 
 #### Adding your Own World
 
