@@ -8,7 +8,7 @@
    - [1.12.2 (Pre-API)](https://github.com/OpenCubicChunks/CubicChunks/wiki/1.12.2-Mod-Compatibility-for-CC-(Pre-API))
    - [1.11.2 (Pre-API)](https://github.com/OpenCubicChunks/CubicChunks/wiki/1.11.2-Mod-Compatibility-for-CC-(Pre-API))
 #### Supported Server Platforms
-- [CC on Forge Server 1.12.2 YOU CAN DO IT! :D]()
+- [CC on Forge Server 1.12.2]()
 #### Unsupported Server Platforms
 - [CC on Mohist Server 1.12.2](https://github.com/OpenCubicChunks/CubicChunks/wiki/CubicChunks-on-Mohist-Server-1.12.2)
 #### Developers
