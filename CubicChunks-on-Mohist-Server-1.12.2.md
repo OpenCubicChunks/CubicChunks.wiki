@@ -1,0 +1,127 @@
+# Running CubicChunks on Mohist Server
+
+#### this is a guide on how to get CubicChunks running on Mohist 1.12.2 Server [last updated: 01-Jun-2021]
+---
+[Mohist](https://mohistmc.com/) is a hybrid Forge server that implements Spigot, Bukkit API and some miscellaneous Paper patches.
+The advantage of it is that you can use Spigot, Bukkit plugins along with Forge mods in exchange for minor incompatibilies.
+> At the time of writing, Mohist 1.12.2 is heavily used by BuildTheEarth servers with minor issues. Keep in mind however, that BTE servers with the exception of cubicchunks and couple utility mods, are vanilla creative servers. Reports about modded Mohist servers running CC are apreciated.
+
+
+To get things running, will need to tweak some settings after installation on both, the Mohist and CubicChunks.
+
+- If your issues or questions were not addressed in this guide, then ask on [Cubic Chunks Discord](empty).
+
+---
+##### Table of Content:
+<!--toc-start-->
+* [Server Installation](Server-Installation)
+    * [Download](Download)
+    * [Setting Up](Setting-Up)
+    * [Adding in your World](Adding-in-your-World)
+* [Tested Versions](Tested-Versions)
+  * [Mohist Versions](Mohist-Versions)
+  * [CubicChunks Versions](CubicChunks-Versions)
+* [Fixes](#Fixes)
+  * [Mohist settings](Mohist-settings)
+  * [CubicChunks Settings](CubicChunks-Settings)
+* [Mods & Plugins Compatibility](Mods-&-Plugins-Compatibility)
+  * [Plugins Compatibility](Plugins-Compatibility)
+  * [Mods Compatibility](Mods-Compatibility)
+* [Miscelaneous Info](#Miscelaneous-Info)
+<!--toc-end-->
+
+---
+## Server Installation
+#### Download
+There are two ways you can download Mohist server binaries:
+
+from their website: https://mohistmc.com/
+
+or their build server:
+https://ci.codemc.io/job/MohistMC/job/Mohist-1.12.2/
+
+#### Installation
+after you downloaded your binary file, rename it to `server.jar` for sake of convenience. and put it into folder for your server.
+then create launch script for your platform and put into same folder:
+
+for Windows: `create launch.bat`:
+
+```
+java -Xms128M -Xmx4G -jar server.jar
+pause
+```
+
+for Linux: `launch.sh`:
+
+```
+#!/bin/sh
+cd "$(dirname "$(readlink -fn "$0")")"
+java -Xms128M -Xmx4G -jar server.jar
+```
+
+for Mac: `launch.command`:
+
+```
+#!/bin/sh
+cd "$( dirname "$0" )"
+java -Xms128M -Xmx4G -jar server.jar
+```
+
+#### Adding your Own World
+
+---
+## Tested Versions
+This section discuss which versions of Mohist and Cubicchunks you should be using based on reports.<p>(at the time just reports from couple of dudes running BTE servers lol.)
+
+#### Mohist Versions
+Recommended tested working versions of Mohist 1.12.2 are `#220` and newer. (BTE servers are currently using `#223`) 
+
+#### Cubicchunks versions
+tested: #1184 and #1185 builds should work well. 
+If you feel adventurous you can try newer versions (#1186+). The #1186 and newer introduced the shadow paging feature that doesn't work well right now and could likely freeze the server. To disable this, just set:
+  ```B:useShadowPagingIO=false``` in `/config/cubicchunks.cfg`  
+
+#### CubicWorldGen versions
+tested: #145 works well. You can try newer versions and report.
+
+---
+## Important Fixes
+
+#### Mohist settings
+to fix the frozen mobs set the following in in `/mohist-config/entity.yml`
+```
+skip-activation-range: true
+``` 
+
+#### CubicChunks settings
+If you want vanilla clients to be able to connect to the Mohist server with CubicChunks, you need to set the following in in `/config/cubicchunks.cfg`:
+   
+```
+B:allowVanillaClients=true
+``` 
+
+---
+
+## Mods & Plugins Compatibility
+#### Plugins Compatibility
+<details><summary>Plugin List:</summary>
+
+```
+TODO
+```
+
+</details>
+
+#### Mods Compatibility
+<details><summary>Mod List:</summary>
+
+```
+TODO
+```
+
+</details>
+
+
+## Miscelaneous Info
+<ins>If your server is part of BungeeCord network:</ins>
+Make sure you have Mohist version #193 or newer, otherwise, the vanilla clients won't be able to connect.
