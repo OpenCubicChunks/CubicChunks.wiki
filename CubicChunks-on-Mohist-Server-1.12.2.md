@@ -10,7 +10,7 @@ The advantage of it is that you can use Spigot, Bukkit plugins along with Forge 
 > At the time of writing, Mohist 1.12.2 is heavily used by BuildTheEarth servers with minor issues. Keep in mind, however, that BTE servers with the exception of CubicChunks and a couple of utility mods are vanilla creative servers.
 
 
-To get things running, will need to tweak some settings after installation in the Mohist and CubicChunks.
+To get things running, will need to tweak [some settings]( after installation in the Mohist and CubicChunks.
 
 - If your issues or questions were not addressed in this guide, then ask on [Cubic Chunks Discord](empty).
 
@@ -24,7 +24,7 @@ To get things running, will need to tweak some settings after installation in th
 * [Tested Versions](Tested-Versions)
   * [Mohist Versions](Mohist-Versions)
   * [CubicChunks Versions](CubicChunks-Versions)
-* [Fixes](#Fixes)
+* [Important Fixes](Important-Fixes)
   * [Mohist settings](Mohist-settings)
   * [CubicChunks Settings](CubicChunks-Settings)
 * [Mods & Plugins Compatibility](Mods-&-Plugins-Compatibility)
