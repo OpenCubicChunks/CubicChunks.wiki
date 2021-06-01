@@ -1,13 +1,13 @@
 # Running CubicChunks on Mohist Server
 
 #### this is a guide on how to get CubicChunks running on Mohist 1.12.2 Server [last updated: 01-Jun-2021]
-:warning: notice! Mohist is not supported by the CubicChunks Team. This is a community guide. If you have an issue please report to Mohist.
+:warning: notice! Mohist is not supported by the CubicChunks Team. This is a community guide. If you have an issue please report it to either [Mohist issue tracker](https://github.com/MohistMC/Mohist/issues/new/choose) or their Discord.
 
 
 ---
-[Mohist](https://mohistmc.com/) is a hybrid Forge server that implements Spigot, Bukkit API and some miscellaneous Paper patches.
-The advantage of it is that you can use Spigot, Bukkit plugins along with Forge mods in exchange for minor incompatibilies.
-> At the time of writing, Mohist 1.12.2 is heavily used by BuildTheEarth servers with minor issues. Keep in mind however, that BTE servers with the exception of cubicchunks and couple utility mods, are vanilla creative servers.
+[Mohist](https://mohistmc.com/) is a hybrid Forge server that implements Spigot, Bukkit API, and some miscellaneous Paper patches.
+The advantage of it is that you can use Spigot, Bukkit plugins along with Forge mods in exchange for minor incompatibilities.
+> At the time of writing, Mohist 1.12.2 is heavily used by BuildTheEarth servers with minor issues. Keep in mind, however, that BTE servers with the exception of CubicChunks and a couple of utility mods are vanilla creative servers.
 
 
 To get things running, will need to tweak some settings after installation on both, the Mohist and CubicChunks.
@@ -44,8 +44,8 @@ from their build server:
 https://ci.codemc.io/job/MohistMC/job/Mohist-1.12.2/
 
 #### Installation
-after you downloaded your binary file, rename it to `server.jar` for sake of convenience. and put it into folder for your server.
-then create launch script for your platform and put into same folder: (don't forget to change your minimum and maximum allocated ram for your needs)
+after you downloaded your binary file, rename it to `server.jar` for sake of convenience. and put it into a folder for your server.
+then create a launch script for your platform and put it into the same folder: (don't forget to change your minimum and maximum allocated ram for your needs)
 
 for Windows: `create launch.bat`:
 
@@ -75,7 +75,7 @@ java -Xms128M -Xmx4G -jar server.jar
 
 ---
 ## Tested Versions
-This section discuss which versions of Mohist and Cubicchunks you should be using based on reports.<p>(at the time just reports from couple of dudes running BTE servers lol.)
+This section states which versions of Mohist and Cubicchunks you should be using based on reports.<p>(at the time just reports from a couple of dudes running BTE servers lol.)
 
 #### Mohist Versions
 Recommended tested working versions of Mohist 1.12.2 are `#220` and newer. (BTE servers are currently using `#223`) 
@@ -126,6 +126,6 @@ TODO
 </details>
 
 
-## Miscelaneous Info
+## Miscellaneous Info
 <ins>If your server is part of BungeeCord network:</ins>
 Make sure you have Mohist version #193 or newer, otherwise, the vanilla clients won't be able to connect.
