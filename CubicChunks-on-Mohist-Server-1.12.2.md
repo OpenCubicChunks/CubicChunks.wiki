@@ -31,21 +31,23 @@ The advantage of it is that you can use Spigot, Bukkit plugins along with Forge 
 
 ---
 ## Server Installation
-#### Download
+### Download
 
 ##### Getting Mohist:
 You can get Mohist from [Mohist Website](https://mohistmc.com/) or alternatively from their build server [here](https://ci.codemc.io/job/MohistMC/job/Mohist-1.12.2/).
-If you are unsure which version you should use, check out the [Tested Versions](#Tested-Versions) section of this page.
+If you are unsure which version you should use, check out the [Tested Versions](#Tested-Versions).
 
-##### Getting CubicChunks:
-You can download CubicChunks from [CC Discord]() or their respective CurseForge pages, but the most up-to-date versions should be available primarily on Discord.
- [CurseForge CC](https://www.curseforge.com/minecraft/mc-mods/opencubicchunks) 
- [CurseForge CWG](https://www.curseforge.com/minecraft/mc-mods/cubicworldgen)
-If you are unsure of which version you should use check out the [Tested Versions](#Tested-Versions) section of this page.
+##### Getting CubicChunks and CubicWorldGen:
+You can download the mods from [CC Discord]() or their respective CurseForge pages, but the most up-to-date versions should be available mostly on Discord. If you are unsure of which version you should use, check out the [Tested Versions](#Tested-Versions).
 
-#### Installation
+[CurseForge CC](https://www.curseforge.com/minecraft/mc-mods/opencubicchunks) 
+
+[CurseForge CWG](https://www.curseforge.com/minecraft/mc-mods/cubicworldgen)
+
+
+### Installation
 after you downloaded your binary file, rename it to `server.jar` for sake of convenience. and put it into a folder for your server.
-then create a launch script for your platform and put it into the same folder: (don't forget to change your minimum and maximum allocated ram for your needs)
+then create a launch script for your platform and put it into the same folder: (don't forget to change your minimum and maximum allocated ram for your needs).
 
 for Windows: `create launch.bat`:
 
@@ -69,23 +71,8 @@ for Mac: `launch.command`:
 cd "$( dirname "$0" )"
 java -Xms128M -Xmx4G -jar server.jar
 ```
-> Additionally for Mac and Linux you might need to make the script executable. You can learn how to do that [here](https://askubuntu.com/questions/229589/how-to-make-a-file-e-g-a-sh-script-executable-so-it-can-be-run-from-a-termi)
+> Additionally for Mac and Linux you might need to make the script executable. You can learn how to do that [here](https://askubuntu.com/questions/229589/how-to-make-a-file-e-g-a-sh-script-executable-so-it-can-be-run-from-a-termi).
 To get things running, will need to tweak [some settings](#Important-Fixes) after installation in the Mohist and CubicChunks.
-
----
-## Tested Versions
-This section states which versions of Mohist and Cubicchunks you should be using based on reports.<p>(at the time just reports from a couple of dudes running BTE servers lol.)
-
-#### Mohist Versions
-Recommended tested working versions of Mohist 1.12.2 are `#220` and newer. (BTE servers are currently using `#223`) 
->If your server is part of BungeeCord network, make sure you have Mohist version #193 or newer, otherwise, the vanilla clients won't be able to connect.
-#### Cubicchunks versions
-tested: #1184 and #1185 builds should work well. 
-If you feel adventurous you can try newer versions (#1186+). The #1186 and newer introduced the shadow paging feature that doesn't work well right now and could likely freeze the server. To disable this, just set:
-  ```B:useShadowPagingIO=false``` in `/config/cubicchunks.cfg`  
-
-#### CubicWorldGen versions
-tested: #145 works well. You can try newer versions and report.
 
 ---
 ## Important Fixes
@@ -102,9 +89,22 @@ If you want vanilla clients to be able to connect to the Mohist server with Cubi
 ```
 B:allowVanillaClients=true
 ``` 
+---
+## Tested Versions
+This section recommends which versions of Mohist and Cubicchunks you should be using based on reports.<p>(at the time just reports from a couple of dudes running BTE servers lol.)
+
+#### Mohist Versions
+Recommended tested and working versions of Mohist 1.12.2 are `#220` and newer. (BTE servers are currently using `#223`) 
+>note: If your server is part of BungeeCord network, make sure you have Mohist version #193 or newer, otherwise, the vanilla clients won't be able to connect.
+#### Cubicchunks versions
+tested: #1184 and #1185 builds should work well. 
+If you feel adventurous you can try newer versions (#1186+). The #1186 and newer introduced the shadow paging feature that doesn't work well right now and could likely freeze the server. To disable this, just set:
+  ```B:useShadowPagingIO=false``` in `/config/cubicchunks.cfg`  
+
+#### CubicWorldGen versions
+tested: #145 works well. You can try newer versions and do some reports.
 
 ---
-
 ## Mods & Plugins Compatibility
 #### Plugins Compatibility
 <details><summary>Plugin List:</summary>
