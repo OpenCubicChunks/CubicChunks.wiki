@@ -32,15 +32,21 @@ The advantage of it is that you can use Spigot, Bukkit plugins along with Forge 
 ---
 ## Server Installation
 #### Download
+
+##### Getting Mohist:
 There are two ways you can download Mohist server binaries:
 
 from their website: https://mohistmc.com/
 
 from their build server:
 https://ci.codemc.io/job/MohistMC/job/Mohist-1.12.2/
+If you are unsure which version you should use, check out the [Tested Versions](#Tested-Versions) section of this page.
 
-You can download CubicChunks from Discord or CurseForge page
-If you unsure which version you should use check [Tested Versions](#Tested-Versions)
+##### Getting CubicChunks:
+You can download CubicChunks from [CC Discord]() or their respective CurseForge pages, but the most up-to-date versions should be available primarily on Discord.
+ [CurseForge CC](https://www.curseforge.com/minecraft/mc-mods/opencubicchunks) 
+ [CurseForge CWG](https://www.curseforge.com/minecraft/mc-mods/cubicworldgen)
+If you are unsure of which version you should use check out the [Tested Versions](#Tested-Versions) section of this page.
 
 #### Installation
 after you downloaded your binary file, rename it to `server.jar` for sake of convenience. and put it into a folder for your server.
