@@ -12,8 +12,6 @@ The advantage of it is that you can use Spigot, Bukkit plugins along with Forge 
 
 To get things running, will need to tweak [some settings](#Important-Fixes) after installation in the Mohist and CubicChunks.
 
-- If your issues or questions were not addressed in this guide, then ask on [Cubic Chunks Discord](empty).
-
 ---
 ##### Table of Content:
 <!--toc-start-->
