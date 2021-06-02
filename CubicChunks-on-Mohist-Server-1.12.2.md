@@ -13,9 +13,9 @@ The advantage of it is that you can use Spigot, Bukkit plugins along with Forge 
 ##### Table of Content:
 <!--toc-start-->
 * **[Server Installation](#Server-Installation)**
-    * [Download](#Download)
-    * [Installation](#Installation)
-    * [Adding in your World](#Adding-in-your-World)
+   * [Download](#Download)
+   * [Installation](#Installation)
+   * [Adding in your World](#Adding-in-your-World)
 * **[Important Fixes](#Important-Fixes)**
   * [Mohist settings](#Mohist-settings)
   * [CubicChunks Settings](#CubicChunks-Settings)
