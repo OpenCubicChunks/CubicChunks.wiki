@@ -39,6 +39,9 @@ from their website: https://mohistmc.com/
 from their build server:
 https://ci.codemc.io/job/MohistMC/job/Mohist-1.12.2/
 
+You can download CubicChunks from Discord or CurseForge page
+If you unsure which version you should use check [Tested Versions](#Tested Versions)
+
 #### Installation
 after you downloaded your binary file, rename it to `server.jar` for sake of convenience. and put it into a folder for your server.
 then create a launch script for your platform and put it into the same folder: (don't forget to change your minimum and maximum allocated ram for your needs)
@@ -66,6 +69,7 @@ cd "$( dirname "$0" )"
 java -Xms128M -Xmx4G -jar server.jar
 ```
 > Additionally for Mac and Linux you might need to make the script executable. You can learn how to do that [here](https://askubuntu.com/questions/229589/how-to-make-a-file-e-g-a-sh-script-executable-so-it-can-be-run-from-a-termi)
+To get things running, will need to tweak [some settings](#Important-Fixes) after installation in the Mohist and CubicChunks.
 
 ---
 ## Tested Versions
