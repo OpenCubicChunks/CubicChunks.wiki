@@ -16,12 +16,12 @@ The advantage of it is that you can use Spigot, Bukkit plugins along with Forge 
     * [Download](#Download)
     * [Installation](#Installation)
     * [Adding in your World](#Adding-in-your-World)
-* **[Tested Versions](#Tested-Versions)**
-  * [Mohist Versions](#Mohist-Versions)
-  * [CubicChunks Versions](#CubicChunks-Versions)
 * **[Important Fixes](#Important-Fixes)**
   * [Mohist settings](#Mohist-settings)
   * [CubicChunks Settings](#CubicChunks-Settings)
+* **[Tested Versions](#Tested-Versions)**
+  * [Mohist Versions](#Mohist-Versions)
+  * [CubicChunks Versions](#CubicChunks-Versions)
 * **[Mods & Plugins Compatibility](#Mods--Plugins-Compatibility)**
   * [Plugins Compatibility](#Plugins-Compatibility)
   * [Mods Compatibility](#Mods-Compatibility)
