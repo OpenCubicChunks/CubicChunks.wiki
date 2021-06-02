@@ -40,7 +40,7 @@ from their build server:
 https://ci.codemc.io/job/MohistMC/job/Mohist-1.12.2/
 
 You can download CubicChunks from Discord or CurseForge page
-If you unsure which version you should use check [Tested Versions](#Tested Versions)
+If you unsure which version you should use check [Tested Versions](#Tested-Versions)
 
 #### Installation
 after you downloaded your binary file, rename it to `server.jar` for sake of convenience. and put it into a folder for your server.
