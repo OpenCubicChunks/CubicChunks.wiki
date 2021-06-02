@@ -34,12 +34,7 @@ The advantage of it is that you can use Spigot, Bukkit plugins along with Forge 
 #### Download
 
 ##### Getting Mohist:
-There are two ways you can download Mohist server binaries:
-
-from their website: https://mohistmc.com/
-
-from their build server:
-https://ci.codemc.io/job/MohistMC/job/Mohist-1.12.2/
+You can get Mohist from [Mohist Website](https://mohistmc.com/) or alternatively from their build server [here](https://ci.codemc.io/job/MohistMC/job/Mohist-1.12.2/).
 If you are unsure which version you should use, check out the [Tested Versions](#Tested-Versions) section of this page.
 
 ##### Getting CubicChunks:
