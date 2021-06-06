@@ -38,7 +38,7 @@ You can get Mohist from [Mohist Website](https://mohistmc.com/) or alternatively
 If you are unsure which version you should use, check out the [Tested Versions](#Tested-Versions).
 
 ##### Getting CubicChunks and CubicWorldGen:
-You can download the mods from [CC Discord]() or their respective CurseForge pages, but the most up-to-date versions should be available mostly on Discord. If you are unsure of which version you should use, check out the [Tested Versions](#Tested-Versions).
+You can download the mods from [CC Discord](https://discord.com/invite/kMfWg9m) or their respective CurseForge pages, but the most up-to-date versions should be available mostly on Discord. If you are unsure of which version you should use, check out the [Tested Versions](#Tested-Versions).
 
 [CurseForge CC](https://www.curseforge.com/minecraft/mc-mods/opencubicchunks) 
 
