@@ -1,13 +1,13 @@
 **CC Tools** | [CC Mods](https://github.com/OpenCubicChunks/CubicChunks/wiki/CC-Mods) | [Mods with CC Compatibility](https://github.com/OpenCubicChunks/CubicChunks/wiki/Mods-with-CC-Compatibility)
 
-> You can download any of these tools on Cubic Chunks Discord from #cc_add-ons channel.
+> You can download these tools from #cc_add-ons channel on Cubic Chunks Discord.
 
 
 ### Cubic Chunks Converter | Stand-alone Tool with GUI
-
 >(Convert Vanilla worlds into CC worlds, and CC into Vanilla Anvil) (by Barteks2x)
 
 (Github) : https://github.com/OpenCubicChunks/CubicChunksConverter
+
 <details><summary>Usage</summary>
 </details>
 
@@ -43,6 +43,13 @@
 ### CC PreGen | mod
 > (Pregenerate cc/cwg worlds in-game) (by DaPorkchop_)
 
+(Curse Page) : https://www.curseforge.com/minecraft/mc-mods/ccpregen
+
+(Github) : https://github.com/DaMatrix/CCPregen
+
+(Jenkins) : https://jenkins.daporkchop.net/job/Minecraft/job/CCPregen/job/master/
+
+
 <details><summary>Usage</summary>
 
 All coordinates listed below are given in blocks, not chunks/cubes. 
@@ -64,58 +71,30 @@ To pregenerate a 300 block wide+tall, 1000 block long tunnel in the Nether:
 
 </details>
 
-<details><summary>Downloads</summary>
-
-(Curse Page) : https://www.curseforge.com/minecraft/mc-mods/ccpregen
-
-(Github) : https://github.com/DaMatrix/CCPregen
-
-(Jenkins) : https://jenkins.daporkchop.net/job/Minecraft/job/CCPregen/job/master/
-
-</details>
 
 *** 
 ### WorldPainter Cubic Chunks Plug-in
 > (Compatibility Plug-in for WP Tool)  (by Barteks2x)
 
-<details><summary>Usage</summary>
-
-https://www.worldpainter.net/trac/wiki/Plugins
-
-</details>
-
-<details><summary>Downloads</summary>
-
 (WorldPainter Website) : https://www.worldpainter.net/
 
 (Github) : https://github.com/OpenCubicChunks/WorldPainterSupportCC/releases
 
-(Download) = (mc 1.10.2-1.13.x)(cc v?)(wp 2.7.0+) - v1.2.0 build 38 : (https://github.com/OpenCubicChunks/WorldPainterSupportCC/releases/download/wp-build-38/worldpainterplugin-1.2.0-WP2.7.0.jar)
+<details><summary>Usage</summary>
 
-(mc 1.10.2-1.13.x)(cc v?)(wp 2.6.5) - v1.1.0 build 37
+installation:
+https://www.worldpainter.net/trac/wiki/Plugins
 
-(mc 1.10.2-1.12.2)(cc v?)(wp 2.5.9) - v1.0.0 build 29
-
-</details> 
+</details>
+ 
 
 *** 
 ### WorldEdit for Cubic Chunks  | mod 
-> (Made CC-compatible by wizjany and Barteks2x)
-
-<details><summary>Downloads</summary>
+> (WorldEdit made CC-compatible) (by wizjany and Barteks2x)
 
 (Github) : https://github.com/EngineHub/WorldEdit/pull/511
 
-(Download) = (mc 1.12.2)(cc v975+) - v6.1.11-cubicchunks : (https://www.mediafire.com/file/eip2twl4676mx89/worldedit-forge-mc1.12.2-6.1.11-cubicchunks-SNAPSHOT-dist.jar/file)
-- v6.1.11 above fixes Regen to work with CubicChunks too. It is the Newest version. 
-
-(mc 1.12.2)(cc v975+) - v6.1.10-cc975-01 : (http://www.mediafire.com/file/38uv84l1kpty0dt/worldedit-forge-mc1.12.2-6.1.10-cc975.01-SNAPSHOT-dist.jar/file)
-
--- Older more risky versions below, but can use with older Cubic Chunks -- 
-
-(EngineHub) : http://builds.enginehub.org/job/worldedit?branch=feature%2Fcubic-chunks
-
-(mc 1.12.2) - v6.1.10-4142 : (http://builds.enginehub.org/job/worldedit/11276/download/worldedit-forge-mc1.12.2-6.1.10-SNAPSHOT-dist.jar)
+<details><summary>Usage</summary>
 
 - Warning: 
 I would highly suggest setting the block change limit to something other than -1 in worldedit config. an accidental //removebelow without args will load everything to the bottom of the world until minecraft runs out of memory, for example.
@@ -124,70 +103,38 @@ I would highly suggest setting the block change limit to something other than -1
 
 *** 
 ### NBTExplorer | Stand-alone Tool
-> (Fixed for Large ccPresets, like TCW, by Foghrye4)
-
-<details><summary>Downloads</summary>
+> (Fixed for Large ccPresets, like TCW) (by Foghrye4)
 
 {Original Tool by jaquadro} : https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-tools/1262665-nbtexplorer-nbt-editor-for-windows-and-mac
 
-(Download) = v2.8.0cc : (http://www.mediafire.com/file/gikuhddng2d6hnn/NBTExplorer-2.8.0cc.zip/file)
+(Download) = v2.8.0cc
 
-* The one file changed, you can just swap this file in a normal 2.80 install: (substrate.dll) : (http://www.mediafire.com/file/6eex77iopai92ou/Substrate.dll/file)
-
+<details><summary>Usage</summary>
 </details> 
 
 *** 
-### Enbt  | Stand-alone Tool
-> (Raw NBT Editor that can handle larger fields than even the above Tool. * Early Alpha)  (by Barteks2x)
+### Enbt | Stand-alone Tool
+> (Raw NBT Editor that can handle larger fields than even the above Tool. * Early Alpha) (by Barteks2x)
 
-<details><summary>Downloads</summary>
-
-(Archive) : http://www.mediafire.com/folder/76l5jvyg70ed7/Enbt_(NBT_Editor-_can_edit_larger_fields)_%5Bby_Barteks2x%5D
-
-(Download) = (Java) - v0.0.3 : (http://www.mediafire.com/file/q2acmnnvsmn9us6/Enbt-0.0.0.3.jar/file)
-
-* Early Alpha - Use at your own Risk.
- 
+<details><summary>Usage</summary>
 </details>
 
 *** 
 ### Forge Essentials + MultiWorlds  | mod/tool
-> (For Forge Servers and CC)
+> (For Forge Servers and CC) (by ???)
 
-<details><summary>Downloads</summary>
-
-(Curse FE-Server) : https://www.curseforge.com/minecraft/mc-mods/forge-essentials-74735
-
-(Curse FE-Client) : https://www.curseforge.com/minecraft/mc-mods/forge-essentials-client
-
-(Jenkins) : https://ci.forgeessentials.com/job/FE-1.12.2/
-
-(Github) : https://github.com/ForgeEssentials/ForgeEssentials
-
-(Download) = (mc 1.12.2)(cc v1044+, cwg v116+) - Server - 1.12.2-12.3.83 : (https://www.curseforge.com/minecraft/mc-mods/forge-essentials-74735/download/2945986/file)
-
-(Download) = (mc 1.12.2)(cc v1044+, cwg v116+) - Client - 1.12.2-12.3.83 : (https://www.curseforge.com/minecraft/mc-mods/forge-essentials-client/download/2946124/file)
-
-(mc 1.12.2)(cc v1043, cwg v115 and lower) - Server - 1.12.2-12.3.79 : (https://www.curseforge.com/minecraft/mc-mods/forge-essentials-74735/download/2927665/file)
-
-(mc 1.12.2)(cc v1043, cwg v115 and lower) - Client - 1.12.2-12.3.80 : (https://cdn.discordapp.com/attachments/576216724257374208/698736715870765076/forgeessentials-1.12.2-12.3.80-client.jar)
-
-(mc 1.12.2)(cc v902+) - 1.12.2-12.3.MW2658.1 : (https://www.curseforge.com/minecraft/mc-mods/forge-essentials-74735/download/2648277/file)
-
-( unsupported Build 23 that works with Forge 2658 - Made for us by Spacebuilder2020 ) ^^
-
+<details><summary>Usage</summary>
 </details> 
 
 *** 
 ### Enigma for MCP mapping | Stand-alone Tool
 > (Modified for MCP mappings by Barteks2x)
 
-<details><summary>Downloads</summary>
-
 (Github) : https://github.com/Barteks2x/Enigma
 
 (Java) - v1.0 : (<>)
 
+<details><summary>Usage</summary>
 </details> 
 
 *** 
@@ -203,6 +150,3 @@ This mod will automatically create a file named "`blockstates.csv`" in the main 
 If you enter another world the mod will overwrite the prior csv file with a new one for the most current world you enter in-game.
 
 </details>
-
-
-
