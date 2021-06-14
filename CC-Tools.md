@@ -8,7 +8,7 @@
 
 (Archive) : http://www.mediafire.com/folder/2b0v9sei09k02/CC_World_Converter
 
-(Download) - v1.75.0: https://github.com/OpenCubicChunks/CubicChunksConverter/releases/download/v1.75.0/cubicchunksconverter-1.75.0-SNAPSHOT-all.jar
+(Download) : v1.75.0: https://github.com/OpenCubicChunks/CubicChunksConverter/releases/download/v1.75.0/cubicchunksconverter-1.75.0-SNAPSHOT-all.jar
 
 </details>
 
