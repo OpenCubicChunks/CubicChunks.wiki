@@ -1,5 +1,5 @@
 ### Cubic Chunks Converter   Stand-alone Tool   
-
+***
 (Convert Vanilla worlds into CC worlds, and CC into Vanilla Anvil) (by Barteks2x):
 
 <details><summary>Downloads</summary>
@@ -12,7 +12,7 @@
 
 </details>
 
-
+***
 ### CC DeleteRegen   Stand-alone Tool   (Delete chunks from a cc/cwg world) (by Barteks2x):
 
 <details><summary>Downloads</summary>
@@ -23,7 +23,7 @@
 
 </details> 
 
- 
+*** 
 ### World Fixer   Stand-alone Tool with GUI  (Fix lighting and corrupted chunks in a cc/cwg world) (by Barteks2x):
 
 <details><summary>Downloads</summary>
