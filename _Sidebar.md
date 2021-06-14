@@ -11,7 +11,7 @@
 ##### CC Addons
 - [CC Tools](https://github.com/OpenCubicChunks/CubicChunks/wiki/CC-Tools)
 - [CC Mods](https://github.com/OpenCubicChunks/CubicChunks/wiki/CC-Mods)
-- [Mods with CC Compat](https://github.com/OpenCubicChunks/CubicChunks/wiki/Mods-with-CC-compat)
+- [Mods with CC Compatibility](https://github.com/OpenCubicChunks/CubicChunks/wiki/Mods-with-CC-Compatibility)
 ##### Supported Server Platforms
 - [CC on Forge Server 1.12.2]()
 ##### Unsupported Server Platforms
