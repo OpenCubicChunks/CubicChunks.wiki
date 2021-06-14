@@ -32,8 +32,6 @@
 ### ReGen-CWG  | mod
 > (Generate new Ores into an already existing world) (by Foghrye4)
 
-<details><summary>Downloads</summary>
-
 (Curse Page) : https://www.curseforge.com/minecraft/mc-mods/regencwg
 
 (Github) : https://github.com/Foghrye4/ReGenCWG/blob/master/README.MD
