@@ -82,9 +82,10 @@ Old versions are in the CC Archives: ( https://www.mediafire.com/folder/zh9hz69p
 All coordinates listed below are given in blocks, not chunks/cubes. 
 
 `/ccpregen x1 y1 z1 x2 y2 z2 DIM`
-DIM defaults to 0 (Overworld) if not supplied.
+- DIM defaults to 0 (Overworld) if not supplied.
 
 To pregenerate a 300 block wide+tall, 1000 block long tunnel in the Nether:
+
 `/ccpregen -150 0 0 149 300 1000 -1`
 
 `/ccpregen_stop` to abort an ongoing pregen task
