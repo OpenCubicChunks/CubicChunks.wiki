@@ -18,6 +18,9 @@
 ### CC DeleteRegen | Stand-alone Tool (Python script) 
 >(Delete chunks from a cc/cwg world) (by Barteks2x)
 
+<details><summary>Usage</summary>
+</details> 
+
 <details><summary>Downloads</summary>
 
 (Python 3.x) - v1.7 : http://www.mediafire.com/file/6o6q3l7je9tyho5/DeleteRegen-ccChunks_1.7.py/file
