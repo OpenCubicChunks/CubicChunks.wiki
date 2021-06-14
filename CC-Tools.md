@@ -61,22 +61,6 @@ Old versions are in the CC Archives: ( https://www.mediafire.com/folder/zh9hz69p
 ### CC PreGen | mod
 > (Pregenerate cc/cwg worlds in-game) (by DaPorkchop_)
 
-<details><summary>Downloads</summary>
-
-(Curse Page) : https://www.curseforge.com/minecraft/mc-mods/ccpregen
-
-(Github) : https://github.com/DaMatrix/CCPregen
-
-(Jenkins) : https://jenkins.daporkchop.net/job/Minecraft/job/CCPregen/job/master/
-
-(Download) = (mc 1.12.2)(cc v1044+)(cwg v116+) - v0.0.21 : 
-
-(https://jenkins.daporkchop.net/job/Minecraft/job/CCPregen/job/master/14/artifact/build/libs/ccpregen-0.0.21.jar)
-
-(mc 1.12.2)(cc v1044+)(cwg v116+) - v0.0.17 : ( https://www.curseforge.com/minecraft/mc-mods/ccpregen/download/3039919/file )
-
-</details>
-
 <details><summary>Usage</summary>
 
 All coordinates listed below are given in blocks, not chunks/cubes. 
@@ -95,6 +79,22 @@ To pregenerate a 300 block wide+tall, 1000 block long tunnel in the Nether:
 `/ccpregen_resume` to resume pregen.
 
 *More options exist in the ccpregen config.
+
+</details>
+
+<details><summary>Downloads</summary>
+
+(Curse Page) : https://www.curseforge.com/minecraft/mc-mods/ccpregen
+
+(Github) : https://github.com/DaMatrix/CCPregen
+
+(Jenkins) : https://jenkins.daporkchop.net/job/Minecraft/job/CCPregen/job/master/
+
+(Download) = (mc 1.12.2)(cc v1044+)(cwg v116+) - v0.0.21 : 
+
+(https://jenkins.daporkchop.net/job/Minecraft/job/CCPregen/job/master/14/artifact/build/libs/ccpregen-0.0.21.jar)
+
+(mc 1.12.2)(cc v1044+)(cwg v116+) - v0.0.17 : ( https://www.curseforge.com/minecraft/mc-mods/ccpregen/download/3039919/file )
 
 </details>
 
