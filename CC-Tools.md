@@ -1,4 +1,4 @@
-**CC Tools** | [CC Mods]() | [Mods made compatible with CC]()
+**CC Tools** | [CC Mods](https://github.com/OpenCubicChunks/CubicChunks/wiki/CC-Mods) | [Mods with CC Compatibility](https://github.com/OpenCubicChunks/CubicChunks/wiki/Mods-with-CC-Compatibility)
 
 ### Cubic Chunks Converter   Stand-alone Tool  
 
