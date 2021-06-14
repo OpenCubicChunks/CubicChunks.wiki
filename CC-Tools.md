@@ -10,8 +10,7 @@
 
 (Archive) : http://www.mediafire.com/folder/2b0v9sei09k02/CC_World_Converter
 
-(Download) : 
-v1.75.0: https://github.com/OpenCubicChunks/CubicChunksConverter/releases/download/v1.75.0/cubicchunksconverter-1.75.0-SNAPSHOT-all.jar
+(Download) : v1.75.0: https://github.com/OpenCubicChunks/CubicChunksConverter/releases/download/v1.75.0/cubicchunksconverter-1.75.0-SNAPSHOT-all.jar
 
 </details>
 
@@ -35,7 +34,7 @@ v1.75.0: https://github.com/OpenCubicChunks/CubicChunksConverter/releases/downlo
 
 (Github) : https://github.com/OpenCubicChunks/WorldFixer/releases
 
-(Download) = v1.8 : (https://www.mediafire.com/file/8d5qn4f3cfv1w6t/WorldFixer-1.8-SNAPSHOT-all.jar/file)
+(Download) - v1.8 : (https://www.mediafire.com/file/8d5qn4f3cfv1w6t/WorldFixer-1.8-SNAPSHOT-all.jar/file)
 
 Old versions are in the CC Archives: ( https://www.mediafire.com/folder/zh9hz69pt49p5/CC_World_Fixer_%5Bby_Barteks2x%5D )
  
@@ -57,7 +56,7 @@ Old versions are in the CC Archives: ( https://www.mediafire.com/folder/zh9hz69p
 
 *** 
 ### CC PreGen   mod
-> (Pregenerate cc/cwg worlds in-game) (by DaPorkchop_):
+> (Pregenerate cc/cwg worlds in-game) (by DaPorkchop_)
 
 <details><summary>Downloads</summary>
 
