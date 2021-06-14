@@ -1,5 +1,6 @@
 **CC Tools** | [CC Mods](https://github.com/OpenCubicChunks/CubicChunks/wiki/CC-Mods) | [Mods with CC Compatibility](https://github.com/OpenCubicChunks/CubicChunks/wiki/Mods-with-CC-Compatibility)
 
+Table of Content:
 - [Cubic Chunks Converter | Stand-alone Tool with GUI](#cubic-chunks-converter--stand-alone-tool-with-gui)
 - [CC DeleteRegen | Stand-alone Tool (Python script)](#cc-deleteregen---stand-alone-tool--python-script-)
 - [World Fixer | Stand-alone Tool with GUI](#world-fixer---stand-alone-tool-with-gui)
