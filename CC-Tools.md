@@ -1,6 +1,6 @@
 **CC Tools** | [CC Mods](https://github.com/OpenCubicChunks/CubicChunks/wiki/CC-Mods) | [Mods with CC Compatibility](https://github.com/OpenCubicChunks/CubicChunks/wiki/Mods-with-CC-Compatibility)
 
-> You can download these tools from #cc_add-ons channel on Cubic Chunks Discord.
+> You can download these tools from the #cc_add-ons channel on Cubic Chunks Discord.
 
 
 ### Cubic Chunks Converter | Stand-alone Tool with GUI
@@ -61,11 +61,11 @@ To pregenerate a 300 block wide+tall, 1000 block long tunnel in the Nether:
 
 `/ccpregen -150 0 0 149 300 1000 -1`
 
-`/ccpregen_stop` to abort an ongoing pregen task
+`/ccpregen_stop` to abort an ongoing ccpregen task
 
-`/ccpregen_pause` to pause pregen.
+`/ccpregen_pause` to pause pregen task.
 
-`/ccpregen_resume` to resume pregen.
+`/ccpregen_resume` to resume ccpregen task.
 
 *More options exist in the ccpregen config.
 
@@ -97,7 +97,7 @@ https://www.worldpainter.net/trac/wiki/Plugins
 <details open><summary>Usage</summary>
 
 - Warning: 
-I would highly suggest setting the block change limit to something other than -1 in worldedit config. an accidental //removebelow without args will load everything to the bottom of the world until minecraft runs out of memory, for example.
+I would highly suggest setting the block change limit to something other than -1 in WorldEdit config. an accidental //removebelow without args will load everything to the bottom of the world until Minecraft runs out of memory, for example.
 
 </details>
 
@@ -145,8 +145,8 @@ I would highly suggest setting the block change limit to something other than -1
 
 <details open><summary>Usage</summary>
 
-Put this Mod into the mods folder then start Minecraft and enter the world that you want a list of all Blockstate ID's for. 
-This mod will automatically create a file named "`blockstates.csv`" in the main level of your Minecraft profile, in the same folder you will find your mods and saves folders in. 
-If you enter another world the mod will overwrite the prior csv file with a new one for the most current world you enter in-game.
+Put this mod into the mods folder then start Minecraft and enter the world that you want a list of all Blockstate ID's for. 
+This mod will automatically create a file named "`blockstates.csv`" in the main level of your Minecraft profile, in the same folder, you will find your mods and saves folders in. 
+If you enter another world the mod will overwrite the prior CSV file with a new one for the most current world you enter in-game.
 
 </details>
