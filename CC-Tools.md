@@ -1,6 +1,6 @@
 **CC Tools** | [CC Mods](https://github.com/OpenCubicChunks/CubicChunks/wiki/CC-Mods) | [Mods with CC Compatibility](https://github.com/OpenCubicChunks/CubicChunks/wiki/Mods-with-CC-Compatibility)
 
-### Cubic Chunks Converter | Stand-alone Tool  
+### Cubic Chunks Converter | Stand-alone Tool with GUI
 
 >(Convert Vanilla worlds into CC worlds, and CC into Vanilla Anvil) (by Barteks2x)
 
