@@ -1,18 +1,14 @@
 **CC Tools** | [CC Mods](https://github.com/OpenCubicChunks/CubicChunks/wiki/CC-Mods) | [Mods with CC Compatibility](https://github.com/OpenCubicChunks/CubicChunks/wiki/Mods-with-CC-Compatibility)
 
+> You can download any of these tools on Cubic Chunks Discord from #cc_add-ons channel.
+
 
 ### Cubic Chunks Converter | Stand-alone Tool with GUI
 
 >(Convert Vanilla worlds into CC worlds, and CC into Vanilla Anvil) (by Barteks2x)
 
-<details><summary>Downloads</summary>
-
 (Github) : https://github.com/OpenCubicChunks/CubicChunksConverter
-
-(Archive) : http://www.mediafire.com/folder/2b0v9sei09k02/CC_World_Converter
-
-(Download) : v1.75.0: https://github.com/OpenCubicChunks/CubicChunksConverter/releases/download/v1.75.0/cubicchunksconverter-1.75.0-SNAPSHOT-all.jar
-
+<details><summary>Usage</summary>
 </details>
 
 ***
@@ -21,27 +17,15 @@
 
 <details><summary>Usage</summary>
 </details> 
-
-<details><summary>Downloads</summary>
-
-(Python 3.x) - v1.7 : http://www.mediafire.com/file/6o6q3l7je9tyho5/DeleteRegen-ccChunks_1.7.py/file
-
-(Python 3.x) - v1.7 : https://cdn.discordapp.com/attachments/576216724257374208/576222294263988227/DeleteRegen-ccChunks_1.7.py
-
-</details> 
+ 
 
 *** 
 ### World Fixer | Stand-alone Tool with GUI  
 > (Fix lighting and corrupted chunks in a cc/cwg world) (by Barteks2x)
 
-<details><summary>Downloads</summary>
-
 (Github) : https://github.com/OpenCubicChunks/WorldFixer/releases
 
-(Download) - v1.8 : (https://www.mediafire.com/file/8d5qn4f3cfv1w6t/WorldFixer-1.8-SNAPSHOT-all.jar/file)
-
-Old versions are in the CC Archives: ( https://www.mediafire.com/folder/zh9hz69pt49p5/CC_World_Fixer_%5Bby_Barteks2x%5D )
- 
+<details><summary>Usage</summary>
 </details>
 
 ***
