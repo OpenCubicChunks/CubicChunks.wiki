@@ -203,15 +203,19 @@ I would highly suggest setting the block change limit to something other than -1
 ### DumpIDs   mod
 > (Creates csv file of all Blockstate IDs in entered world)  (by Barteks2x)
 
+<details><summary>Usage</summary>
+
+Put this Mod into the mods folder then start Minecraft and enter the world that you want a list of all Blockstate ID's for. 
+This mod will automatically create a file named "blockstates.csv" in the main level of your Minecraft profile, in the same folder you will find your mods and saves folders in. 
+If you enter another world the mod will overwrite the prior csv file with a new one for the most current world you enter in-game.
+
+</details>
+
 <details><summary>Downloads</summary>
 
 (Github):  
 (https://github.com/OpenCubicChunks/DumpBlockstateIDs)
 (Download) - (mc 1.12.2)(cc)(vanilla) - v1.0 :
 (http://www.mediafire.com/file/gwyp0kbhn6jhx7e/DumpIDs-1.12.2-1.0.jar/file)
-
-Put this Mod into the mods folder then start Minecraft and enter the world that you want a list of all Blockstate ID's for. 
-This mod will automatically create a file named "blockstates.csv" in the main level of your Minecraft profile, in the same folder you will find your mods and saves folders in. 
-If you enter another world the mod will overwrite the prior csv file with a new one for the most current world you enter in-game.
 
 </details>
