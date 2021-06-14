@@ -1,5 +1,5 @@
 ### Cubic Chunks Converter   Stand-alone Tool   
-***
+
 (Convert Vanilla worlds into CC worlds, and CC into Vanilla Anvil) (by Barteks2x):
 
 <details><summary>Downloads</summary>
