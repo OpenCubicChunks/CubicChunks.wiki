@@ -102,6 +102,12 @@ To pregenerate a 300 block wide+tall, 1000 block long tunnel in the Nether:
 ### WorldPainter Cubic Chunks Plug-in
 > (Compatibility Plug-in for WP Tool)  (by Barteks2x)
 
+<details><summary>Usage</summary>
+
+https://www.worldpainter.net/trac/wiki/Plugins
+
+</details>
+
 <details><summary>Downloads</summary>
 
 (WorldPainter Website) : https://www.worldpainter.net/
