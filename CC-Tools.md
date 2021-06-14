@@ -28,7 +28,7 @@
 
 *** 
 ### World Fixer | Stand-alone Tool with GUI  
-> (Fix lighting and corrupted chunks in a cc/cwg world) (by Barteks2x):
+> (Fix lighting and corrupted chunks in a cc/cwg world) (by Barteks2x)
 
 <details><summary>Downloads</summary>
 
@@ -42,7 +42,7 @@ Old versions are in the CC Archives: ( https://www.mediafire.com/folder/zh9hz69p
 
 ***
 ### ReGen-CWG  | mod
-> (Generate new Ores into an already existing world) (by Foghrye4):
+> (Generate new Ores into an already existing world) (by Foghrye4)
 
 <details><summary>Downloads</summary>
 
