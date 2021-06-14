@@ -1,19 +1,18 @@
 **CC Tools** | [CC Mods](https://github.com/OpenCubicChunks/CubicChunks/wiki/CC-Mods) | [Mods with CC Compatibility](https://github.com/OpenCubicChunks/CubicChunks/wiki/Mods-with-CC-Compatibility)
 
-<!--toc-start-->
-- [Cubic Chunks Converter | Stand-alone Tool with GUI](#cubic-chunks-converter-stand-alone-tool-with-gui)
-- [CC DeleteRegen | Stand-alone Tool (Python script)](#cc-deleteregen-stand-alone-tool-python-script)
-- [World Fixer | Stand-alone Tool with GUI](#world-fixer-stand-alone-tool-with-gui)
-- [ReGen-CWG  | mod](#regen-cwg-mod)
-- [CC PreGen | mod](#cc-pregen-mod)
+- [Cubic Chunks Converter | Stand-alone Tool with GUI](#cubic-chunks-converter---stand-alone-tool-with-gui)
+- [CC DeleteRegen | Stand-alone Tool (Python script)](#cc-deleteregen---stand-alone-tool--python-script-)
+- [World Fixer | Stand-alone Tool with GUI](#world-fixer---stand-alone-tool-with-gui)
+- [ReGen-CWG  | mod](#regen-cwg----mod)
+- [CC PreGen | mod](#cc-pregen---mod)
 - [WorldPainter Cubic Chunks Plug-in](#worldpainter-cubic-chunks-plug-in)
-- [WorldEdit for Cubic Chunks  | mod](#worldedit-for-cubic-chunks-mod)
-- [NBTExplorer | Stand-alone Tool](#nbtexplorer-stand-alone-tool)
-- [Enbt  | Stand-alone Tool](#enbt-stand-alone-tool)
-- [Forge Essentials + MultiWorlds  | mod/tool](#forge-essentials-multiworlds-mod-tool)
-- [Enigma for MCP mapping | Stand-alone Tool](#enigma-for-mcp-mapping-stand-alone-tool)
-- [DumpIDs | mod](#dumpids-mod)
-<!--toc-end-->
+- [WorldEdit for Cubic Chunks  | mod](#worldedit-for-cubic-chunks----mod)
+- [NBTExplorer | Stand-alone Tool](#nbtexplorer---stand-alone-tool)
+- [Enbt  | Stand-alone Tool](#enbt----stand-alone-tool)
+- [Forge Essentials + MultiWorlds  | mod/tool](#forge-essentials---multiworlds----mod-tool)
+- [Enigma for MCP mapping | Stand-alone Tool](#enigma-for-mcp-mapping---stand-alone-tool)
+- [DumpIDs | mod](#dumpids---mod)
+
 
 ### Cubic Chunks Converter | Stand-alone Tool with GUI
 
