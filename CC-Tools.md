@@ -8,14 +8,14 @@
 
 (Github) : https://github.com/OpenCubicChunks/CubicChunksConverter
 
-<details><summary>Usage</summary>
+<details open><summary>Usage</summary>
 </details>
 
 ***
 ### CC DeleteRegen | Stand-alone Tool (Python script) 
 >(Delete chunks from a cc/cwg world) (by Barteks2x)
 
-<details><summary>Usage</summary>
+<details open><summary>Usage</summary>
 </details> 
  
 
@@ -25,7 +25,7 @@
 
 (Github) : https://github.com/OpenCubicChunks/WorldFixer/releases
 
-<details><summary>Usage</summary>
+<details open><summary>Usage</summary>
 </details>
 
 ***
@@ -36,7 +36,7 @@
 
 (Github) : https://github.com/Foghrye4/ReGenCWG/blob/master/README.MD
 
-<details><summary>Usage</summary>
+<details open><summary>Usage</summary>
 </details> 
 
 *** 
@@ -50,7 +50,7 @@
 (Jenkins) : https://jenkins.daporkchop.net/job/Minecraft/job/CCPregen/job/master/
 
 
-<details><summary>Usage</summary>
+<details open><summary>Usage</summary>
 
 All coordinates listed below are given in blocks, not chunks/cubes. 
 
@@ -80,7 +80,7 @@ To pregenerate a 300 block wide+tall, 1000 block long tunnel in the Nether:
 
 (Github) : https://github.com/OpenCubicChunks/WorldPainterSupportCC/releases
 
-<details><summary>Usage</summary>
+<details open><summary>Usage</summary>
 
 installation:
 https://www.worldpainter.net/trac/wiki/Plugins
@@ -94,7 +94,7 @@ https://www.worldpainter.net/trac/wiki/Plugins
 
 (Github) : https://github.com/EngineHub/WorldEdit/pull/511
 
-<details><summary>Usage</summary>
+<details open><summary>Usage</summary>
 
 - Warning: 
 I would highly suggest setting the block change limit to something other than -1 in worldedit config. an accidental //removebelow without args will load everything to the bottom of the world until minecraft runs out of memory, for example.
@@ -109,21 +109,21 @@ I would highly suggest setting the block change limit to something other than -1
 
 (Download) = v2.8.0cc
 
-<details><summary>Usage</summary>
+<details open><summary>Usage</summary>
 </details> 
 
 *** 
 ### Enbt | Stand-alone Tool
 > (Raw NBT Editor that can handle larger fields than even the above Tool. * Early Alpha) (by Barteks2x)
 
-<details><summary>Usage</summary>
+<details open><summary>Usage</summary>
 </details>
 
 *** 
 ### Forge Essentials + MultiWorlds  | mod/tool
 > (For Forge Servers and CC) (by ???)
 
-<details><summary>Usage</summary>
+<details open><summary>Usage</summary>
 </details> 
 
 *** 
@@ -134,7 +134,7 @@ I would highly suggest setting the block change limit to something other than -1
 
 (Java) - v1.0 : (<>)
 
-<details><summary>Usage</summary>
+<details open><summary>Usage</summary>
 </details> 
 
 *** 
@@ -143,10 +143,13 @@ I would highly suggest setting the block change limit to something other than -1
 
 (Github) :  (https://github.com/OpenCubicChunks/DumpBlockstateIDs)
 
-<details><summary>Usage</summary>
+<details open><summary>Usage</summary>
 
 Put this Mod into the mods folder then start Minecraft and enter the world that you want a list of all Blockstate ID's for. 
 This mod will automatically create a file named "`blockstates.csv`" in the main level of your Minecraft profile, in the same folder you will find your mods and saves folders in. 
 If you enter another world the mod will overwrite the prior csv file with a new one for the most current world you enter in-game.
 
 </details>
+
+
+
