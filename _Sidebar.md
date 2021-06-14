@@ -10,8 +10,8 @@
 - [1.11.2 (Pre-API)](https://github.com/OpenCubicChunks/CubicChunks/wiki/1.11.2-Mod-Compatibility-for-CC-(Pre-API))
 ##### CC Addons
 - [CC Tools](https://github.com/OpenCubicChunks/CubicChunks/wiki/CC-Tools)
-- [CC Mods]()
-- [Mods made compatible with CC]()
+- [CC Mods](https://github.com/OpenCubicChunks/CubicChunks/wiki/CC-Mods)
+- [Mods with CC Compat](https://github.com/OpenCubicChunks/CubicChunks/wiki/Mods-with-CC-compat)
 ##### Supported Server Platforms
 - [CC on Forge Server 1.12.2]()
 ##### Unsupported Server Platforms
