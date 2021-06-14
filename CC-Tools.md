@@ -2,7 +2,7 @@
 
 (Convert Vanilla worlds into CC worlds, and CC into Vanilla Anvil) (by Barteks2x):
 
-<details open><summary>Downloads</summary>
+<details><summary>Downloads</summary>
 
 (Github) : https://github.com/OpenCubicChunks/CubicChunksConverter
 
@@ -15,7 +15,7 @@
 
 ## CC DeleteRegen   Stand-alone Tool   (Delete chunks from a cc/cwg world) (by Barteks2x):
 
-<details open><summary>Downloads</summary>
+<details><summary>Downloads</summary>
 
 (Python 3.x) - v1.7 : http://www.mediafire.com/file/6o6q3l7je9tyho5/DeleteRegen-ccChunks_1.7.py/file
 
@@ -26,7 +26,7 @@
  
 ## World Fixer   Stand-alone Tool with GUI  (Fix lighting and corrupted chunks in a cc/cwg world) (by Barteks2x):
 
-<details open><summary>Downloads</summary>
+<details><summary>Downloads</summary>
 
 (Github) : https://github.com/OpenCubicChunks/WorldFixer/releases
 
@@ -38,7 +38,7 @@ Old versions are in the CC Archives: ( https://www.mediafire.com/folder/zh9hz69p
  
 ## ReGen-CWG   mod   (Generate new Ores into an already existing world) (by Foghrye4):
 
-<details open><summary>Downloads</summary>
+<details><summary>Downloads</summary>
 
 (Curse Page) : https://www.curseforge.com/minecraft/mc-mods/regencwg
 
@@ -50,7 +50,7 @@ Old versions are in the CC Archives: ( https://www.mediafire.com/folder/zh9hz69p
  
 ## CC PreGen   mod   (Pregenerate cc/cwg worlds in-game) (by DaPorkchop_):
 
-<details open><summary>Downloads</summary>
+<details><summary>Downloads</summary>
 
 (Curse Page) : https://www.curseforge.com/minecraft/mc-mods/ccpregen
 
@@ -66,7 +66,7 @@ Old versions are in the CC Archives: ( https://www.mediafire.com/folder/zh9hz69p
 
 </details>
 
-<details open><summary>Usage</summary>
+<details><summary>Usage</summary>
 
 All coordinates listed below are given in blocks, not chunks/cubes. 
 
@@ -83,7 +83,7 @@ Use /ccpregen_stop to abort an ongoing pregen task, and /ccpregen_pause and /ccp
  
 ## WorldPainter : Cubic Chunks Plug-in   (Compatibility Plug-in for WP Tool)  (by Barteks2x)
 
-<details open><summary>Downloads</summary>
+<details><summary>Downloads</summary>
 
 (WorldPainter Website) : https://www.worldpainter.net/
 
@@ -99,7 +99,7 @@ Use /ccpregen_stop to abort an ongoing pregen task, and /ccpregen_pause and /ccp
  
 ## WorldEdit : for Cubic Chunks   mod   (Made CC-compatible by wizjany and Barteks2x)
 
-<details open><summary>Downloads</summary>
+<details><summary>Downloads</summary>
 
 (Github) : https://github.com/EngineHub/WorldEdit/pull/511
 
@@ -121,7 +121,7 @@ I would highly suggest setting the block change limit to something other than -1
  
 ## NBTExplorer   Stand-alone Tool   (Fixed for Large ccPresets, like TCW, by Foghrye4)
 
-<details open><summary>Downloads</summary>
+<details><summary>Downloads</summary>
 
 {Original Tool by jaquadro} : https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-tools/1262665-nbtexplorer-nbt-editor-for-windows-and-mac
 
@@ -133,7 +133,7 @@ I would highly suggest setting the block change limit to something other than -1
  
 Enbt   Stand-alone Tool   (Raw NBT Editor that can handle larger fields than even the above Tool. * Early Alpha)  (by Barteks2x)
 
-<details open><summary>Downloads</summary>
+<details><summary>Downloads</summary>
 
 (Archive) : http://www.mediafire.com/folder/76l5jvyg70ed7/Enbt_(NBT_Editor-_can_edit_larger_fields)_%5Bby_Barteks2x%5D
 
@@ -145,7 +145,7 @@ Enbt   Stand-alone Tool   (Raw NBT Editor that can handle larger fields than eve
  
 ## Forge Essentials + MultiWorlds   mod/tool   (For Forge Servers and CC)
 
-<details open><summary>Downloads</summary>
+<details><summary>Downloads</summary>
 
 (Curse FE-Server) : https://www.curseforge.com/minecraft/mc-mods/forge-essentials-74735
 
@@ -171,7 +171,7 @@ Enbt   Stand-alone Tool   (Raw NBT Editor that can handle larger fields than eve
  
 ## Enigma for MCP mapping   Stand-alone Tool   (Modified for MCP mappings by Barteks2x)
 
-<details open><summary>Downloads</summary>
+<details><summary>Downloads</summary>
 
 (Github) : https://github.com/Barteks2x/Enigma
 
@@ -181,7 +181,7 @@ Enbt   Stand-alone Tool   (Raw NBT Editor that can handle larger fields than eve
  
 ## DumpIDs   mod   (Creates csv file of all Blockstate IDs in entered world)  (by Barteks2x)
 
-<details open><summary>Downloads</summary>
+<details><summary>Downloads</summary>
 
 (Github):  
 (https://github.com/OpenCubicChunks/DumpBlockstateIDs)
