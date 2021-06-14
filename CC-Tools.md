@@ -38,8 +38,7 @@
 
 (Github) : https://github.com/Foghrye4/ReGenCWG/blob/master/README.MD
 
-(Download) = (mc 1.12.2)(cc v938+)(cwg v39+) - v0.1.2 : (https://www.curseforge.com/minecraft/mc-mods/regencwg/download/2687852/file)
-
+<details><summary>Usage</summary>
 </details> 
 
 *** 
@@ -75,12 +74,6 @@ To pregenerate a 300 block wide+tall, 1000 block long tunnel in the Nether:
 
 (Jenkins) : https://jenkins.daporkchop.net/job/Minecraft/job/CCPregen/job/master/
 
-(Download) = (mc 1.12.2)(cc v1044+)(cwg v116+) - v0.0.21 : 
-
-(https://jenkins.daporkchop.net/job/Minecraft/job/CCPregen/job/master/14/artifact/build/libs/ccpregen-0.0.21.jar)
-
-(mc 1.12.2)(cc v1044+)(cwg v116+) - v0.0.17 : ( https://www.curseforge.com/minecraft/mc-mods/ccpregen/download/3039919/file )
-
 </details>
 
 *** 
@@ -101,9 +94,9 @@ https://www.worldpainter.net/trac/wiki/Plugins
 
 (Download) = (mc 1.10.2-1.13.x)(cc v?)(wp 2.7.0+) - v1.2.0 build 38 : (https://github.com/OpenCubicChunks/WorldPainterSupportCC/releases/download/wp-build-38/worldpainterplugin-1.2.0-WP2.7.0.jar)
 
-(mc 1.10.2-1.13.x)(cc v?)(wp 2.6.5) - v1.1.0 build 37 : (https://github.com/OpenCubicChunks/WorldPainterSupportCC/releases/download/wp-build-37/worldpainterplugin-1.1.0.jar)
+(mc 1.10.2-1.13.x)(cc v?)(wp 2.6.5) - v1.1.0 build 37
 
-(mc 1.10.2-1.12.2)(cc v?)(wp 2.5.9) - v1.0.0 build 29 : (https://github.com/OpenCubicChunks/WorldPainterSupportCC/releases/download/wp-build-29/worldpainterplugin-1.0.0.jar)
+(mc 1.10.2-1.12.2)(cc v?)(wp 2.5.9) - v1.0.0 build 29
 
 </details> 
 
@@ -203,6 +196,8 @@ I would highly suggest setting the block change limit to something other than -1
 ### DumpIDs | mod
 > (Creates csv file of all Blockstate IDs in entered world)  (by Barteks2x)
 
+(Github) :  (https://github.com/OpenCubicChunks/DumpBlockstateIDs)
+
 <details><summary>Usage</summary>
 
 Put this Mod into the mods folder then start Minecraft and enter the world that you want a list of all Blockstate ID's for. 
@@ -211,11 +206,5 @@ If you enter another world the mod will overwrite the prior csv file with a new 
 
 </details>
 
-<details><summary>Downloads</summary>
 
-(Github):  
-(https://github.com/OpenCubicChunks/DumpBlockstateIDs)
-(Download) - (mc 1.12.2)(cc)(vanilla) - v1.0 :
-(http://www.mediafire.com/file/gwyp0kbhn6jhx7e/DumpIDs-1.12.2-1.0.jar/file)
 
-</details>
