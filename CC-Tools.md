@@ -42,7 +42,8 @@ Old versions are in the CC Archives: ( https://www.mediafire.com/folder/zh9hz69p
 </details>
 
 ***
-### ReGen-CWG   mod   (Generate new Ores into an already existing world) (by Foghrye4):
+### ReGen-CWG   mod
+> (Generate new Ores into an already existing world) (by Foghrye4):
 
 <details><summary>Downloads</summary>
 
@@ -55,7 +56,8 @@ Old versions are in the CC Archives: ( https://www.mediafire.com/folder/zh9hz69p
 </details> 
 
 *** 
-### CC PreGen   mod   (Pregenerate cc/cwg worlds in-game) (by DaPorkchop_):
+### CC PreGen   mod
+> (Pregenerate cc/cwg worlds in-game) (by DaPorkchop_):
 
 <details><summary>Downloads</summary>
 
@@ -89,7 +91,8 @@ Use /ccpregen_stop to abort an ongoing pregen task, and /ccpregen_pause and /ccp
 </details>
 
 *** 
-### WorldPainter : Cubic Chunks Plug-in   (Compatibility Plug-in for WP Tool)  (by Barteks2x)
+### WorldPainter : Cubic Chunks Plug-in
+> (Compatibility Plug-in for WP Tool)  (by Barteks2x)
 
 <details><summary>Downloads</summary>
 
@@ -106,7 +109,8 @@ Use /ccpregen_stop to abort an ongoing pregen task, and /ccpregen_pause and /ccp
 </details> 
 
 *** 
-### WorldEdit : for Cubic Chunks   mod   (Made CC-compatible by wizjany and Barteks2x)
+### WorldEdit : for Cubic Chunks mod 
+> (Made CC-compatible by wizjany and Barteks2x)
 
 <details><summary>Downloads</summary>
 
@@ -129,7 +133,8 @@ I would highly suggest setting the block change limit to something other than -1
 </details>
 
 *** 
-### NBTExplorer   Stand-alone Tool   (Fixed for Large ccPresets, like TCW, by Foghrye4)
+### NBTExplorer   Stand-alone Tool
+> (Fixed for Large ccPresets, like TCW, by Foghrye4)
 
 <details><summary>Downloads</summary>
 
@@ -142,7 +147,8 @@ I would highly suggest setting the block change limit to something other than -1
 </details> 
 
 *** 
-### Enbt   Stand-alone Tool   (Raw NBT Editor that can handle larger fields than even the above Tool. * Early Alpha)  (by Barteks2x)
+### Enbt   Stand-alone Tool
+> (Raw NBT Editor that can handle larger fields than even the above Tool. * Early Alpha)  (by Barteks2x)
 
 <details><summary>Downloads</summary>
 
@@ -155,7 +161,8 @@ I would highly suggest setting the block change limit to something other than -1
 </details>
 
 *** 
-### Forge Essentials + MultiWorlds   mod/tool   (For Forge Servers and CC)
+### Forge Essentials + MultiWorlds   mod/tool
+> (For Forge Servers and CC)
 
 <details><summary>Downloads</summary>
 
@@ -182,7 +189,8 @@ I would highly suggest setting the block change limit to something other than -1
 </details> 
 
 *** 
-### Enigma for MCP mapping   Stand-alone Tool   (Modified for MCP mappings by Barteks2x)
+### Enigma for MCP mapping   Stand-alone Tool
+> (Modified for MCP mappings by Barteks2x)
 
 <details><summary>Downloads</summary>
 
@@ -193,7 +201,8 @@ I would highly suggest setting the block change limit to something other than -1
 </details> 
 
 *** 
-### DumpIDs   mod   (Creates csv file of all Blockstate IDs in entered world)  (by Barteks2x)
+### DumpIDs   mod
+> (Creates csv file of all Blockstate IDs in entered world)  (by Barteks2x)
 
 <details><summary>Downloads</summary>
 
