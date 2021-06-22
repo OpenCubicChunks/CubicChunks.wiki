@@ -12,7 +12,7 @@
 - [~~CC Mods~~](https://github.com/OpenCubicChunks/CubicChunks/wiki/CC-Mods)
 - [~~Mods with CC Compatibility~~](https://github.com/OpenCubicChunks/CubicChunks/wiki/Mods-with-CC-Compatibility)
 ##### Supported Server Platforms
-- [CC on Forge Server 1.12.2]()
+- [~~CC on Forge Server 1.12.2~~]()
 ##### Unsupported Server Platforms
 - [CC on Mohist Server 1.12.2](https://github.com/OpenCubicChunks/CubicChunks/wiki/CubicChunks-on-Mohist-Server-1.12.2)
 ##### Developers
