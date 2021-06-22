@@ -1,4 +1,4 @@
-# _Welcome to CubicChunks mod wiki!_ [work in progress]
+# _Welcome to Cubic Chunks mod wiki!_ [work in progress]
 
 ### ⚠️ Note: While some information may still be true, some of the outdated information there may be wrong or misleading.
 
