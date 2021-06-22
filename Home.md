@@ -1,10 +1,11 @@
+# _Welcome to CubicChunks mod wiki!_ [work in progress]
 
-## ⚠️ Note: While some information may still be true, some of the outdated information there may be wrong or misleading.
+### ⚠️ Note: While some information may still be true, some of the outdated information there may be wrong or misleading.
 
-_Welcome to CubicChunks mod wiki!_ [work in progress]
+
 ------------------------------------
-# General information:
+## General information:
  * [[Plans for the future|Plans for the future]]
 
-# For contributors:
+## For contributors:
  * [[TODO list|TODO list]]
