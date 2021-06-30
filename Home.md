@@ -6,7 +6,7 @@
 ------------------------------------
 ## General information:
  * [[Plans for the future|Plans for the future]]
-> _striked pages in the panel are not created, and are subject to contribution_
+> _striked pages in the panel on the right are not yet created, and are subject to contribution_
 
 ## For contributors:
  * [[TODO list|TODO list]]
