@@ -9,5 +9,6 @@
 > _striked pages in the panel on the right are not yet created, and are subject to contribution_
 
 ## For contributors:
+ * please report mod compatibility issues
  * [[TODO list|TODO list]]
  
