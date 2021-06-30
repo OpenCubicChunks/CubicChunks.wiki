@@ -9,6 +9,6 @@
 > _striked pages in the panel on the right are not yet created, and are subject to contribution_
 
 ## For contributors:
- * please report 1.12.2 mod compatibility issues with cc here: [1.12.2 Mod Compatibility for CC (API versions)](https://github.com/OpenCubicChunks/CubicChunks/issues/448)
+ * please report cc 1.12.2 mod compatibility issues here: [1.12.2 Mod Compatibility for CC (API versions)](https://github.com/OpenCubicChunks/CubicChunks/issues/448)
  * [[TODO list|TODO list]]
  
