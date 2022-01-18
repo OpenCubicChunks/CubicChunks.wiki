@@ -1,6 +1,7 @@
 ##### Basic Info
 - [Home](https://github.com/OpenCubicChunks/CubicChunks/wiki)
   - [About the mod](https://github.com/OpenCubicChunks/CubicChunks/wiki/About-the-mod)
+  - [Commands](https://github.com/OpenCubicChunks/CubicChunks/wiki/Commands)
   - [World Config Options](https://github.com/OpenCubicChunks/CubicChunks/wiki/World-Config-Options)
 ##### Mod Compatibility Lists with CC
 - [~~1.17.x~~]()
