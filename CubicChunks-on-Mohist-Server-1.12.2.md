@@ -116,7 +116,7 @@ Considering how old Minecraft 1.12.2 is, some of the plugin developers dropped s
 
  I will list these plugins here. I hope this will help you save your time. 
 
-### use of older version of plugins because of Mohist:
+### newer version of plugins doesn't work only on Mohist:
 - PlaceholderAPI 2.10.9 - some PAPI expansions are broken on 2.10.10 [link](https://github.com/MohistMC/Mohist/issues/1696).
 - ProtocolLib 4.5.1 - 4.6.0+ is giving errors, breaks VentureChat and others, more testing needed [link](https://github.com/MohistMC/Mohist/issues/1696).
 ### dropped support for 1.12.2:
