@@ -112,10 +112,8 @@ You can try the newer versions and report here.
 #### Plugins Compatibility
 <details><summary>Plugin List:</summary>
 
-Considering how old Minecraft 1.12.2 is, some of the plugin developers dropped support for 1.12.2. There are some very commonly used plugins that are stuck on certain versions. There are also some issues with Mohist, in some cases, a version of the plugin that works on 1.12.2 Spigot/Paper might not work on Mohist.
-
- I will list these plugins here. I hope this will help you save your time.
-
+> Considering how old Minecraft 1.12.2 is, some of the plugin developers dropped support for 1.12.2. There are some very commonly used plugins that are stuck on certain versions. There are also some issues with Mohist, in some cases, a version of the plugin that works on 1.12.2 Spigot/Paper might not work on Mohist.
+> I will list these plugins here. I hope this will help you save your time.
 (If something was fixed, or you found a solution, please contribute)
 
 ### newer version of plugins that doesn't work only on Mohist:
