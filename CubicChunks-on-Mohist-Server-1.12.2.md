@@ -123,7 +123,7 @@ Considering how old Minecraft 1.12.2 is, some of the plugin developers dropped s
 - ProtocolLib 4.5.1 - 4.6.0+ is giving errors, breaks VentureChat and others, more testing needed [link](https://github.com/MohistMC/Mohist/issues/1696).
 ### dropped support for 1.12.2:
 - VAULT 1.6.7 (Spigot release) - higher versions dropped support for 1.12. - [link](https://www.spigotmc.org/resources/vault.34315/update?update=244458).
-- SKRIPT 2 5.3/2.6.x - higher versions will drop support for 1.12. [link](https://github.com/SkriptLang/Skript/releases/tag/2.6-alpha1).
+- SKRIPT 2 5.3/2.6.x - higher versions will drop support for 1.12. [link](https://github.com/SkriptLang/Skript/releases/tag/2.5.3).
 - DeluxeMenu 1.13.3 - requires java 11 or higher (we use java 8) - [link](https://www.spigotmc.org/resources/deluxemenus.11734/update?update=436114).
 - BannerMaker 1.9.0 - higher versions dropped support for 1.12.2  [link](https://www.spigotmc.org/resources/bannermaker.4380/update?update=250169).
 - SKBee 1.10.2 - higher versions dropped support for 1.12 [link](https://www.spigotmc.org/resources/skbee-skript-addon.75839/update?update=384521).
