@@ -46,8 +46,8 @@ You can download the mods from [CC Discord](https://discord.com/invite/kMfWg9m) 
 
 
 ### Installation
-after you download the Mohist server file, rename it to `server.jar` for sake of convenience. and put it into a folder for your server.
-then create a launch script for your platform and put it into the same folder: (don't forget to change your minimum and maximum allocated ram for your needs).
+after you download the Mohist server file, rename it to `server.jar` for sake of convenience and then create a folder for the server and move it there.
+Then create a server start script for your platform and put it into the same folder: (don't forget to adjust your minimum and maximum allocated ram if you need).
 
 for Windows: `create start.bat` file with:
 
