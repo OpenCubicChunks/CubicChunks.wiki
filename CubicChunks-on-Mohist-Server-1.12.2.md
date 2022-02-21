@@ -7,7 +7,7 @@ this is a guide on how to get CubicChunks running on Mohist 1.12.2 [last updated
 ---
 [Mohist](https://mohistmc.com/) is a hybrid Forge server that implements Spigot, Bukkit API, and some miscellaneous Paper patches.
 The advantage of it is that you can use Spigot, Bukkit plugins along with Forge mods in exchange for minor incompatibilities.
-> At the time of writing, Mohist 1.12.2 is known to be used by BuildTheEarth servers that utilize cubic chunks but have some minor issues. Keep in mind, however, that BTE servers with the exception of CubicChunks and a couple of utility mods are simply just creative build servers. It's highly recommended to use a Forge server instead if you can.
+> At the time of writing, Mohist 1.12.2 is known to be used by BuildTheEarth servers that utilize cubic chunks but have some minor issues. Keep in mind, however, that BTE servers with the exception of CubicChunks and a couple of utility mods are simply just creative build servers with vanilla blocks. It's highly recommended to use a Forge server instead if you can.
 
 ---
 ##### Table of Content:
