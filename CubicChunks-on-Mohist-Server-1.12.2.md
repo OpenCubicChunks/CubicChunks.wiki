@@ -148,4 +148,4 @@ TODO
 
 
 ## Miscellaneous Info and Notes for this Page
-- `Adding in your World` needs to be written, explain how to change `level-type` in `server.properties` etc..
+- **Adding in your World** section needs to be written, explain how to change `level-type` in `server.properties` etc..
