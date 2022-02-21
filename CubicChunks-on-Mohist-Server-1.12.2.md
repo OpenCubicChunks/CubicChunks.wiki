@@ -7,7 +7,7 @@ this is a guide on how to get CubicChunks running on Mohist 1.12.2 [last updated
 ---
 [Mohist](https://mohistmc.com/) is a hybrid Forge server that implements Spigot, Bukkit API, and some miscellaneous Paper patches.
 The advantage of it is that you can use Spigot, Bukkit plugins along with Forge mods in exchange for minor incompatibilities.
-> At the time of writing, Mohist 1.12.2 is vastly used by BuildTheEarth servers with minor issues. Keep in mind, however, that BTE servers with the exception of CubicChunks and a couple of utility mods are vanilla creative servers.
+> At the time of writing, Mohist 1.12.2 is vastly used by BuildTheEarth servers with minor issues. Keep in mind, however, that BTE servers with the exception of CubicChunks and a couple of utility mods are vanilla creative servers. It's highly recommended to use a Forge server instead.
 
 ---
 ##### Table of Content:
@@ -46,7 +46,7 @@ You can download the mods from [CC Discord](https://discord.com/invite/kMfWg9m) 
 
 
 ### Installation
-after you downloaded your binary file, rename it to `server.jar` for sake of convenience. and put it into a folder for your server.
+after you download your binary file, rename it to `server.jar` for sake of convenience. and put it into a folder for your server.
 then create a launch script for your platform and put it into the same folder: (don't forget to change your minimum and maximum allocated ram for your needs).
 
 for Windows: `create launch.bat`:
@@ -79,6 +79,7 @@ To get things running, will need to tweak [some settings](#Important-Fixes) afte
 
 #### Mohist settings
 to fix the frozen mobs set the following in in `/mohist-config/entity.yml`
+in Mohist build #292+ the option is in `/mohist-config/mohist.yml`
 ```
 skip-activation-range: true
 ``` 
