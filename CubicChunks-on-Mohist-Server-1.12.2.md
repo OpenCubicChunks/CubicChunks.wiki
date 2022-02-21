@@ -100,11 +100,12 @@ This section recommends which versions of Mohist and Cubicchunks you should be u
 Recommended tested and working versions of Mohist 1.12.2 are `#297` and newer. (BTE servers are currently using `#297`) 
 >note: If your server is part of BungeeCord network, make sure you have Mohist version #193 or newer, otherwise, the vanilla clients won't be able to connect.
 #### Cubicchunks versions
-tested: #1224 and should work well. 
-If you feel adventurous you can try the newer version 1233.
+tested: #1224. 
+You can try the newer versions and report here.
 
 #### CubicWorldGen versions
-tested: #159 works well. You can try newer versions and do some reports.
+tested: #159. 
+You can try the newer versions and report here.
 
 ---
 ## Mods & Plugins Compatibility
