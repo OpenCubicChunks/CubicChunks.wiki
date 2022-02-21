@@ -49,14 +49,14 @@ You can download the mods from [CC Discord](https://discord.com/invite/kMfWg9m) 
 after you download the Mohist server file, rename it to `server.jar` for sake of convenience and then create a folder for the server and move it there.
 Then create a server start script for your platform and put it into the same folder: (don't forget to adjust your minimum and maximum allocated ram if you need).
 
-for Windows: `create start.bat` file with:
+for Windows create `start.bat` file with:
 
 ```
 java -Xms128M -Xmx4G -jar server.jar
 pause
 ```
 
-for Linux: `start.sh` file with:
+for Linux create `start.sh` file with:
 
 ```
 #!/bin/sh
@@ -64,7 +64,7 @@ cd "$(dirname "$(readlink -fn "$0")")"
 java -Xms128M -Xmx4G -jar server.jar
 ```
 
-for Mac: `start.command` file with:
+for macOS create `start.command` file with:
 
 ```
 #!/bin/sh
