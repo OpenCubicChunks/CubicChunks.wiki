@@ -145,5 +145,5 @@ TODO
 [Vanilla and Bedrock setup guide](https://gist.github.com/DaMatrix/ed9f4ae4b93f419da10ed81b6cbf9c52)
 
 
-## Miscellaneous Info
-* TODO 
+## Miscellaneous Info and Notes for this Page
+- `Adding in your World` needs to be made
