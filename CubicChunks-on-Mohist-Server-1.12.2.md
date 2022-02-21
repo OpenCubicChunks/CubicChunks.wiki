@@ -138,6 +138,9 @@ You can try the newer versions and report here.
 TODO
 ```
 
+Compatibility report in CC issue tracker does apply:
+https://github.com/OpenCubicChunks/CubicChunks/issues/448
+
 </details>
 
 ## Vanilla and Bedrock guide
