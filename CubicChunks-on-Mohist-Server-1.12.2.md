@@ -87,7 +87,7 @@ File java.zip download completed
 Exception in thread "main" java.io.IOException: Cannot run program "/Users/mac/Desktop/mohist_server folder/CustomJAVA/bin/java" (in directory "/Users/mac/Desktop/mohist_server"): error=13, Permission denied
 ```
 This can be easily fixed by chmod recursively the CustomJava folder to 755. To do this, please follow these steps:
-1. open Terminal.app
+1. open Terminal application
 2. type in: `chmod -R 755`
 3. add one space
 4. drag CustomJAVA folder into the Terminal window
