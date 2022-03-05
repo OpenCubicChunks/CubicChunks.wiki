@@ -92,7 +92,7 @@ This can be fixed by chmod recursively the CustomJava folder to 755.
 3. add one space
 4. drag CustomJAVA folder into the Terminal window
 5. press enter
-6. run the server start script
+6. run the server start script again
 
 
 ---
