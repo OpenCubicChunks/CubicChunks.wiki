@@ -74,6 +74,27 @@ java -Xms128M -Xmx4G -jar server.jar
 > Additionally for Mac and Linux you might need to make the script executable. You can learn how to do that [here](https://askubuntu.com/questions/229589/how-to-make-a-file-e-g-a-sh-script-executable-so-it-can-be-run-from-a-termi).
 To get things running, will need to tweak [some settings](#Important-Fixes) after installation in the Mohist server and Cubic Chunks mod.
 
+## Custom Java fix
+Mohist 1.12.2 seems to need to use custom Java on macOS and possibly Linux. After you launch the script you might get write error like this:
+```
+Unsupported Java version, please use java 8 and read the message!
+Do you want to use and download Java 8 automatically ? This java will only be used by the server and not your system. Type yes or no.
+yes
+[MOHIST] Downloading Java 8 for Mac system. Please wait !
+Downloading file: java.zip Size: 36.849247MB
+File java.zip download completed
+[!] Mohist is running with custom Java 8 - Mac | Java Command - [/Users/mac/Desktop/mohist_server folder/CustomJAVA/bin/java, -jar, -Xmx4G, mohist-1.12.2-309-server.jar, launchedWithCustomJava8]
+Exception in thread "main" java.io.IOException: Cannot run program "/Users/mac/Desktop/mohist_server folder/CustomJAVA/bin/java" (in directory "/Users/mac/Desktop/mohist_server"): error=13, Permission denied
+```
+This can be fixed by chmod recursively the CustomJava folder to 755.
+1. open Terminal.app
+2. type in: `chmod -R 755`
+3. add one space
+4. drag CustomJAVA folder into the Terminal window
+5. press enter
+6. run the server start script
+
+
 ---
 ## Important Fixes
 
