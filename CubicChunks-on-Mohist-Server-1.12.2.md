@@ -2,7 +2,7 @@
 
 this is a guide on how to get CubicChunks running on Mohist 1.12.2 [last updated: 02-Feb-2022]
 
-:warning: notice! <ins>**Mohist, and its use with the Cubic Chunks mod, is _not_ officially supported by the CubicChunks Team as Cubic Chunks is a Forge only mod.**</ins>There are people who choose to use them together but you do so at your own risk. Problems should be reported to [Mohist issue tracker](https://github.com/MohistMC/Mohist/issues/new/choose) or [Mohist Discord](https://github.com/MohistMC). You can report them to the Cubic Chunks team as well if you wish but make it clear that you are using Mohist, and know that there is **no expectation of support by Cubic Chunks Team**. 
+:warning: notice! <ins>**Mohist, and its use with the Cubic Chunks mod, is _not_ officially supported by the CubicChunks Team as Cubic Chunks is a Forge only mod.**</ins>There are people who choose to use them together but you do so at your own risk. Problems should be reported to [Mohist issue tracker](https://github.com/MohistMC/Mohist/issues/new/choose) or [Mohist Discord](https://github.com/MohistMC). You can report them to the Cubic Chunks team as well if you wish but make it clear that you are using Mohist, and know that there is **no expectation of support by the Cubic Chunks Team**. 
 
 ---
 [Mohist](https://mohistmc.com/) is a hybrid Forge server that implements Spigot, Bukkit API, and some miscellaneous Paper patches.
@@ -101,7 +101,8 @@ This can be easily fixed by chmod recursively the CustomJava folder to 755. To d
 #### Mohist settings
 to fix the frozen mobs and glitching falling entities, go to `/mohist-config/mohist.yml` and set:
 
-_(this option was removed in versions between #292-#263, but still present in builds older than #263 in `/mohist-config/entity.yml`)_
+_(note: In versions between #292-#263, this option was completely removed. In builds older than #263, this option can be found in `/mohist-config/entity.yml` instead.)_
+ 
 ```
 skip-activation-range: true
 ``` 
@@ -134,7 +135,7 @@ You can try the newer versions and report here.
 <details><summary>Plugin List:</summary>
 
 > Considering how old Minecraft 1.12.2 is, some of the plugin developers dropped support for 1.12.2. There are some very commonly used plugins that are stuck on certain versions. There are also some issues with Mohist, in some cases, a version of the plugin that works on 1.12.2 Spigot/Paper might not work on Mohist.
-> I will list these plugins here. I hope this will help you save your time.
+> I will list these plugins here. I hope this will help you save time.
 (If something was fixed, or you found a solution, please contribute)
 
 ### newer version of plugins that doesn't work only on Mohist:
@@ -170,4 +171,4 @@ https://github.com/OpenCubicChunks/CubicChunks/issues/448
 
 
 ## Miscellaneous Info and Notes for this Page
-- **Adding in your World** section needs to be written, explain how to change `level-type` in `server.properties` in case you want to move existing world with different level-type to server etc..
+- **Adding in your World** section needs to be written, explain how to change `level-type` in `server.properties` in case you want to move the existing world with different level-type to the server, etc.
