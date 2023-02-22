@@ -16,7 +16,7 @@ The advantage of it is that you can use Spigot and Bukkit plugins along with For
 * **[Server Installation](#Server-Installation)**
    * [Download](#Download)
    * [Installation](#Installation)
-   * [Adding in your World](#Adding-in-your-World)
+   * [Creating Cubic Chunks World](#Creating-Cubic-Chunks-World)
 * **[Important Fixes](#Important-Fixes)**
   * [Mohist settings](#Mohist-settings)
   * [CubicChunks Settings](#CubicChunks-Settings)
@@ -50,8 +50,51 @@ You can download the mods from [CC Discord](https://discord.com/invite/kMfWg9m) 
 After you downloaded the Mohist server file, rename it to `server.jar` for sake of convenience, and then create a folder for the server and move it there.
 Then create a server start script for your platform and put it into the same folder: (don't forget to adjust your minimum and maximum allocated ram if you need).
 
+### Creating Cubic Chunks World
+
+To use the Cubic Chunks world format on your server, you will need to do some changes to `server.properties`:
+
+1. Add your world's folder name to `level-name=` in case you want to add already existing world.
+
+2. Change level type:
+   - Set `level-type=CustomCubic` if you using the default Cubic Chunks world format.
+   - Set `level-type=EarthCubic` if you using one of these world generators:<br>
+      - [Terra++](https://www.curseforge.com/minecraft/mc-mods/terraplusplus) (better and maintained fork of terra121)
+      - [Terra121](https://www.curseforge.com/minecraft/mc-mods/terra-1-to-1-minecraft-world-project/files)
+
+3. Set `max-build-height=1073741824` needed to make things work properly.
+
+4. (optional) to limit player build height/depth limit inside world file settings:
+<br>   _(Changing this will only make the blocks inaccessible, but it won't prevent them from being generated.)_
+<br>:warning: _(Values not in integer multiples of 16 may cause unintended behavior.)_
+
+   - when generating a new world:
+      - change `defaultMaxHeight` and `defaultMinHeight` values in `yourserverfolder/config/cubicchunks.cfg`
+   - for the already existing world: 
+      - use NBTExplorer program to edit `maxHeight:`  `minHeight:` values in `/yourworldfolder/data/cubicChunksData.dat`
+
+
+
+
+<details closed>
+<summary>examples:</summary>
+
+in `cubichunks.config`:
+```cfg
+    # World max height. Values that are not an integer multiple of 16 may cause unintended behavior
+    # Min: 16
+    # Max: 2147479552
+    I:defaultMaxHeight=3071
+
+    # World min height. Values that are not an integer multiple of 16 may cause unintended behavior
+    # Min: -2147479552
+    # Max: 0
+    I:defaultMinHeight=-256
+```
+</details>
+
 ---
-### Startup Script
+### creating Startup Script
 
 <details closed>
 <summary>for Windows:</summary>
