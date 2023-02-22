@@ -64,7 +64,7 @@ To use the Cubic Chunks world format on your server, you will need to do some ch
 
 3. Set `max-build-height=1073741824` needed to make things work properly.
 
-4. (optional) to limit player build height/depth limit inside world file settings:
+4. (optional) in case you want to limit player build height/depth limits:
 <br>   _(Changing this will only make the blocks inaccessible, but it won't prevent them from being generated.)_
 <br>:warning: _(Values not in integer multiples of 16 may cause unintended behavior.)_
 
