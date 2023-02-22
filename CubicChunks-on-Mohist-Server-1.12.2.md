@@ -27,7 +27,6 @@ The advantage of it is that you can use Spigot and Bukkit plugins along with For
   * [Plugins Compatibility](#Plugins-Compatibility)
   * [Mods Compatibility](#Mods-Compatibility)
 * **[Vanilla and Bedrock guide](#Vanilla-and-Bedrock-guide)**
-* **[Miscellaneous Info](#Miscellaneous-Info)**
 <!--toc-end-->
 
 ---
@@ -219,6 +218,3 @@ https://github.com/OpenCubicChunks/CubicChunks/issues/448
 ## Vanilla and Bedrock guide
 
 [Vanilla and Bedrock setup guide](https://gist.github.com/DaMatrix/ed9f4ae4b93f419da10ed81b6cbf9c52)
-
-## Miscellaneous Info and Notes for this Page
-- **Adding in your World** section needs to be written, explain how to change `level-type` in `server.properties` in case you want to move the existing world with different level-type to the server, etc.
